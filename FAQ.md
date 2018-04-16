@@ -24,3 +24,7 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 ***
 * **Q:** How to uninstall/remove the softmod?
 * **A:** Reverse the installation steps. We plan to provide a removal script.
+***
+* **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
+* **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+***

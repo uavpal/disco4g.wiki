@@ -1,6 +1,11 @@
 * **Q:** How much data per hour is required? / What bandwidth is required?
-* **A:** For 720p video stream: ~1.1 GB/hour, bandwidth: ~2.4 Mbit/s\
-For 1080p video stream: ~2.2 GB/hour, bandwidth: ~4.8 Mbit/s\
+* **A:**
+
+Video stream resolution | Data usage | Bandwidth required
+--- | --- | ---
+720p | ~1.1 GB/hour | ~2.4 Mbit/s
+1080p | ~2.2 GB/hour | ~4.8 Mbit/s
+
 Tip: to switch resolution, change the recording resolution in FreeFlight Pro. If recording is set to 1080p, the live video stream will be 720p (and vice-versa)\
 Note: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
 ***

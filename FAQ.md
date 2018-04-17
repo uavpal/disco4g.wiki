@@ -13,6 +13,9 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** Where should I buy the hardware?
 * **A:** Try aliexpress.com or amazon.com (not affiliated)
 ***
+* **Q:** Ain't the extra hardware too heavy for the Disco?
+* **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
+***
 * **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
 * **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
 ***
@@ -27,6 +30,13 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 ***
 * **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+***
+* **Q:** How can I debug issues on the Disco?
+* **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1
+***
+* **Q:** How can I debug issues on Skycontroller 2?
+* **A:** a) You can connect your PC via Wi-Fi to the Disco (see above) and run adb there to connect to Skycontroller 2\
+b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need adb which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.
 ***
 * **Q:** My question is not covered in here, can you help me?
 * **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will try to add more relevant questions and answers to this FAQ

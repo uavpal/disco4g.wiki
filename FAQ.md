@@ -59,6 +59,9 @@ d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
 Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manual.shtml#4_4) (called "moon")
 ***
+* **Q:** Does this softmod work on the Parrot Bebop 2 as well?
+* **A:** Most probably
+***
 * **Q:** How can I debug issues on the Disco?
 * **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1
 ***

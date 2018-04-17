@@ -29,6 +29,6 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
 ***
 * **Q:** My question is not covered in here, can you help me?
-* **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contact)! We will try to add more relevant questions and answers to this FAQ
+* **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will try to add more relevant questions and answers to this FAQ
 ***
 

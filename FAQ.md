@@ -28,6 +28,18 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** How to uninstall/remove the softmod?
 * **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
+* **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
+* **A:** Basically, there are two types, E3372*S* and E3372*H*. S is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H types can be converted into S, but the process is not straight-forward.\
+Then, there are different models: 153, 210, 510, 607. E.g. E3372S-153 is a common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
+
+E3372 Model | LTE Band supported | _should_* work in
+--- | --- | ---
+153 and 210 | 1,3,7,8,20 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania
+510 | 1,2,4,5,7,28 | US (excluding Sprint)
+607 | 1,3,7,8,28,40 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania, Russia
+
+*This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
+***
 * **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
 ***

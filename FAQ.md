@@ -50,10 +50,10 @@ E3372 Model | LTE Band supported | _should_* work in
 ***
 * **Q:** How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?
 * **A:** The following scenarios are possible:\
-a) 2 SIMs same carrier - internal connections allowed - DIRECT
-b) 2 SIMs same carrier - internal connections blocked, hairpining might be possible - DIRECT or RELAYED
-c) 2 SIMs same or different carrier, Disco's SIM with public IP - DIRECT
-d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED
+a) 2 SIMs same carrier - internal connections allowed - DIRECT\
+b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\
+c) 2 SIMs same or different carrier, Disco's SIM with public IP - DIRECT\
+d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED\
 ***
 * **Q:** Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\

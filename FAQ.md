@@ -45,6 +45,9 @@ E3372 Model | LTE Band supported | _should_* work in
 
 *This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
 ***
+* **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
+* **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
+***
 * **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
 ***

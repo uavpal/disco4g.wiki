@@ -24,6 +24,9 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
 * **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
 ***
+* **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
+* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!
+***
 * **Q:** Awesome! Now with virtually no range limit how can I furhter increase my flight time?
 * **A:** Search for Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :)
 ***

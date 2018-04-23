@@ -27,8 +27,8 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
 * **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!
 ***
-* **Q:** Awesome! Now with virtually no range limit how can I furhter increase my flight time?
-* **A:** Search for Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :)
+* **Q:** Awesome! Now with virtually no range limit how can I further increase my flight time?
+* **A:** Search for Parrot Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :)
 ***
 * **Q:** Will a firmware upgrade "destroy" the softmod?
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.

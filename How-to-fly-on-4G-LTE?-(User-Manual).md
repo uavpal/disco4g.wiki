@@ -6,7 +6,7 @@
 **Ready, 4G, go!**
 1. Turn on the Disco with the 4G/LTE USB modem plugged in and wait for the Glympse SMS to arrive.
 2. Open the Glympse link and start tracking the Disco's position.
-3. Enable tethering on your mobile device (iOS: "Personal Hotspot")
+3. Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot")
 4. Start the SkyController 2 and wait until it's connected to the Disco via Wi-Fi (LED: green solid)
 5. Double press Settings button on Skycontroller 2.\
 LED: flashing blue/white for 1 seconds (to indicate switch-over to 4G/LTE mode)

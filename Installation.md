@@ -28,9 +28,10 @@ The USB cable needs to be plugged into the modem and the *right* USB port of C.H
 
 # Web Accounts
 
-**Glympse** (optional, if you want GPS real-time location tracking using Glympse App)
+## Glympse
+**&rarr; optional, if you want GPS real-time location tracking using Glympse App**
 
-Create a free Glympse Developer account at https://developer.glympse.com/account/create.
+Create a free Glympse Developer account at https://developer.glympse.com/account/create
 - Fill in form including a valid e-mail address.
 - E-mail for verification is sent, click the "Verify Sign-up" link inside the e-mail.
 - You will see "Your account has now been verified. Welcome aboard!"
@@ -42,7 +43,10 @@ Create a free Glympse Developer account at https://developer.glympse.com/account
 - Click "Create"
 - You should see the newly generated API Key now (20 characters), note it down as we need it later.
 
-**ZeroTier** (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
+[Get the Glympse App](http://www.glympse.com/get-glympse-app/) for your mobile phone.
+
+## ZeroTier
+**&rarr; required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology**
 
 Create a free ZeroTier account at: https://my.zerotier.com
 - Click "Create an Account"

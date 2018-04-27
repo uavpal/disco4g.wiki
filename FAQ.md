@@ -15,8 +15,17 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** Can I use other USB modems than the Huawei E3372?
 * **A:** Technically yes, but the current scripts currently only support the Huawei E3372. You will need to apply the changes required yourself.
 ***
+* **Q:** Are there any other charges than the mobile data?
+* **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
+***
+* **Q:** Are there any changes applied to the Huawei E3372H (Hi-Link)?
+* **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
+***
 * **Q:** Where should I buy the hardware?
 * **A:** Try aliexpress.com or amazon.com (not affiliated)
+***
+* **Q:** Is uavpal in any way affiliated to Parrot Drones SAS?
+* **A:** Nope.
 ***
 * **Q:** Ain't the extra hardware too heavy for the Disco?
 * **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
@@ -37,7 +46,7 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
 * **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
-* **A:** Basically, there are two types, E3372*S* and E3372*H*. S is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H types can be converted into S, but the process is not straight-forward.\
+* **A:** Basically, there are two types, E3372*S* and E3372*H*. S (Stick mode) is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
 Then, there are different models: 153, 210, 510, 607. E.g. E3372S-153 is a common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
 
 E3372 Model | LTE Band supported | _should_* work in

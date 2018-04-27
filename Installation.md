@@ -3,13 +3,16 @@
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
 
 ![Modem, Antennas and USB cable](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
-**For Hi-Link (E3372*h* models) modems:**\
+
+**For Hi-Link modems (Huawei E3372*h* type modems) only:**
+
 - Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
-- make sure you set the APN correctly (if unsure, consult your mobile provider to try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
-- if you are getting an Internet connection via 4G/LTE modem on your PC, you should be all set.
-- leave all other settings to default (e.g. DHCP Subnet should be 192.168.8.0/24, no admin password)
+- Go to Settings -> Dial-up -> Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
+- Leave all other settings to default
+- If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
 No additional steps are required for E3372*s* modems.
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as per the photo below. Hot glue works fine.

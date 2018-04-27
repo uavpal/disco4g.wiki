@@ -35,13 +35,13 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 [Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "disco4g-master")
 - Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the following files, replace the first line's example with your own setting:
-   - disco/uavpal/conf/glympse_apikey (only required if you want GPS tracking via Glympse App)
-   - disco/uavpal/conf/phonenumber
-   - disco/uavpal/conf/apn (not required for E3372*h*-xxx modems)
-   - disco/uavpal/conf/zt_networkid
-   - skycontroller2/uavpal/conf/wpa
-   - skycontroller2/uavpal/conf/ssid
-   - skycontroller2/uavpal/conf/zt_networkid
+   - `disco/uavpal/conf/glympse_apikey` (only required if you want GPS tracking via Glympse App)
+   - `disco/uavpal/conf/phonenumber`
+   - `disco/uavpal/conf/apn` (not required for E3372*h*-xxx modems)
+   - `disco/uavpal/conf/zt_networkid`
+   - `skycontroller2/uavpal/conf/wpa`
+   - `skycontroller2/uavpal/conf/ssid`
+   - `skycontroller2/uavpal/conf/zt_networkid`
 - Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw)
 - Ensure there is sufficient storage available on the Disco. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
 - Turn on your Disco with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
@@ -51,14 +51,14 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
    - `ftp 192.168.42.1`
    - `mput -r <path to zip file>/disco4g-master /tmp`
    - `quit`
-   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet).)
-   - `chmod +x /tmp/disco4g-master/disco/disco_install.sh /tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
+   - `chmod +x /tmp/disco4g-master/*/*_install.sh`
    - `/tmp/disco4g-master/disco/disco_install.sh`
    - `/tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
 - Wait for the script to complete, then power off your Disco and Skycontroller 2.
-- Start Disco
+- Turn on your Disco
 -	The 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.
-- The Disco will register itself as a new member to ZeroTier (based on the Network ID provided in zt_networkid)
+- The Disco will register itself as a new member to ZeroTier (based on the Network ID provided in `zt_networkid`)
 - Use your PC and login to https://my.zerotier.com:
 		Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
 		You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")
@@ -67,7 +67,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot"), ensure the Network Name (SSID) and Passphrase (WPA Key) match the configuration files ssid and wpa from above.
 - Double press the Settings button on Skycontroller 2.
 - Wait for Skycontroller 2's LED to go flashing blue
-- The Skycontroller 2 will register itself as a new member to ZeroTier (based on the Network ID provided in zt_networkid)
+- The Skycontroller 2 will register itself as a new member to ZeroTier (based on the Network ID provided in `zt_networkid`)
 - Use your PC and login to https://my.zerotier.com:
 		Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
 		You should see a new member here, your Skycontroller 2. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "skycontroller2")

@@ -2,7 +2,7 @@
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
 
-![Modem, Antennas and USB cable](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+![Modem, Antennas and USB cable](https://preview.ibb.co/j4pbbx/disco4g_hardware.jpg)
 ![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
@@ -17,13 +17,13 @@ No additional steps are required for E3372*s* modems.
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as per the photo below. Hot glue works fine.
 
-![Closeup of canopy cover inside with modem, antennas, glue](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+![Closeup of canopy cover inside with modem, antennas, glue](https://preview.ibb.co/m6VhGx/disco4g_distance_antennas.jpg)
 
 The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as per the photo below. The USB ports are a bit wonky, to prevent the cable from falling out during a flight, we recommend to either
 - put a drop of glue on the plugged-in cable (make sure you can still put in and take out the battery), or
 - use the battery itself to keep the cable snugly plugged it. This works best with an angle cable and the battery slightly elevated (hint: put some bedding below the battery)
 
-![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://preview.ibb.co/jp9ypH/disco4g_usb_angle_cable.jpg)
 
 # Web Accounts
 - Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)

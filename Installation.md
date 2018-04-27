@@ -23,40 +23,38 @@ The USB cable needs to be plugged into the modem and the *right* USB port of C.H
 ![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://image.ibb.co/hWxpwx/Placeholder.jpg)
 
 # Web Accounts
-Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)
-	obtain a free API key
-Create a free ZeroTier account at: https://my.zerotier.com (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
-	create a new Network in tab "Networks", note down Network ID
-	default settings are ok, no need to change Subnet, IP range or anything
-
+- Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)
+   - obtain a free API key
+- Create a free ZeroTier account at: https://my.zerotier.com (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
+   - create a new Network in tab "Networks", note down Network ID
+   - default settings are ok, no need to change Subnet, IP range or anything
 
 # Software
 You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
 [Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "disco4g-master")
-- Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the following files: replace the first line's example with your own setting:
-		disco/uavpal/conf/glympse_apikey (only required if you want GPS tracking via Glympse App)
-		disco/uavpal/conf/phonenumber
-		disco/uavpal/conf/apn (not required for E3372*h*-xxx modems)
-		disco/uavpal/conf/zt_networkid
-		skycontroller2/uavpal/conf/wpa
-		skycontroller2/uavpal/conf/ssid
-		skycontroller2/uavpal/conf/zt_networkid
+- Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the following files, replace the first line's example with your own setting:
+   - disco/uavpal/conf/glympse_apikey (only required if you want GPS tracking via Glympse App)
+   - disco/uavpal/conf/phonenumber
+   - disco/uavpal/conf/apn (not required for E3372*h*-xxx modems)
+   - disco/uavpal/conf/zt_networkid
+   - skycontroller2/uavpal/conf/wpa
+   - skycontroller2/uavpal/conf/ssid
+   - skycontroller2/uavpal/conf/zt_networkid
 - Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw)
 - Ensure there is sufficient storage available on the Disco. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
-- Turn on your Disco and plugin the 4G/USB modem with a SIM card inside. (Note: it does not matter if the modem is already plugged in when turning on the Disco)
+- Turn on your Disco with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
-- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and use the following commands to transfer and install the softmod
-	- Copy/Paste the following commands and run them manually:
-		`ftp 192.168.42.1`
-		`mput -r <path to zip file>/disco4g-master /tmp`
-		`quit`
-		`telnet 192.168.42.1` (If you get an error under Windows, make sure the Telnet Client is installed: https://www.technipages.com/windows-10-enable-telnet)
-		`chmod +x /tmp/disco4g-master/disco/disco_install.sh /tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
-		`/tmp/disco4g-master/disco/disco_install.sh`
-		`/tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the softmod.
+   - `ftp 192.168.42.1`
+   - `mput -r <path to zip file>/disco4g-master /tmp`
+   - `quit`
+   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet).)
+   - `chmod +x /tmp/disco4g-master/disco/disco_install.sh /tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+   - `/tmp/disco4g-master/disco/disco_install.sh`
+   - `/tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
 - Wait for the script to complete, then power off your Disco and Skycontroller 2.
 - Start Disco
 -	The 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.

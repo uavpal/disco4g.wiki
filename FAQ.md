@@ -18,7 +18,7 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** Are there any other charges than the mobile data?
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
-* **Q:** Are there any changes applied to the Huawei E3372H (Hi-Link)?
+* **Q:** Are there any changes applied to the Huawei E3372h (Hi-Link)?
 * **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
 ***
 * **Q:** Where should I buy the hardware?
@@ -46,8 +46,8 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
 * **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
-* **A:** Basically, there are two types, E3372*S* and E3372*H*. S (Stick mode) is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
-Then, there are different models: 153, 210, 510, 607. E.g. E3372S-153 is a common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
+* **A:** Basically, there are two types, E3372*s* and E3372*h*. S (Stick mode) is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
+Then, there are different models: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
 
 E3372 Model | LTE Band supported | _should_* work in
 --- | --- | ---

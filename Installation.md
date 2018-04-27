@@ -1,1 +1,81 @@
-**TODO**
+Installation Wiki
+-----------------
+**Hardware**
+Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
+
+![Modem, Antennas and USB cable](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+
+Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
+For Hi-Link (E3372*h* models) modems:
+	- Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
+		- make sure you set the APN correctly (if unsure, consult your mobile provider to try https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html)
+		- if you are getting an Internet connection via 4G/LTE modem on your PC, you should be all set.
+		- leave all other settings to default (e.g. DHCP Subnet should be 192.168.8.0/24, no admin password)
+No additional steps are required for E3372*s* modems.
+
+If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as per the photo below. Hot glue works fine.
+
+![Closeup of canopy cover inside with modem, antennas, glue](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+
+The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as per the photo below. The USB ports are a bit wonky, to prevent the cable from falling out during a flight, we recommend to either
+- put a drop of glue on the plugged-in cable (make sure you can still put in and take out the battery), or
+- use the battery itself to keep the cable snugly plugged it. This works best with an angle cable and the battery slightly elevated (hint: put some bedding below the battery)
+
+![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://image.ibb.co/hWxpwx/Placeholder.jpg)
+
+**Web Accounts**
+Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)
+	obtain a free API key
+Create a free ZeroTier account at: https://my.zerotier.com (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
+	create a new Network in tab "Networks", note down Network ID
+	default settings are ok, no need to change Subnet, IP range or anything
+
+
+**Software**
+You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
+
+[Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries
+- Unzip contents (the extraction process automatically creates a new folder "disco4g-master")
+- Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the following files: replace the first line's example with your own setting:
+		disco/uavpal/conf/glympse_apikey (only required if you want GPS tracking via Glympse App)
+		disco/uavpal/conf/phonenumber
+		disco/uavpal/conf/apn (not required for E3372*h*-xxx modems)
+		disco/uavpal/conf/zt_networkid
+		skycontroller2/uavpal/conf/wpa
+		skycontroller2/uavpal/conf/ssid
+		skycontroller2/uavpal/conf/zt_networkid
+- Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw)
+- Ensure there is sufficient storage available on the Disco. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
+- Turn on your Disco and plugin the 4G/USB modem with a SIM card inside. (Note: it does not matter if the modem is already plugged in when turning on the Disco)
+- Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
+- Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and use the following commands to transfer and install the softmod
+	- Copy/Paste the following commands and run them manually:
+		`ftp 192.168.42.1`
+		`mput -r <path to zip file>/disco4g-master /tmp`
+		`quit`
+		`telnet 192.168.42.1` (If you get an error under Windows, make sure the Telnet Client is installed: https://www.technipages.com/windows-10-enable-telnet)
+		`chmod +x /tmp/disco4g-master/disco/disco_install.sh /tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+		`/tmp/disco4g-master/disco/disco_install.sh`
+		`/tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+- Wait for the script to complete, then power off your Disco and Skycontroller 2.
+- Start Disco
+-	The 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.
+- The Disco will register itself as a new member to ZeroTier (based on the Network ID provided in zt_networkid)
+- Use your PC and login to https://my.zerotier.com:
+		Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
+		You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")
+		Click the screwdriver icon and enable "Allow Ethernet Bridging".
+- Turn On SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
+- Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot"), ensure the Network Name (SSID) and Passphrase (WPA Key) match the configuration files ssid and wpa from above.
+- Double press the Settings button on Skycontroller 2.
+- Wait for Skycontroller 2's LED to go flashing blue
+- The Skycontroller 2 will register itself as a new member to ZeroTier (based on the Network ID provided in zt_networkid)
+- Use your PC and login to https://my.zerotier.com:
+		Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
+		You should see a new member here, your Skycontroller 2. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "skycontroller2")
+		Click the screwdriver icon and enable "Allow Ethernet Bridging".
+- Power off the Disco and Skycontroller 2.
+- Proceed with [How to fly on 4G LTE? (User Manual)](https://github.com/uavpal/disco4g/wiki/How-to-fly-on-4G-LTE%3F-(User-Manual)) to test the Disco4G softmod end-to-end.
+
+*Note*: these steps only need to be executed once. (Unless you want to change a setting or apply the latest softmod version to Skycontroller 2/Disco).

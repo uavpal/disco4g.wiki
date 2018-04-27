@@ -3,9 +3,10 @@
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
 
 ![Modem, Antennas and USB cable](https://preview.ibb.co/j4pbbx/disco4g_hardware.jpg)
-![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
+
+![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 **For Hi-Link modems (Huawei E3372*h* type modems) only:**
 

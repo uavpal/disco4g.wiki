@@ -27,11 +27,31 @@ The USB cable needs to be plugged into the modem and the *right* USB port of C.H
 ![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://preview.ibb.co/jp9ypH/disco4g_usb_angle_cable.jpg)
 
 # Web Accounts
-- Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)
-   - obtain a free API key
-- Create a free ZeroTier account at: https://my.zerotier.com (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
-   - create a new Network in tab "Networks", note down Network ID
-   - default settings are ok, no need to change Subnet, IP range or anything
+
+**Glympse** (optional, if you want GPS real-time location tracking using Glympse App)
+
+Create a free Glympse Developer account at https://developer.glympse.com/account/create.
+- Fill in form including a valid e-mail address.
+- E-mail for verification is sent, click the "Verify Sign-up" link inside the e-mail.
+- You will see "Your account has now been verified. Welcome aboard!"
+- Click "MY ACCOUNT" on top right and the "My Apps"
+- Click "New Application (+)"
+	- Application Name: Disco4G
+	- Platform: Web API
+	- OS: Other
+- Click "Create"
+- You should see the newly generated API Key now (20 characters), note it down as we need it later.
+
+**ZeroTier** (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
+
+Create a free ZeroTier account at: https://my.zerotier.com
+- Click "Create an Account"
+- Fill in a valid e-mail address and chose a password.
+- Click "Create an Account"
+- Go to "Networks" on top
+- Click "Create" to create a new network
+- Click the newly created network
+- You should see the newly generated Network ID on top (16 characters), note it down as we need it later.
 
 # Software
 You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.

@@ -1,12 +1,12 @@
-** Feature Requests **
+**Feature Requests**
 - Automated Uninstaller. Update FAQ.
 - Glympse showing current speed of Disco (if data from GPS module doesn't provide it, maybe calculate it manually)
 - Glympse compass would be cool! (showing direction of Disco in Glympse)
 - Handle Wi-fi disconnections between SC2 <-> tethering device: either reconnect or change to Wi-Fi mode (probably easier). Update FAQ.
-- unplugging of USB modem is not yet handled: need to look into udev (ACTION=="remove") and kill all daemons launched by uavpal_disco.sh, uavpal_glympse.sh (and scripts themselves).
+- unplugging of USB modem is not yet handled: need to look into udev (ACTION=="remove") and kill all daemons launched by uavpal_disco.sh, uavpal_glympse.sh, scripts themselves and kernel modules.
 
-** Minor Improvements/Nice to have **
+**Minor Improvements/Nice to have**
 - NCM/NDISDUP instead of ppp: [Link 1](https://forum.lede-project.org/t/huawei-e3372-with-ncm/11778/2), [Link 2](https://wiki.openwrt.org/doc/recipes/ethernetoverusb_ncm)
 - fix jstest crashes (crashes on event, currently doing clean-up of crash logs to prevent disk space issue)
 - change ntpd to something easier, e.g. http://seriot.ch/ntp.php (no ntpd.conf required)
-- recompile all bins from source, statically linked with original toolchain
+- recompile all bins from source with original toolchain (statically linked)

@@ -10,7 +10,7 @@ Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is 
 **For Hi-Link modems (Huawei E3372*h* type modems) only:**
 
 - Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
-- Go to Settings -> Dial-up -> Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
+- Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
 - Leave all other settings to default
 - If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
 No additional steps are required for E3372*s* modems.

@@ -15,11 +15,11 @@ LED: flashing blue (starting zerotier and trying to reach Disco via zerotier tun
 LED: solid blue (Disco is connected via 4G/LTE)
 6. Plug in FreeFlight Pro device into Skycontroller 2 via USB cable.
 7. Wait for video streams to start (takes between 10 and 20 seconds)
-8. Press the take-off button and fly! 😄 
+8. Press the take-off button and fly! :grinning:
 
 **Switch back to Wi-Fi during flight**
 1. Double press Settings button on Skycontroller 2.\
 LED: flashing green/white for 1 seconds (to indicate switch-over to Wi-Fi mode)\
 LED: flashing red (trying to associate to Disco and obtaining IP address)\
 LED: solid green (Disco is connected via Wi-Fi)
-2. Continue to fly! (on limited range though 😁)
+2. Continue to fly! (on limited range though :confused:)

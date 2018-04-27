@@ -1,16 +1,15 @@
-Installation Wiki
------------------
-**Hardware**
+# Hardware
+
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
 
 ![Modem, Antennas and USB cable](https://image.ibb.co/hWxpwx/Placeholder.jpg)
 
 Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
-For Hi-Link (E3372*h* models) modems:
-	- Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
-		- make sure you set the APN correctly (if unsure, consult your mobile provider to try https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html)
-		- if you are getting an Internet connection via 4G/LTE modem on your PC, you should be all set.
-		- leave all other settings to default (e.g. DHCP Subnet should be 192.168.8.0/24, no admin password)
+**For Hi-Link (E3372*h* models) modems:**\
+- Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
+- make sure you set the APN correctly (if unsure, consult your mobile provider to try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
+- if you are getting an Internet connection via 4G/LTE modem on your PC, you should be all set.
+- leave all other settings to default (e.g. DHCP Subnet should be 192.168.8.0/24, no admin password)
 No additional steps are required for E3372*s* modems.
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as per the photo below. Hot glue works fine.
@@ -23,7 +22,7 @@ The USB cable needs to be plugged into the modem and the *right* USB port of C.H
 
 ![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://image.ibb.co/hWxpwx/Placeholder.jpg)
 
-**Web Accounts**
+# Web Accounts
 Create a free Glympse Developer account at https://developer.glympse.com (optional, if you want GPS real-time location tracking using Glympse App)
 	obtain a free API key
 Create a free ZeroTier account at: https://my.zerotier.com (required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology)
@@ -31,7 +30,7 @@ Create a free ZeroTier account at: https://my.zerotier.com (required to establis
 	default settings are ok, no need to change Subnet, IP range or anything
 
 
-**Software**
+# Software
 You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
 [Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries

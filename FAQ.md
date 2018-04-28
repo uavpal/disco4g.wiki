@@ -18,6 +18,10 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** Are there any other charges than the mobile data?
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
+* **Q:** What happened to the Raspberry Pi?
+* **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
+RIP RPi! :disappointed_relieved: 
+***
 * **Q:** Are there any changes applied to the Huawei E3372h (Hi-Link)?
 * **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
 ***

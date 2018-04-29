@@ -80,10 +80,10 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Use a FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco. First connect via FTP to 192.168.42.1 (no username/password required). Now transfer the disco4g-master folder to the  "/" folder on the Disco.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the softmod.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
-   - `mv /data/ftp/disco4g-master /tmp`
-   - `chmod +x /tmp/disco4g-master/*/*_install.sh`
-   - `/tmp/disco4g-master/disco/disco_install.sh`
-   - `/tmp/disco4g-master/skycontroller2/skycontroller2_install.sh`
+   - `mv /data/ftp/disco4g-master /tmp/disco4g`
+   - `chmod +x /tmp/disco4g/*/*_install.sh`
+   - `/tmp/disco4g/disco/disco_install.sh`
+   - `/tmp/disco4g/skycontroller2/skycontroller2_install.sh`
    - `reboot`
 - Both, Disco and Skycontroller 2, restart automatically.
 -	The 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.

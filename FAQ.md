@@ -1,10 +1,10 @@
-Jump to...\
-[General Questions](#general-questions)\
-[Hardware](#hardware)\
-[Operating Disco over 4G/LTE](#operating-disco-over-4glte)\
-[Software](#software)\
-[Troubleshooting](#troubleshooting)
-
+Jump to...
+- [General Questions](#general-questions)
+- [Hardware](#hardware)
+- [Operating Disco over 4G/LTE](#operating-disco-over-4glte)
+- [Software](#software)
+- [Troubleshooting](#troubleshooting)
+***
 # General Questions
 * **Q:** Awesome! Now with virtually no range limit how can I further increase my flight time?
 * **A:** Search for Parrot Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
@@ -72,6 +72,9 @@ RIP RPi! :disappointed_relieved:
 ***
 * **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
 * **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
+***
+* **Q:** My 4G connection got disconnected even though I had full bars in FreeFlight Pro. Why?
+* **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection! Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. There is no easy way to tell the 4G/LTE signal strength of your Disco. Usually when the video stream starts getting choppy, you are approaching a not spot. If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds.
 ***
 * **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
 * **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!

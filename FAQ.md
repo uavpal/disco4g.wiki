@@ -1,3 +1,10 @@
+# General Questions
+* **Q:** Awesome! Now with virtually no range limit how can I further increase my flight time?
+* **A:** Search for Parrot Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
+***
+* **Q:** My question is not covered in here, can you help me?
+* **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will constantly try to add more relevant questions and answers to this FAQ
+***
 * **Q:** How much data per hour is required? / What bandwidth is required?
 * **A:**
 
@@ -12,11 +19,22 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 * **Q:** Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?
 * **A:** Yes, but has not been thoroughly tested. For best performance 4G/LTE is recommended.
 ***
-* **Q:** Can I use other USB modems than the Huawei E3372?
-* **A:** Technically yes, but the current scripts currently only support the Huawei E3372. You will need to apply the changes required yourself.
-***
 * **Q:** Are there any other charges than the mobile data?
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
+***
+* **Q:** Does this softmod work on the Parrot Bebop 2 as well?
+* **A:** Most probably
+***
+* **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
+* **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+***
+* **Q:** Is uavpal in any way affiliated to Parrot Drones SAS?
+* **A:** Nope.
+***
+
+# Hardware
+* **Q:** Can I use other USB modems than the Huawei E3372?
+* **A:** Technically yes, but the current scripts currently only support the Huawei E3372. You will need to apply the changes required yourself.
 ***
 * **Q:** What happened to the Raspberry Pi?
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
@@ -27,27 +45,6 @@ RIP RPi! :disappointed_relieved:
 ***
 * **Q:** Where should I buy the hardware?
 * **A:** Try aliexpress.com or amazon.com (not affiliated)
-***
-* **Q:** Is uavpal in any way affiliated to Parrot Drones SAS?
-* **A:** Nope.
-***
-* **Q:** Ain't the extra hardware too heavy for the Disco?
-* **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
-***
-* **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
-* **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
-***
-* **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
-* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!
-***
-* **Q:** Awesome! Now with virtually no range limit how can I further increase my flight time?
-* **A:** Search for Parrot Disco Battery Mod on Youtube, some people claim to get more than 1.5 hours of flight time with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
-***
-* **Q:** Will a firmware upgrade "destroy" the softmod?
-* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.
-***
-* **Q:** How to uninstall/remove the softmod?
-* **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
 * **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
 * **A:** Basically, there are two types, E3372*s* and E3372*h*. S (Stick mode) is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
@@ -61,11 +58,24 @@ E3372 Model | LTE Band supported | _should_* work in
 
 *This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
 ***
-* **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
-* **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
+
+# Operating Disco over 4G/LTE
+* **Q:** Ain't the extra hardware too heavy for the Disco?
+* **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
 ***
-* **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
-* **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+* **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
+* **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
+***
+* **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
+* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!
+***
+
+# Software
+* **Q:** Will a firmware upgrade "destroy" the softmod?
+* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.
+***
+* **Q:** How to uninstall/remove the softmod?
+* **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
 * **Q:** How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?
 * **A:** The following scenarios are possible:\
@@ -79,8 +89,10 @@ you can also manually run `zerotier-one -q listpeers`, if there's a IP address n
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
 Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manual.shtml#4_4) (called "moon")
 ***
-* **Q:** Does this softmod work on the Parrot Bebop 2 as well?
-* **A:** Most probably
+
+# Troubleshooting
+* **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
+* **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***
 * **Q:** How can I debug issues on the Disco?
 * **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1
@@ -89,7 +101,3 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **A:** a) You can connect your PC via Wi-Fi to the Disco (see above) and run adb there to connect to Skycontroller 2\
 b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need adb which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.
 ***
-* **Q:** My question is not covered in here, can you help me?
-* **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will try to add more relevant questions and answers to this FAQ
-***
-

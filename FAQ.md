@@ -110,6 +110,9 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
 * **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***
+* **Q:** Skycontroller 2 is trying to connect to a tethering device such as an iPhone, it keeps flashing magenta for some time and is then falling back to green (Wi-Fi mode).
+* **A:** Make sure you set the config files `ssid` and `wpa` correctly. For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
+***
 * **Q:** How can I debug issues on the Disco?
 * **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1
 ***

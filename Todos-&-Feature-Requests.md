@@ -9,7 +9,7 @@
 - Write separate Wiki articles with detailed setup instructions for
    - Glympse Developer Account
    - ZeroTier Account
-- Split FAQ Wiki article into sections: General Questions, Before Buying, Operating Disco over 4G/LTE, Troubleshooting
+~~- Split FAQ Wiki article into sections: General Questions, Before Buying, Operating Disco over 4G/LTE, Troubleshooting~~
 - Video (screen recording) of Installation steps live conducted
 - NCM/NDISDUP instead of ppp: [Link 1](https://forum.lede-project.org/t/huawei-e3372-with-ncm/11778/2), [Link 2](https://wiki.openwrt.org/doc/recipes/ethernetoverusb_ncm)
 - fix jstest crashes (crashes on event, currently doing clean-up of crash logs to prevent disk space issue)

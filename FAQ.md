@@ -70,7 +70,6 @@ RIP RPi! :disappointed_relieved:
 * **Q:** Ain't the extra hardware too heavy for the Disco?
 * **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
 ***
-
 * **Q:** What if the 4G/LTE connection gets interrupted during a flight?
 * **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco in sight so you can take over for a controlled landing.
 ***
@@ -105,6 +104,9 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 ***
 
 # Troubleshooting
+* **Q:** Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?
+* **A:** Give it a firm press and wait for about a second before pressing again.
+***
 * **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
 * **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***

@@ -6,10 +6,10 @@
 - unplugging of USB modem is not yet handled: need to look into udev (ACTION=="remove") and kill all daemons launched by uavpal_disco.sh, uavpal_glympse.sh, scripts themselves and kernel modules.
 
 **Minor Improvements/Nice to have**
-- Write separate Wiki articles with detailed setup instructions for
+- Write separate Wiki articles with more detailed setup instructions (screenshots) for
    - Glympse Developer Account
    - ZeroTier Account
-~~- Split FAQ Wiki article into sections: General Questions, Before Buying, Operating Disco over 4G/LTE, Troubleshooting~~
+- ~~Split FAQ Wiki article into sections: General Questions, Before Buying, Operating Disco over 4G/LTE, Troubleshooting~~
 - Video (screen recording) of Installation steps live conducted
 - NCM/NDISDUP instead of ppp: [Link 1](https://forum.lede-project.org/t/huawei-e3372-with-ncm/11778/2), [Link 2](https://wiki.openwrt.org/doc/recipes/ethernetoverusb_ncm)
 - fix jstest crashes (crashes on event, currently doing clean-up of crash logs to prevent disk space issue)

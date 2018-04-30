@@ -90,6 +90,10 @@ RIP RPi! :disappointed_relieved:
 * **Q:** How to uninstall/remove the softmod?
 * **A:** Reverse the installation steps. We plan to provide a removal script.
 ***
+* **Q:** Can I just reinstall Disco4G? Will anything be overriden?
+* **A:** You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
+Note: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
+***
 * **Q:** How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?
 * **A:** The following scenarios are possible:\
 a) 2 SIMs same carrier - internal connections allowed - DIRECT\

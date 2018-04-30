@@ -85,8 +85,8 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
    - `/tmp/disco4g/disco/disco_install.sh`
    - `/tmp/disco4g/skycontroller2/skycontroller2_install.sh`
    - `reboot`
-- Both, Disco and Skycontroller 2, restart automatically.
--	The 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.
+- Turn off Skycontroller 2, and then turn it on again. It should normally connect to the Disco again (green LED)
+- The Disco's 4G/LTE USB modem should show a steady LED (indicating Internet connection) after about one minute.
 - The Disco will register itself as a new member to ZeroTier (based on the Network ID provided in `zt_networkid`)
 - Use your PC and login to https://my.zerotier.com:
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.

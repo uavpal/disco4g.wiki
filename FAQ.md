@@ -24,13 +24,13 @@ Tip: to switch resolution, change the recording resolution in FreeFlight Pro. If
 Note: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
 ***
 * **Q:** Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?
-* **A:** Yes, but has not been thoroughly tested. For best performance 4G/LTE is recommended.
+* **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
 ***
 * **Q:** Are there any other charges than the mobile data?
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
 * **Q:** Does this softmod work on the Parrot Bebop 2 as well?
-* **A:** Most probably
+* **A:** Most probably, though we have not tested it. You will need to require the necessary changes to the scripts yourself. Try it and drop us a note! We would love to hear from you!
 ***
 * **Q:** Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
@@ -41,7 +41,7 @@ Note: the data usage will arise on both SIM cards, depending on your operator. H
 
 # Hardware
 * **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
-* **A:** Basically, there are two types, E3372*s* and E3372*h*. S (Stick mode) is preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
+* **A:** There are basically two modem types, E3372*s* and E3372*h*. S (Stick mode) is highly preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
 Then, there are different models: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
 
 E3372 Model | LTE Band supported | _should_* work in
@@ -53,7 +53,7 @@ E3372 Model | LTE Band supported | _should_* work in
 *This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
 ***
 * **Q:** Can I use other USB modems than the Huawei E3372?
-* **A:** Technically yes, but the current scripts currently only support the Huawei E3372. You will need to apply the changes required yourself.
+* **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.
 ***
 * **Q:** What happened to the Raspberry Pi?
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
@@ -62,13 +62,13 @@ RIP RPi! :disappointed_relieved:
 * **Q:** Are there any changes applied to the Huawei E3372h (Hi-Link)?
 * **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
 ***
-* **Q:** Where should I buy the hardware?
+* **Q:** Where can I purchase the hardware?
 * **A:** Try aliexpress.com or amazon.com (not affiliated)
 ***
 
 # Operating Disco over 4G/LTE
-* **Q:** Ain't the extra hardware too heavy for the Disco?
-* **A:** No, the modem with cable and antennas is 43g only. The Disco can handle it without a problem.
+* **Q:** Isn't the extra hardware too heavy for the Disco?
+* **A:** No, the modem with cable and antennas only weighs 43g. The Disco can handle it without a problem.
 ***
 * **Q:** What if the 4G/LTE connection gets interrupted during a flight?
 * **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco in sight so you can take over for a controlled landing.
@@ -77,10 +77,10 @@ RIP RPi! :disappointed_relieved:
 * **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. There is no easy way to tell the 4G/LTE signal strength of your Disco. 
 ***
 * **Q:** What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?
-* **A:** The LED on Skycontroller 2 will start to flash red. There is currently no auto-reconnect. But you can manually switch into Wi-Fi mode and then back to 4G/LTE mode. This will re-initiate the Wi-Fi connection to your tethering device.
+* **A:** The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
 ***
-* **Q:** I cannot fly past the 2 km mark, my Disco turns around. Why?
-* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the min altitude!
+* **Q:** I can't seem to fly past the 2 km mark without my Disco turning around. Why?
+* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the minimum altitude!
 ***
 
 # Software
@@ -111,8 +111,8 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **Q:** Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?
 * **A:** Give it a firm press and wait for about a second before pressing again.
 ***
-* **Q:** When I double press Settings on Skycontroller 2, the Settings dialog appears quickly on FreeFlight Pro?
-* **A:** Yes, the Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
+* **Q:** Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?
+* **A:** The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***
 * **Q:** Skycontroller 2 is trying to connect to a tethering device such as an iPhone, it keeps flashing magenta for some time and is then falling back to green (Wi-Fi mode).
 * **A:** Make sure you set the config files `ssid` and `wpa` correctly. For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.

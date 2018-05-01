@@ -1,5 +1,5 @@
 **Feature Requests**
-- Automated Uninstaller. Update FAQ.
+- ~~Automated Uninstaller~~
 - Glympse showing current speed of Disco (if data from GPS module doesn't provide it, maybe calculate it manually)
 - Glympse compass would be cool! (showing direction of Disco in Glympse)
 - Handle Wi-fi disconnections between SC2 <-> tethering device: either reconnect or change to Wi-Fi mode (probably easier). Update FAQ.

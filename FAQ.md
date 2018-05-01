@@ -87,8 +87,8 @@ RIP RPi! :disappointed_relieved:
 * **Q:** Will a firmware upgrade "destroy" the softmod?
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.
 ***
-* **Q:** How to uninstall/remove the softmod?
-* **A:** Reverse the installation steps. We plan to provide a removal script.
+* **Q:** Is it possible to uninstall/remove the softmod?
+* **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)
 ***
 * **Q:** Can I just reinstall Disco4G? Will anything be overriden?
 * **A:** You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.

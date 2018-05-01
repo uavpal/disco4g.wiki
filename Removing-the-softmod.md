@@ -1,0 +1,18 @@
+In case you want to entirely remove the Disco4G softmod from your Disco and Skycontroller 2, follow the instructions below.
+
+You need a PC for the removal. These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
+
+- [Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries
+- Unzip contents (the extraction process automatically creates a new folder "disco4g-master")
+- Turn on your Disco.
+- Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
+- Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
+- Use a FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco. First connect via FTP to 192.168.42.1 (no username/password required). Now transfer the disco4g-master folder to the  "/" folder on the Disco.
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the softmod.
+   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
+   - `mv /data/ftp/disco4g-master /tmp/disco4g`
+   - `chmod +x /tmp/disco4g/*/*_uninstall.sh`
+   - `/tmp/disco4g/disco/disco_uninstall.sh`
+   - `/tmp/disco4g/skycontroller2/skycontroller2_uninstall.sh`
+   - `reboot`
+- It's safe to turn off the Disco and Skycontroller 2 manually now.

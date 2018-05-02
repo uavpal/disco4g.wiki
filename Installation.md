@@ -4,24 +4,24 @@ Get the hardware needed (see [Hardware under Requirements](https://github.com/ua
 
 ![Modem, Antennas and USB cable](https://preview.ibb.co/j4pbbx/disco4g_hardware.jpg)
 
-Identify the type of your E3372 4G/LTE USB modem by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
+Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
 
 ![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 **For Hi-Link modems (Huawei E3372*h* type modems) only:**
 
-- Try the modem on a PC first. A web browser should open automatically, or you can navigate manually to http://192.168.8.1
+- Try the modem on a PC first. A web browser should automatically open, otherwise browse to http://192.168.8.1 or http://192.168.0.1 (dependent on model).
 - Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
 - Leave all other settings to default
 - If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
 No additional steps are required for E3372*s* modems.
 
-If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as per the photo below. Hot glue works fine.
+If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.
 
 ![Closeup of canopy cover inside with modem, antennas, glue](https://preview.ibb.co/m6VhGx/disco4g_distance_antennas.jpg)
 
-The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as per the photo below. The USB ports are a bit wonky, to prevent the cable from falling out during a flight, we recommend to either
-- put a drop of glue on the plugged-in cable (make sure you can still put in and take out the battery), or
+The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as shown in the photo below. As the USB ports are a bit wonky, you might want to prevent the cable from falling out during a flight. We recommend to either
+- put a drop of glue on the plugged-in cable (make sure you can still insert and remove the battery), or
 - use the battery itself to keep the cable snugly plugged it. This works best with an angle cable and the battery slightly elevated (hint: put some bedding below the battery)
 
 ![Modem plugged into C.H.U.C.K. showing battery pushing it in](https://preview.ibb.co/jp9ypH/disco4g_usb_angle_cable.jpg)
@@ -29,11 +29,11 @@ The USB cable needs to be plugged into the modem and the *right* USB port of C.H
 # Web Accounts
 
 ## Glympse
-**&rarr; optional, if you want GPS real-time location tracking using Glympse App**
+**&rarr; Optional, if you want GPS real-time location tracking using Glympse App**
 
 Create a free Glympse Developer account at https://developer.glympse.com/account/create
-- Fill in form including a valid e-mail address.
-- E-mail for verification is sent, click the "Verify Sign-up" link inside the e-mail.
+- Complete the form using a valid e-mail address.
+- Once verification e-mail is sent, click the "Verify Sign-up" link inside.
 - You will see "Your account has now been verified. Welcome aboard!"
 - Click "MY ACCOUNT" on top right and the "My Apps"
 - Click "New Application (+)"
@@ -46,7 +46,7 @@ Create a free Glympse Developer account at https://developer.glympse.com/account
 [Get the Glympse App](http://www.glympse.com/get-glympse-app/) for your mobile phone.
 
 ## ZeroTier
-**&rarr; required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology**
+**&rarr; Required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology**
 
 Create a free ZeroTier account at: https://my.zerotier.com
 - Click "Create an Account"
@@ -77,7 +77,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Turn on your Disco with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
-- Use a FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
+- Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - Windows users: you have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
    - Transfer the disco4g-master folder to the "/" folder on the Disco.

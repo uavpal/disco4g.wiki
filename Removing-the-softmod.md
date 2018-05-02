@@ -7,7 +7,7 @@ You need a PC for the removal. These instructions should work on the latest OS v
 - Turn on your Disco.
 - Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
-- Use a FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
+- Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - Windows users: you have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
    - Transfer the disco4g-master folder to the "/" folder on the Disco.

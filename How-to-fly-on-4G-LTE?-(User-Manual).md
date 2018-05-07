@@ -23,3 +23,5 @@ LED: flashing green/white for 1 seconds (to indicate switch-over to Wi-Fi mode)\
 LED: flashing red (trying to associate to Disco and obtaining IP address)\
 LED: solid green (Disco is connected via Wi-Fi)
 2. Continue to fly! (on limited range though :confused:)
+
+*Note:* It is not advised to switch to Wi-Fi while the Disco is just above the take off point. Switching to Wi-Fi will cause 4G/LTE to disconnect, which will put the Disco into Return-To-Home mode. As it's already above the take off point, it will initiate circular landing. In case the switch-over to Wi-Fi (around 5-10 seconds) takes too long, the circular landing might end in a unplanned tree visit.

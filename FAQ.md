@@ -17,11 +17,13 @@ Jump to...
 
 Video stream resolution | Data usage | Bandwidth required
 --- | --- | ---
-720p | ~1.1 GB/hour | ~2.4 Mbit/s
-1080p | ~2.2 GB/hour | ~4.8 Mbit/s
+480p | ~1.1 GB/hour | ~2.4 Mbit/s
+720p | ~2.2 GB/hour | ~4.8 Mbit/s
 
-Tip: to switch resolution, change the recording resolution in FreeFlight Pro. If recording is set to 1080p, the live video stream will be 720p (and vice-versa)\
-Note: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
+*Tip*: to switch resolution, change the recording resolution in FreeFlight Pro.\
+If recording is set to 1080p, the live video stream will be 480p (default in FeeFlight Pro)\
+If recording is set to 720, the live video stream will be 720p\
+*Note*: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
 ***
 * **Q:** Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?
 * **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.

@@ -2,6 +2,7 @@
 - ~~Automated Uninstaller~~
 - Glympse showing current speed of Disco (if data from GPS module doesn't provide it, maybe calculate it manually)
 - Glympse compass would be cool! (showing direction of Disco in Glympse)
+- Some data only SIM don't allow sending SMS - use Pushbullet instead as free service for Push Notifications (config file with API key required)
 - Handle Wi-fi disconnections between SC2 <-> tethering device: either reconnect or change to Wi-Fi mode (probably easier). Update FAQ.
 - unplugging of USB modem is not yet handled: need to look into udev (ACTION=="remove") and kill all daemons launched by uavpal_disco.sh, uavpal_glympse.sh, scripts themselves and kernel modules.
 

@@ -110,6 +110,13 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 ***
 
 # Troubleshooting
+* **Q:** <a name="indirectconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>
+* **A:** Most probably, because zerotier needs to relay the connection via public Internet. Try the following to increase your chance for a direct connection:
+   - The SIM in your E3372 and your phone should be from the same operator
+   - Ideally both SIMs should be on the same plan, i.e. both SIMs should be configured with the same APN (might not be possible if one is prepaid and the other postpaid).
+   - 100% chance for a direct connection if the SIM in the E3372 has a public IP (in most cases not required)
+   - E3372*s* modems get a better chance for a direct connection than E3372*h* modems, see [this FAQ entry](#e3372models)
+***
 * **Q:** Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?
 * **A:** Give it a firm press and wait for about a second before pressing again.
 ***

@@ -99,6 +99,10 @@ RIP RPi! :disappointed_relieved:
 * **A:** You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
 Note: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
 ***
+* **Q:** I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?
+* **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.
+However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
+***
 * **Q:** How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?
 * **A:** The following scenarios are possible:\
 a) 2 SIMs same carrier - internal connections allowed - DIRECT\

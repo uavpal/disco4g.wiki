@@ -127,6 +127,12 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **Q:** Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?
 * **A:** Give it a firm press and wait for about a second before pressing again.
 ***
+* **Q:** I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?
+* **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)
+   - Some SIMs are "data-only" and don't allow you to send SMS. This is a restriction imposed by your mobile network operator. We plan to offer an alternative using Push Notifications in future. You can perfectly fly your Disco4G without Glympse.
+   - Some users have reported it worked when omitting the international prefix or just the "+" in front of the number in the `conf/phonenumber` file.
+   - The phone number in `conf/phonenumber` should be the device where you want to receive the SMS with the link (and not the Disco's SIM phone number itself).
+***
 * **Q:** Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?
 * **A:** The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***

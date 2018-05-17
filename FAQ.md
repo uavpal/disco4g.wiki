@@ -60,6 +60,17 @@ E3372 Model | LTE Band supported | _should_* work in
 * **Q:** Can I use other USB modems than the Huawei E3372?
 * **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.
 ***
+* **Q:** What does the Huawei E3372 modem's LED indicate?
+* **A:**
+   - Green, flashing twice every 2s: The USB-Modem is powered on.
+   - Green, flashing once every 0.2s: The software of the USB-Modem is beingupgraded.
+   - Green, flashing once every 2s: The USB-Modem is registering with a 2G network.
+   - Cyan, flashing once every 2s: The USB-Modem is registering with a 3G/3G+network.
+   - Blue, flashing once every 2s: The USB-Modem is registering with a 4G network.
+   - Green, solid: The USB-Modem is connected to a 2G network.
+   - Cyan, solid: The USB-Modem is connected to a 3G/3G+ network.
+   - Blue, solid: The USB-Modem is connected to a 4G network.
+***
 * **Q:** What happened to the Raspberry Pi?
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
 RIP RPi! :disappointed_relieved: 

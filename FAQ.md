@@ -79,7 +79,7 @@ RIP RPi! :disappointed_relieved:
 * **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
 ***
 * **Q:** Where can I purchase the hardware?
-* **A:** Try aliexpress.com or amazon.com (not affiliated)
+* **A:** Try aliexpress.com, ebay.com or amazon.com (not affiliated)
 ***
 
 # Operating Disco over 4G/LTE

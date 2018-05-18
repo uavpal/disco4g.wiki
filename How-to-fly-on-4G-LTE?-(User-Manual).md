@@ -9,7 +9,7 @@
 3. Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot")
 4. Start the SkyController 2 and wait until it's connected to the Disco via Wi-Fi (LED: green solid)
 5. Double press Settings button on Skycontroller 2.\
-LED: flashing blue/white for 1 seconds (to indicate switch-over to 4G/LTE mode)
+LED: flashing blue/white for 1 seconds (to indicate switch-over to 4G/LTE mode)\
 LED: flashing magenta (trying to associate to mobile Wi-Fi hotspot and obtaining IP address)\
 LED: flashing blue (starting zerotier and trying to reach Disco via zerotier tunnel)\
 LED: solid blue (Disco is connected via 4G/LTE)

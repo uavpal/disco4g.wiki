@@ -63,7 +63,7 @@ E3372 Model | LTE Band supported | _should_* work in
 * **Q:** What does the Huawei E3372 modem's LED indicate?
 * **A:**
    - Green, flashing twice every 2s: The USB-Modem is powered on.
-   - Green, flashing once every 0.2s: The software of the USB-Modem is beingupgraded.
+   - Green, flashing once every 0.2s: The software of the USB-Modem is being upgraded.
    - Green, flashing once every 2s: The USB-Modem is registering with a 2G network.
    - Cyan, flashing once every 2s: The USB-Modem is registering with a 3G/3G+network.
    - Blue, flashing once every 2s: The USB-Modem is registering with a 4G network.

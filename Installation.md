@@ -9,7 +9,7 @@ Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover
 ![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
 
 **For Hi-Link modems (Huawei E3372*h* type modems) only:**
-
+- Note: Hi-Link modems are [not recommended](https://github.com/uavpal/disco4g/wiki/FAQ#e3372models)!
 - Try the modem on a PC first. A web browser should automatically open, otherwise browse to http://192.168.8.1 or http://192.168.0.1 (dependent on model).
 - Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
 - Leave all other settings to default

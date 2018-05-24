@@ -151,6 +151,15 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.
 ***
+* **Q:** <a name="binmode">Why does the installer script return `file not found`?</a>
+* **A:** The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/disco4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.
+***
+* **Q:** <a name="blueflashing">Why does Skycontroller 2's LED keeps flashing blue for minutes until it switches back into Wi-Fi mode (green LED)?</a>
+* **A:** This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Disco. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
+   - Two members need to be listed (Disco and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
+   - Both need to be authorized (checkbox "Auth?" should be set).
+   - Both need to have "Allow Ethernet Bridging" enabled (click the screwdriver icon)
+***
 * **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
 * **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)
    - Some SIMs are "data-only" and don't allow you to send SMS. This is a restriction imposed by your mobile network operator. We plan to offer an alternative using Push Notifications in future. You can perfectly fly your Disco4G without Glympse.

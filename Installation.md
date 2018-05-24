@@ -75,8 +75,9 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw)
 - Ensure there is sufficient storage available on the Disco. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
 - Turn on your Disco with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
-- Turn on SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
-- Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456)
+- Ensure no device is plugged into Skycontroller 2 via USB cable.
+- Turn on Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED).
+- Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - You have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
@@ -95,7 +96,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
    - You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")
    - Click the screwdriver icon and enable "Allow Ethernet Bridging".
-- Turn On SkyController 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
+- Turn On Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot"), ensure the Network Name (SSID) and Passphrase (WPA Key) match the configuration files `ssid` and `wpa` from above.
 - Double press the Settings button on Skycontroller 2 (give it a firm press and wait for about a second before pressing again).
 - Wait for Skycontroller 2's LED to go flashing blue

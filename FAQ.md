@@ -114,7 +114,7 @@ Note: A reinstallation does not require re-authentication in the ZeroTier Web in
 * **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
-* **Q:** <a name="ztdriect">How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
+* **Q:** <a name="ztdirect">How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
 * **A:** The following scenarios are possible:\
 a) 2 SIMs same carrier - internal connections allowed - DIRECT\
 b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\

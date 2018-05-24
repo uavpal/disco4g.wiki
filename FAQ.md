@@ -149,7 +149,8 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
    - E3372*s* modems get a better chance for a direct connection than E3372*h* modems, see [this FAQ entry](#e3372models)
 ***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
-* **A:** Give it a firm press and wait for about a second before pressing again.
+* **A:** Give it a firm press and wait for about a second before pressing again.\
+If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation). There seems to be an issue whereby in rare cases the installation script returns "All done! :)", but not all files have been copied successfully to Skycontroller 2.
 ***
 * **Q:** <a name="binmode">Why does the installer script return `file not found`?</a>
 * **A:** The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/disco4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.
@@ -158,7 +159,7 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
 * **A:** This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Disco. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
    - Two members need to be listed (Disco and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
    - Both need to be authorized (checkbox "Auth?" should be set).
-   - Both need to have "Allow Ethernet Bridging" enabled (click the screwdriver icon)
+   - Both need to have "Allow Ethernet Bridging" enabled (click the screwdriver icon).
 ***
 * **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
 * **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)

@@ -28,6 +28,19 @@ If recording is set to 1080p, the live video stream will be 480p (default in Fee
 If recording is set to 720, the live video stream will be 720p\
 *Note*: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
 ***
+* **Q:** <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
+* **A:** Absolutely! All you need is to open the Glympse link received via SMS once the Disco is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\
+If you never want to use the option for 4G/LTE video/controls/telemetry, you can *ignore* the following [installation steps](https://github.com/uavpal/disco4g/wiki/Installation) entirely:
+   - A mobile tethering device is not required.
+   - ZeroTier account does not need to be created.
+   - The following config files do not require to be set:
+      - `disco/uavpal/conf/zt_networkid`
+      - `skycontroller2/uavpal/conf/wpa`
+      - `skycontroller2/uavpal/conf/ssid`
+      - `skycontroller2/uavpal/conf/zt_networkid`
+   - `/tmp/disco4g/skycontroller2/skycontroller2_install.sh` does not need to be run (double pressing the Settings button will have no effect)
+   - All steps after `reboot` can be ignored
+***
 * **Q:** <a name="3gswitchover">Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?</a>
 * **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
 ***

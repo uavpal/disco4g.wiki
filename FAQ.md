@@ -159,7 +159,7 @@ If it still does not work and never worked before, repeat the [installation step
 * **A:** This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Disco. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
    - Two members need to be listed (Disco and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
    - Both need to be authorized (checkbox "Auth?" should be set).
-   - Both need to have "Allow Ethernet Bridging" enabled (click the screwdriver icon).
+   - Both need to have "Allow Ethernet Bridging" enabled (click the wrench icon).
 ***
 * **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
 * **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)

@@ -95,7 +95,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Use your PC and login to https://my.zerotier.com:
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
    - You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")
-   - Click the screwdriver icon and enable "Allow Ethernet Bridging".
+   - Click the wrench icon and enable "Allow Ethernet Bridging".
 - Turn On Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot"), ensure the Network Name (SSID) and Passphrase (WPA Key) match the configuration files `ssid` and `wpa` from above.
 - Double press the Settings button on Skycontroller 2 (give it a firm press and wait for about a second before pressing again).
@@ -104,7 +104,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Use your PC and login to https://my.zerotier.com:
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
    - You should see a new member here, your Skycontroller 2. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "skycontroller2")
-   - Click the screwdriver icon and enable "Allow Ethernet Bridging".
+   - Click the wrench icon and enable "Allow Ethernet Bridging".
 - Power off the Disco and Skycontroller 2.
 - Proceed with [How to fly on 4G LTE? (User Manual)](https://github.com/uavpal/disco4g/wiki/How-to-fly-on-4G-LTE%3F-(User-Manual)) to test the Disco4G softmod end-to-end.
 

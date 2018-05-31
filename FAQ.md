@@ -114,7 +114,8 @@ RIP RPi! :disappointed_relieved:
 
 # Software
 * **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
-* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.
+* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
+If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Downgrade-Parrot-Disco-Firmware-1.7.0-to-1.4.1).
 ***
 * **Q:** <a name="removal">Is it possible to uninstall/remove the softmod?</a>
 * **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)

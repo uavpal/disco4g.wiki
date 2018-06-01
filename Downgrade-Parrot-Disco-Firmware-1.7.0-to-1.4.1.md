@@ -12,7 +12,7 @@
 - Wait for about 3 minutes while the Disco firmware gets downgraded (the Disco will reboot 3 times).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the downgrade process is completed.
 
-If the softmod was installed before under 1.4.1 and you want to use it again, run the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation) again, however:
+If the 4G/LTE softmod was installed before under 1.4.1 and you want to use it again, run the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation) again, however:
 - Make sure you update the config files again before uploading via ftp
 - Only follow the installation steps until (and including) `/tmp/disco4g/disco/disco_install.sh`
 - Restart your Disco after that and ignore the rest of the steps.

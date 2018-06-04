@@ -1,5 +1,6 @@
 - Download [https://firmware.parrot.com/Drones/090e/1.4.1/ALL/disco_update.plf](https://firmware.parrot.com/Drones/090e/1.4.1/ALL/disco_update.plf)
-- Turn on your Disco
+- Make sure nothing is plugged into the Disco's USB ports!
+- Turn on your Disco.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Disco.
    - Connect via FTP to 192.168.42.1 (**IMPORTANT: use Port 51 instead of the default 21!** no username/password required)

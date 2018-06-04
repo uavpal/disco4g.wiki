@@ -178,7 +178,8 @@ If it still does not work and never worked before, repeat the [installation step
    - For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
 ***
 * **Q:** <a name="discodebug">How can I debug issues on the Disco?</a>
-* **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1
+* **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1\
+On Disco firmware 1.7.0 and newer: Double press the Disco's power button first to enable the telnet server.
 ***
 * **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
 * **A:** a) You can connect your PC via Wi-Fi to the Disco (see above) and run adb there to connect to Skycontroller 2\

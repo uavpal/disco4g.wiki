@@ -13,7 +13,8 @@
 - Wait for about 3 minutes while the Disco firmware gets downgraded (the Disco will reboot 3 times).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the downgrade process is completed.
 
-If the 4G/LTE softmod was installed before under 1.4.1 and you want to use it again, run the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation) again, however:
-- Make sure you update the config files again before uploading via ftp
-- Only follow the installation steps until (and including) `/tmp/disco4g/disco/disco_install.sh`
-- Restart your Disco after that and ignore the rest of the steps.
+*Note:* After downgrading, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
+The only way to get rid of this message is by clearing the App's data container.
+
+Android: Settings -> Apps -> FreeFlight Pro -> Storage -> Clear Data\
+iOS: removing and reinstalling the App seems to be the easiest way...

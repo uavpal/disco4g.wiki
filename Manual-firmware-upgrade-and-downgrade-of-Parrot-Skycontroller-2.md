@@ -25,7 +25,7 @@ Firmware Version | Download Link | MD5
    - `/data/ftp/internal_000/adb connect ${sc2_wifi_ip}:9050`\
    Repeat this commend until it returns "connected".
    - `/data/ftp/internal_000/adb push /data/ftp/internal_000/mpp_update.plf /update/`
-   - `adb shell`
+   - `/data/ftp/internal_000/adb adb shell`
       - `/usr/bin/pinst_trigger 1`
       - `reboot`
    - `rm /data/ftp/internal_000/adb /data/ftp/internal_000/mpp_update`

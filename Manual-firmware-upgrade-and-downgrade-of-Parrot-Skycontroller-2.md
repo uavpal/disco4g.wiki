@@ -28,7 +28,7 @@ Firmware Version | Download Link | MD5
    - `/data/ftp/internal_000/adb shell`
       - `/usr/bin/pinst_trigger 1`
       - `reboot`
-   - `rm /data/ftp/internal_000/adb /data/ftp/internal_000/mpp_update`
+   - `rm /data/ftp/internal_000/adb /data/ftp/internal_000/mpp_update.plf`
 - You can restart the Disco now. Skycontroller 2 should automatically re-connect to your Disco once the firmware installation is completed.
 
 *Note:* After downgrading, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.

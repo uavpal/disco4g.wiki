@@ -1,5 +1,3 @@
-## THIS ARTICLE IS WORK IN PROGRESS AND NOT COMPLETED - DO NOT TRY IT YET!!!!
-
 - Download the Skycontroller 2 firmware you want to install:
 
 Firmware Version | Download Link | MD5

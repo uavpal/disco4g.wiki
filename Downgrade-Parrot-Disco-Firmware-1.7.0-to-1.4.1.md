@@ -17,7 +17,7 @@ Firmware Version | Download Link | MD5
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Disco.
    - Connect via FTP to 192.168.42.1 (**IMPORTANT: use Port 51 instead of the default 21!** no username/password required)
    - Transfer disco_update.plf to the "/" folder on the Disco.
-- Double press the Disco's power button to enable telnet (this is a new "feature" of firmware 1.7.0)
+- On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to downgrade the firmware.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `/usr/bin/pinst_trigger 1`

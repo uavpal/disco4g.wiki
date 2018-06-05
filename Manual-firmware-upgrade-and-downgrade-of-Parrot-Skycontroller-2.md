@@ -1,19 +1,20 @@
 ## THIS ARTICLE IS WORK IN PROGRESS AND NOT COMPLETED - DO NOT TRY IT YET!!!!
 
-- Download the Skycontroller 2 firmware you want to install
+- Download the Skycontroller 2 firmware you want to install:
 
-Version | Download | MD5
+Firmware Version | Download Link | MD5
 --- | --- | ---
-1.0.7 | https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf | c341021931ade857c41023b581135f46
-1.0.6 | https://firmware.parrot.com/Drones/090f/1.0.6/ALL/mpp_update.plf | 9b41ba4b8dfb9b5b8b575b7298afbd45
-1.0.4 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.4/mpp_update.plf | 2d95d3c6f4419b852775e44b9c3e633b
-1.0.3 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.3/mpp_update.plf | 3170bd26df128f8fbdced5ca6d2f9704
-1.0.2 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.2/mpp_update.plf | 4b68316f9fa011b64badd1a61cd6beda
+1.0.7 | [mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf) | c341021931ade857c41023b581135f46
+1.0.6 | [mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.6/ALL/mpp_update.plf) | 9b41ba4b8dfb9b5b8b575b7298afbd45
+1.0.4 | [mpp_update.plf](https://uavpal.com/dwl/firmware/skycontroller2/1.0.4/mpp_update.plf) | 2d95d3c6f4419b852775e44b9c3e633b
+1.0.3 | [mpp_update.plf](https://uavpal.com/dwl/firmware/skycontroller2/1.0.3/mpp_update.plf) | 3170bd26df128f8fbdced5ca6d2f9704
+1.0.2 | [mpp_update.plf](https://uavpal.com/dwl/firmware/skycontroller2/1.0.2/mpp_update.plf) | 4b68316f9fa011b64badd1a61cd6beda
 
 - Download the tool [adb](https://github.com/uavpal/disco4g/raw/master/disco/uavpal/bin/adb)
 - Turn on your Disco.
 - Turn on your Skycontroller 2.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
+- Wait for the Skycontroller 2 to connect to Disco via Wi-Fi (green solid LED on the controller).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Disco.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - Transfer mpp_update.plf and adb to the "/internal_000" folder on the Disco.
@@ -21,7 +22,9 @@ Version | Download | MD5
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to downgrade the firmware.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `chmod +x /data/ftp/internal_000/adb`
-   - `/data/ftp/internal_000/adb connect ...` until "connected?"
+   - `sc2_wifi_ip=$(netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1)`
+   - `/data/ftp/internal_000/adb connect ${sc2_wifi_ip} 9050` repeat until "connected?"
+   - `/data/ftp/internal_000/adb push /data/ftp/internal_000/mpp_update.plf /update/`
    - `adb shell`
       - `/usr/bin/pinst_trigger 1`
       - `reboot`

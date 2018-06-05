@@ -27,7 +27,7 @@ Firmware Version | Download Link | MD5
    - `/data/ftp/internal_000/adb push /data/ftp/internal_000/mpp_update.plf /update/`
    - `/data/ftp/internal_000/adb shell`
       - `/usr/bin/pinst_trigger 1`
-      - `reboot`
+      - `reboot && exit`
    - `rm /data/ftp/internal_000/adb /data/ftp/internal_000/mpp_update.plf`
 - You can restart the Disco now. Skycontroller 2 should automatically re-connect to your Disco once the firmware installation is completed.
 

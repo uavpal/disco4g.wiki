@@ -4,10 +4,10 @@ Firmware Version | Download Link | MD5
 --- | --- | ---
 1.7.0 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.7.0/ALL/disco_update.plf) | 40de596a2f3f56fea05f69665936a4d4
 1.4.1 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.4.1/ALL/disco_update.plf) | 1bfa82f7ecaa0a6ac2257e8dd0484ffe
-1.3.0 | [disco_update.plf](https://uavpal.com/htdocs/dwl/firmware/disco/1.3.0/disco_update.plf) | d45916ba223b4e4d7757f84f333405fa
-1.2.1 | [disco_update.plf](https://uavpal.com/htdocs/dwl/firmware/disco/1.2.1/disco_update.plf) | 0c71ae949c55b4f87d444f66a0c850a5
-1.1.1 | [disco_update.plf](https://uavpal.com/htdocs/dwl/firmware/disco/1.1.1/disco_update.plf) | f3844177de032d08132c4eaf4823b3aa
-1.1.0 | [disco_update.plf](https://uavpal.com/htdocs/dwl/firmware/disco/1.1.0/disco_update.plf) | f10bb6cee5562609360348194d61514d
+1.3.0 | [disco_update.plf](https://uavpal.com/dwl/firmware/disco/1.3.0/disco_update.plf) | d45916ba223b4e4d7757f84f333405fa
+1.2.1 | [disco_update.plf](https://uavpal.com/dwl/firmware/disco/1.2.1/disco_update.plf) | 0c71ae949c55b4f87d444f66a0c850a5
+1.1.1 | [disco_update.plf](https://uavpal.com/dwl/firmware/disco/1.1.1/disco_update.plf) | f3844177de032d08132c4eaf4823b3aa
+1.1.0 | [disco_update.plf](https://uavpal.com/dwl/firmware/disco/1.1.0/disco_update.plf) | f10bb6cee5562609360348194d61514d
 1.0.5 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.0.5/ALL/disco_update.plf) | 37dbff196db0ed6d97ee182abf2da37d
 1.0.3 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.0.3/ALL/disco_update.plf) | fda7778397cea3f5dd9a2ac34d5ba7b3
 

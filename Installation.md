@@ -63,9 +63,9 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - [Download .zip archive](https://github.com/uavpal/disco4g/archive/master.zip) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "disco4g-master" or "disco4g-x.y", where by x.y is the release version number)
 - Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the files, read the description inside the file and replace the first line's example with your own setting. 
-   - `disco/uavpal/conf/glympse_apikey` (only required if you want GPS tracking via Glympse App)
-   - `disco/uavpal/conf/phonenumber` (only required if you want GPS tracking via Glympse App)
-   - `disco/uavpal/conf/pushbullet` (only required if you want GPS tracking via Glympse App)
+   - `disco/uavpal/conf/glympse_apikey` (only required for GPS tracking via Glymps)
+   - `disco/uavpal/conf/phonenumber` (only required for GPS tracking via Glymps)
+   - `disco/uavpal/conf/pushbullet` (only required for GPS tracking via Glympse)
    - `disco/uavpal/conf/apn` (not required for E3372 modems with firmware 22.x)
    - `disco/uavpal/conf/zt_networkid`
    - `skycontroller2/uavpal/conf/wpa`

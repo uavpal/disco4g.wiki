@@ -125,7 +125,8 @@ If you want to downgrade the Disco's firmware, have a look at the steps [here](h
 Note: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
 ***
 * **Q:** <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
-* **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.
+* **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.\
+Do not change the config file zt_networkid, it will not be picked up by zerotier. If you need to change your network ID, do a complete removal and reinstall.\
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
 * **Q:** <a name="ztdirect">How do I know if zerotier creates a direct connection betweeen Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>

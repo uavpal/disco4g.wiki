@@ -1,6 +1,15 @@
 ## THIS ARTICLE IS WORK IN PROGRESS AND NOT COMPLETED - DO NOT TRY IT YET!!!!
 
-- Download latest Skycontroller 2 firmware 1.0.7 [https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf)
+- Download the Skycontroller 2 firmware you want to install
+
+Version | Download | MD5
+--- | --- | ---
+1.0.7 | https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf | c341021931ade857c41023b581135f46
+1.0.6 | https://firmware.parrot.com/Drones/090f/1.0.6/ALL/mpp_update.plf | 9b41ba4b8dfb9b5b8b575b7298afbd45
+1.0.4 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.4/mpp_update.plf | 2d95d3c6f4419b852775e44b9c3e633b
+1.0.3 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.3/mpp_update.plf | 3170bd26df128f8fbdced5ca6d2f9704
+1.0.2 | https://uavpal.com/dwl/firmware/skycontroller2/1.0.2/mpp_update.plf | 4b68316f9fa011b64badd1a61cd6beda
+
 - Download the tool [adb](https://github.com/uavpal/disco4g/raw/master/disco/uavpal/bin/adb)
 - Turn on your Disco.
 - Turn on your Skycontroller 2.

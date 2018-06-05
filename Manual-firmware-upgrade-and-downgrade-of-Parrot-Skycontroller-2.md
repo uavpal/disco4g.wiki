@@ -22,7 +22,7 @@ Firmware Version | Download Link | MD5
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `chmod +x /data/ftp/internal_000/adb`
    - `sc2_wifi_ip=$(netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1)`
-   - `/data/ftp/internal_000/adb connect ${sc2_wifi_ip} 9050`\
+   - `/data/ftp/internal_000/adb connect ${sc2_wifi_ip}:9050`\
    Repeat this commend until it returns "connected".
    - `/data/ftp/internal_000/adb push /data/ftp/internal_000/mpp_update.plf /update/`
    - `adb shell`

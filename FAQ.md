@@ -96,8 +96,8 @@ A conversion between Stick and Hi-Link mode is possible in most cases, but the p
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
 RIP RPi! :disappointed_relieved: 
 ***
-* **Q:** <a name="dmz">Are there any changes applied to the Huawei E3372h (Hi-Link)?</a>
-* **A:** Yes, we enable DMZ mode on Hi-Link modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
+* **Q:** <a name="dmz">Are there any changes applied to the Huawei E3372 modem?</a>
+* **A:** Yes, we enable (the undocumented) DMZ mode on Hi-Link (firmware 22.x) modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
 ***
 * **Q:** <a name="buywhere">Where can I purchase the hardware?</a>
 * **A:** Try aliexpress.com, ebay.com or amazon.com (not affiliated)
@@ -156,7 +156,7 @@ Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manu
    - The SIM in your E3372 and your phone should be from the same operator
    - Ideally both SIMs should be on the same plan, i.e. both SIMs should be configured with the same APN (might not be possible if one is prepaid and the other postpaid).
    - 100% chance for a direct connection if the SIM in the E3372 has a public IP (in most cases not required)
-   - E3372*s* modems get a better chance for a direct connection than E3372*h* modems, see [this FAQ entry](#e3372models)
+   - E3372 modems in Stick mode (firmware 21.x) have a better chance of getting a direct connection than modems in Hi-Link mode (firmware 22.x), see [this FAQ entry](#e3372models)
 ***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.\

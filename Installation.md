@@ -13,6 +13,7 @@ Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover
 - Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
 - Leave all other settings to default
 - If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
+
 No additional steps are required for E3372 with firmware 21.x modems.
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.

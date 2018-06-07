@@ -23,7 +23,7 @@ Firmware Version | Download Link | MD5
    - `chmod +x /data/ftp/internal_000/adb`
    - `sc2_wifi_ip=$(netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1)`
    - `/data/ftp/internal_000/adb connect ${sc2_wifi_ip}:9050`\
-   Repeat this commend until it returns "connected".
+   Repeat this command until it returns "connected".
    - `/data/ftp/internal_000/adb push /data/ftp/internal_000/mpp_update.plf /update/`
    - `/data/ftp/internal_000/adb shell`
       - `/usr/bin/pinst_trigger 1`

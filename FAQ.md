@@ -59,8 +59,7 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 
 # Hardware
 * **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
-* **A:** There are basically two modem types, E3372*s* and E3372*h*. S (Stick mode) is highly preferred, as it will reduce the number of NATs to traverse which gives a higher chance for a direct connection, which again means better performance. Some H (Hi-Link mode) types can be converted into S, but the process is not straight-forward.\
-Then, there are different models: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
+* **A:** There are different models of Huawei E3372 modems: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
 
 E3372 Model | LTE Band supported | _should_* work in
 --- | --- | ---
@@ -69,6 +68,15 @@ E3372 Model | LTE Band supported | _should_* work in
 607 | 1,3,7,8,28,40 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania, Russia
 
 *This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
+
+Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmware 22.x) and Stick mode (firmware 21.x). Both firmware versions can be found on E3372s and E3372h hardware types:
+-  E3372s is slightly older and comes mostly (but not exclusively) in Stick mode.
+-  E3372h is newer and comes mostly (but not exclusively) in Hi-Link mode.
+
+A conversion between Stick and Hi-Link mode is possible in most cases, but the process is not straight-forward.
+
+**E3372 modems in Stick mode (firmware 21.x) are preferred**. We are still working on supporting Hi-Link mode (firmware 22.x) better.
+
 ***
 * **Q:** <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
 * **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.

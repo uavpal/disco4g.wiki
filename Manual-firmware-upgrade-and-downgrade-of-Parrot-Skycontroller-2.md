@@ -1,3 +1,5 @@
+**Note: this will not work for Skycontroller 2P (black joysticks!)**
+
 - Download the Skycontroller 2 firmware you want to install:
 
 Firmware Version | Download Link | MD5

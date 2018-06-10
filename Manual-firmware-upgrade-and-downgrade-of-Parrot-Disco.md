@@ -25,7 +25,7 @@ Firmware Version | Download Link | MD5
 - Wait for about 3 minutes while the Disco firmware gets installed (the Disco will reboot 3 times).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the installation process is completed.
 
-*Note:* After downgrading, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
+*Note:* If you downgraded the firmware, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
 The only way to get rid of this message is by clearing the App's data container.
 
 Android: Settings -> Apps -> FreeFlight Pro -> Storage -> Clear Data\

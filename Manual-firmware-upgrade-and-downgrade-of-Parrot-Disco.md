@@ -18,12 +18,12 @@ Firmware Version | Download Link | MD5
    - Connect via FTP to 192.168.42.1 (**IMPORTANT: use Port 51 instead of the default 21!** no username/password required)
    - Transfer disco_update.plf to the "/" folder on the Disco.
 - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
-- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to downgrade the firmware.
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to manually install a firmware file.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `/usr/bin/pinst_trigger 1`
    - `reboot`
-- Wait for about 3 minutes while the Disco firmware gets downgraded (the Disco will reboot 3 times).
-- Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the downgrade process is completed.
+- Wait for about 3 minutes while the Disco firmware gets installed (the Disco will reboot 3 times).
+- Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the installation process is completed.
 
 *Note:* After downgrading, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
 The only way to get rid of this message is by clearing the App's data container.

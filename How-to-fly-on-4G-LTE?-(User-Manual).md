@@ -4,7 +4,7 @@
 * Disable Geofence in FreeFlight Pro if you want to overcome the 2 km max. limit
 
 **Ready, 4G, go!**
-1. Turn on the Disco with the 4G/LTE USB modem plugged in and wait for the Glympse SMS to arrive.
+1. Turn on the Disco with the 4G/LTE USB modem plugged in and wait for the Glympse SMS/Push Notifications to arrive.
 2. Open the Glympse link and start tracking the Disco's position.
 3. Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot")
 4. Start the SkyController 2 and wait until it's connected to the Disco via Wi-Fi (LED: green solid)

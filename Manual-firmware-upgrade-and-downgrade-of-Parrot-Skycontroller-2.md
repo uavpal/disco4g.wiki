@@ -13,6 +13,7 @@ Firmware Version | Download Link | MD5
 - Download the tool [adb](https://github.com/uavpal/disco4g/raw/master/disco/uavpal/bin/adb)
 - Turn on your Disco.
 - Turn on your Skycontroller 2.
+- Make sure your Disco's and Skycontroller 2's batteries are fully charged!
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
 - Wait for the Skycontroller 2 to connect to Disco via Wi-Fi (green solid LED on the controller).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Disco.

@@ -22,7 +22,7 @@ Firmware Version | Download Link | MD5
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands to manually install a firmware file.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `/usr/bin/pinst_trigger 1`
-   - `reboot`
+   - `/bin/reboot.sh`
 - Wait for about 3 minutes while the Disco firmware gets installed (the Disco will reboot 3 times).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the installation process is completed.
 

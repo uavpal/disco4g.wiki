@@ -1,4 +1,4 @@
-- Download the Disco firmware you want to install:
+- Download the Disco firmware you want to install. Please also see Parrot's [Release Notes](https://community.parrot.com/t5/Disco-Knowledge-Base/Release-Note/ta-p/152764).
 
 Firmware Version | Download Link | MD5
 --- | --- | ---
@@ -12,6 +12,7 @@ Firmware Version | Download Link | MD5
 1.0.3 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.0.3/ALL/disco_update.plf) | fda7778397cea3f5dd9a2ac34d5ba7b3
 
 - Make sure nothing is plugged into the Disco's USB ports!
+- Make sure your Disco's battery is fully charged!
 - Turn on your Disco.
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Disco.

@@ -37,7 +37,7 @@ Create a free Glympse Developer account at https://developer.glympse.com/account
 - You will see "Your account has now been verified. Welcome aboard!"
 - Click "MY ACCOUNT" on top right and the "My Apps"
 - Click "New Application (+)"
-	- Application Name: Disco4G
+	- Application Name: uavpal softmod
 	- Platform: Web API
 	- OS: Other
 - Click "Create"

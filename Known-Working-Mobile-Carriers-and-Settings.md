@@ -18,4 +18,4 @@ Project Fi has been tested and a direct connection has been CONFIRMED. A full ph
 
 Project Fi APN info can be found [HERE](https://support.google.com/fi/answer/6330195?hl=en)
 
-**### [T-Mobile](https://www.t-mobile.com/) (AKA [Ting](https://ting.com/))**
+### **[T-Mobile](https://www.t-mobile.com/) (AKA [Ting](https://ting.com/))**

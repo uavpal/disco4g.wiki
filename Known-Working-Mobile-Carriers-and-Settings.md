@@ -19,6 +19,3 @@ Project Fi has been tested and a direct connection has been CONFIRMED. A full ph
 Project Fi APN info can be found [HERE](https://support.google.com/fi/answer/6330195?hl=en)
 
 
-
-### **Sprint**
-

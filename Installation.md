@@ -4,17 +4,14 @@ Get the hardware needed (see [Hardware under Requirements](https://github.com/ua
 
 ![Modem, Antennas and USB cable](https://preview.ibb.co/j4pbbx/disco4g_hardware.jpg)
 
-Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
+Identify the Huawei E3372 4G/LTE USB modem's firmware by plugging it into a PC first:
+- If a web browser automatically starts and opens http://192.168.8.1 or http://192.168.0.1, you have a Hi-Link (firmware 22.x) modem.
+- If nothing happens or the "Mobile Partner" application starts, you have a "Stick-Mode" (firmware 21.x) modem and can safely ignore the following section.
 
-![E3372h-607, example of type and model](https://image.ibb.co/dBPsGx/e3372h_607.jpg)
-
-**For Hi-Link modems (Huawei E3372 with firmware 22.x) only:**
-- Try the modem on a PC first. A web browser should automatically open, otherwise browse to http://192.168.8.1 or http://192.168.0.1 (dependent on model).
+**For Hi-Link modems (firmware 22.x) only:**
 - Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
 - Leave all other settings to default
 - If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
-
-No additional steps are required for E3372 with firmware 21.x modems.
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.
 

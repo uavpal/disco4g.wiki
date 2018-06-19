@@ -10,4 +10,11 @@ So far no one has been able to confirm they have a direct connection through AT&
 
 AT&T APN settings can be found [[https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics|Here]]
 
-(country, carrier, APN, modem used, direct/indirect connection, rating of video stream)
+### **Project Fi (Google)**
+
+Project Fi uses several other carriers for their network (Sprint, T-Mobile, and U.S. Cellular). Although you must have an "[Incompatible](https://support.google.com/fi/answer/6224695#supported_model)" device to activate Project Fi, once activated you can put the sim card into "Incompatible" devices such as the modem stock for the 4G Mod. The compatible devices are able to work on several different carrier signals so using the sim in an incompatible device my limit the signal you get. As an example if you do not have T-Mobile in your area (which the stick modem can use) you will not have good, or possibly any signal. A bit advantage of Project Fi is that you pay for data as you go, with a maximum cost regardless of how much data you use. Also, it is unlimited AND you can get as many additional data only sims as you want that will pull from the same data bucket each month.
+
+
+
+### **Sprint**
+

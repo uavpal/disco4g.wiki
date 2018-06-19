@@ -20,7 +20,7 @@ If you are going to use the antennas, you need to drill holes through the canopy
 
 ![Closeup of canopy cover inside with modem, antennas, glue](https://preview.ibb.co/m6VhGx/disco4g_distance_antennas.jpg)
 
-The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as shown in the photo below. As the USB ports are a bit wonky, you might want to prevent the cable from falling out during a flight. We recommend to either
+The USB cable needs to be plugged into the modem and the *right* Micro USB port of C.H.U.C.K, as shown in the photo below. As the USB ports are a bit wonky, you might want to prevent the cable from falling out during a flight. We recommend to either
 - put a drop of glue on the plugged-in cable (make sure you can still insert and remove the battery), or
 - use the battery itself to keep the cable snugly plugged it. This works best with an angle cable and the battery slightly elevated (hint: put some bedding below the battery)
 
@@ -84,7 +84,7 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
    - `skycontroller2/uavpal/conf/wpa`
    - `skycontroller2/uavpal/conf/ssid`
    - `skycontroller2/uavpal/conf/zt_networkid`
-- Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw)
+- Ensure Disco and Skycontroller 2 are on the latest [Parrot firmware supported by Disco4G](https://github.com/uavpal/disco4g/blob/master/README.md#supportedhw), if required you can up-/downgrade the firmware manually (see details for [Disco](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Disco) here and [Skycontroller 2](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Skycontroller-2) here).
 - Ensure there is sufficient storage available on the Disco. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
 - Turn on your Disco with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Ensure no device is plugged into Skycontroller 2 via USB cable.

@@ -19,3 +19,7 @@ Project Fi has been tested and a direct connection has been CONFIRMED. A full ph
 Project Fi APN info can be found [HERE](https://support.google.com/fi/answer/6330195?hl=en)
 
 ### **[T-Mobile](https://www.t-mobile.com/) (AKA [Ting](https://ting.com/))**
+
+Ting, which provides service on the T-Mobile network, has been found to work using the APN "wholesale" on an S modem but has not been tested with an H modem on the latest code. On previous code the H modem had poor performance.
+
+T-Mobile One Unlimited and One Plus plan has been found to work. Seems you must be using one of these 2 top-tier plans for acceptable throughput/performance. APNs used are fast.t-mobile.com or epc.tmobile.com. Direct connection assumed but not confirmed yet. H and S modems tested good.

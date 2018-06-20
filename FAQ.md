@@ -143,7 +143,7 @@ a) 2 SIMs same carrier - internal connections allowed - DIRECT\
 b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\
 c) 2 SIMs same or different carrier, Disco's SIM with public IP - DIRECT\
 d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED\
-you can also manually run `/data/ftp/uavpal/bin/zerotier-one -q listpeers`, if there's a IP address next to the peer, you know it's a direct connection.
+you can also telnet into your Disco and manually run `/data/ftp/uavpal/bin/zerotier-one -q listpeers`, look for the line which corresponds to your Skycontroller 2's zerotier ID (can be checked in zerotier's Web UI under Members in the Network tab). If there's a IP address shown on that particular line of the listpeers output, you know it's a direct connection.
 ***
 * **Q:** <a name="nozt">Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?</a>
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\

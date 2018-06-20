@@ -1,6 +1,6 @@
 # **Known Working Mobile Carriers and Settings**
 
-This page will document known working, and not working, mobile carriers and their settings. A large part of having a successful, low lag and clear video connection depends on whether or not the SkyController and Disco have a direct connection. To see how you can determine if you have a direct connection or not, see the telnet command for "list peers" [HERE](https://github.com/uavpal/disco4g/wiki/Known-Working-Mobile-Carriers-and-Settings). It is commonly agreed upon that having the SkyController and the mobile hotspot device on the same APN and have them both connect to that APN at the same time (within seconds of eath-other) will also help with a good connection.
+This page will document known working, and not working, mobile carriers and their settings. A large part of having a successful, low lag and clear video connection depends on whether or not the SkyController and Disco have a direct connection. To see how you can determine if you have a direct connection or not, see the telnet command for "list peers" [HERE](https://github.com/uavpal/disco4g/wiki/FAQ#software). It is commonly agreed upon that having the SkyController and the mobile hotspot device on the same APN and have them both connect to that APN at the same time (within seconds of eath-other) will also help with a good connection.
 
 ## **USA**
 

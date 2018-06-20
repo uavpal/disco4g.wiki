@@ -20,7 +20,7 @@ Project Fi APN info can be found [HERE](https://support.google.com/fi/answer/633
 
 ### **[T-Mobile](https://www.t-mobile.com/) (AKA [Ting](https://ting.com/))**
 
-T-Mobile One Unlimited and One Plus plan has been found to work. Seems you must be using one of these 2 top-tier plans for acceptable throughput/performance. APNs used are fast.t-mobile.com or epc.tmobile.com. Direct connection assumed but not confirmed yet. H and S modems tested good.
+T-Mobile One Unlimited and One Plus plan has been found to work. Seems you must be using one of these 2 top-tier plans for acceptable throughput/performance. APNs used are fast.t-mobile.com or epc.tmobile.com. Direct connection confirmed in S mode and H mode by at least 2 users.
 
 A sample screen recording from a user on the T-Mobile One Unlimited plan can be viewed [HERE](https://www.youtube.com/watch?v=0xxU5RZV2Ak&feature=youtu.be)
 

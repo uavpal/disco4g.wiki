@@ -48,7 +48,11 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
 * **Q:** <a name="bebop2">Does this softmod work on the Parrot Bebop 2 as well?</a>
-* **A:** Most probably, though we have not tested it. You will need to require the necessary changes to the scripts yourself. Try it and drop us a note! We would love to hear from you!
+* **A:** Yes, it does! Head over to [#BebopTwo4G](https://uavpal.com/bebop2)
+***
+* **Q:** <a name="bebop2disco">Can I use the softmod on my Disco and Bebop 2 with the same Skycontroller 2?</a>
+* **A:** Yes. If the softmod is already installed on your Skycontroller 2, you can safely ignore the installation steps for the controller (i.e. `skycontroller2_install.sh`). Make sure you use the same ZeroTier network ID (`conf/zt_networkid`) for all three devices!
+
 ***
 * **Q:** <a name="blueled">Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?</a>
 * **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)

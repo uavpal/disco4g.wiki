@@ -112,7 +112,7 @@ RIP RPi! :disappointed_relieved:
 * **A:** No, the modem with cable and antennas only weighs 43g. The Disco can handle it without a problem.
 ***
 * **Q:** <a name="connectionloss">What if the 4G/LTE connection gets interrupted during a flight?</a>
-* **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco in sight so you can take over for a controlled landing.
+* **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco is in sight so you can take over for a controlled landing.
 ***
 * **Q:** <a name="ffprosignalbars">My video streams gets choppy in certain areas, but FreeFlight is still showing full signal bars. Why?</a>
 * **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. There is no easy way to tell the 4G/LTE signal strength of your Disco. 
@@ -127,7 +127,7 @@ RIP RPi! :disappointed_relieved:
 # Software
 * **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
-If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Downgrade-Parrot-Disco-Firmware-1.7.0-to-1.4.1).
+If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Disco).
 ***
 * **Q:** <a name="removal">Is it possible to uninstall/remove the softmod?</a>
 * **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)

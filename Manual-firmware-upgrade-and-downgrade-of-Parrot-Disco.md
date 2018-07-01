@@ -2,6 +2,10 @@
 
 Firmware Version | Download Link | MD5
 --- | --- | ---
+
+https://firmware.parrot.com/Drones/090e/1.7.0/ALL/disco_update.plf
+1.7.1 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.7.1/ALL/disco_update.plf) | afd8947c2033c39c26a948c1f003c573
+
 1.7.0 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.7.0/ALL/disco_update.plf) | 40de596a2f3f56fea05f69665936a4d4
 1.4.1 | [disco_update.plf](https://firmware.parrot.com/Drones/090e/1.4.1/ALL/disco_update.plf) | 1bfa82f7ecaa0a6ac2257e8dd0484ffe
 1.3.0 | [disco_update.plf](https://uavpal.com/dwl/firmware/disco/1.3.0/disco_update.plf) | d45916ba223b4e4d7757f84f333405fa

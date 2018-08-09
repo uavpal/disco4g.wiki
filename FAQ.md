@@ -26,7 +26,7 @@ Video stream resolution | Data usage | Bandwidth required
 *Tip*: to switch resolution, change the recording resolution in FreeFlight Pro.\
 If recording is set to 1080p, the live video stream will be 480p (default in FeeFlight Pro)\
 If recording is set to 720, the live video stream will be 720p\
-*Note*: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
+*Note*: the data usage will arise on both SIM cards. Hence, you might get charged twice for the data usage mentioned above (depends on your operator).
 ***
 * **Q:** <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
 * **A:** Absolutely! All you need is to open the Glympse link received via SMS/Push Notification once the Disco is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\

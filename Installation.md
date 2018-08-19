@@ -1,3 +1,14 @@
+# Instruction Video
+
+
+
+
+[![4G/LTE Softmod Instruction Youtube Video - Part 1](https://uavpal.com/img/disco_install_instructions_part1.png)](https://www.youtube.com/watch?v=1iLtzOq3m9A) | [![4G/LTE Softmod Instruction Youtube Video - Part 2](https://uavpal.com/img/disco_install_instructions_part2.png)](https://www.youtube.com/watch?v=b3uaNwuGU6w)
+:---: | :---:
+Instruction Video - Part 1 | Instruction Video - Part 2
+
+Thanks Gus for compiling the videos! :relaxed:
+
 # Hardware
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))

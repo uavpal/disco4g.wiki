@@ -81,7 +81,7 @@ Create a free ZeroTier account at: https://my.zerotier.com
 # Software
 You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
-- [Download .zip archive](https://github.com/uavpal/disco4g/archive/v1.1.zip) of the latest softmod scripts and binaries
+- [Download .zip archive](https://uavpal.com/download-latest-disco) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "disco4g-master" or "disco4g-x.y", where by x.y is the release version number)
 - Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the files, read the description inside the file and replace the first line's example with your own setting. 
    - `disco/uavpal/conf/glympse_apikey` (only required for GPS tracking via Glympse)

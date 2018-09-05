@@ -79,8 +79,7 @@ Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmwa
 
 A conversion between Stick and Hi-Link mode is possible in most cases, but the process is not straight-forward.
 
-**E3372 modems in Stick mode (firmware 21.x) are preferred**. We are still working on supporting Hi-Link mode (firmware 22.x) better.
-
+Both types work fine with the 4G/LTE softmod.
 ***
 * **Q:** <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
 * **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.
@@ -99,6 +98,14 @@ A conversion between Stick and Hi-Link mode is possible in most cases, but the p
 * **Q:** <a name="rpi">What happened to the Raspberry Pi?</a>
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
 RIP RPi! :disappointed_relieved: 
+***
+* **Q:** <a name="powerconsumption">How much extra power does the 4G/LTE modem consume?</a>
+* **A:** The Huawei E3372 modem draws 0.10A - 0.15A under full load, whereby the Disco consumes
+   - maximum (e.g takeoff): 15.5A
+   - average: 3.6A (based on Parrot's "45 minutes" specification)
+   - C.H.U.C.K. without motor running: 0.7A
+
+Therefore, the power consumed by the 4G/LTE modems is not significant (less than 5%). Additionally, not fully utilizing the Wi-Fi antennas during a 4G/LTE flight, saves a fair bit of power as well.
 ***
 * **Q:** <a name="dmz">Are there any changes applied to the Huawei E3372 modem?</a>
 * **A:** Yes, we enable (the undocumented) DMZ mode on Hi-Link (firmware 22.x) modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.

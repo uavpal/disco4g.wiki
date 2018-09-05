@@ -118,6 +118,9 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 * **Q:** <a name="weight">Isn't the extra hardware too heavy for the Disco?</a>
 * **A:** No, the modem with cable and antennas only weighs 43g. The Disco can handle it without a problem.
 ***
+* **Q:** <a name="homewifi">Is it possible to connect the Skycontroller 2 to a home Wi-Fi network instead of a mobile tethering device (so you only have to use one data plan)?</a>
+* **A:** Absolutely! For lowest latency, we still recommend to go with a mobile tethering device. But we have received feedback from users who are very happy with the home Wi-Fi option. If possible, the home broadband connection should be the same ISP/carrier as the SIM card in the Disco's USB modem.
+***
 * **Q:** <a name="connectionloss">What if the 4G/LTE connection gets interrupted during a flight?</a>
 * **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco is in sight so you can take over for a controlled landing.
 ***

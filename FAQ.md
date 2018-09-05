@@ -139,6 +139,11 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
 If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Disco).
 ***
+* **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
+* **A:** Two options:
+   - try `nc 192.168.42.1 23` instead or
+   - install telnet via Homebrew ([Instructions](http://osxdaily.com/2018/07/18/get-telnet-macos/))
+***
 * **Q:** <a name="removal">Is it possible to uninstall/remove the softmod?</a>
 * **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)
 ***

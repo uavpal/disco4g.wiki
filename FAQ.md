@@ -153,7 +153,15 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 
 *Note:* all configuration files on the Disco will be retained.
 
-If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full Re-installation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Please note, that the configuration files needs to be set again.
+If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full re-installation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Have a look at [this FAQ entry](#update) on the steps that can be skipped during the re-installation.
+***
+* **Q:** <a name="update">How do I update the softmod to the latest version? / How do I reinstall the softmod?</a>
+* **A:**  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release.
+If the softmod was/is already working fine, you can skip the following steps:
+   - Creation of Glympse, Pushbullet and ZeroTier accounts
+   - Authorization and setting of Ethernet Bridging in the ZeroTier Web UI (as long as the ZeroTier Network ID has not changed).
+
+*Note:* Make sure you set the configuration files in the downloaded and extracted .zip archive again according to your preference.
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:

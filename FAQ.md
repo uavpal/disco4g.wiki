@@ -138,9 +138,22 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 * **Q:** <a name="releasenotes">Where can I find the Release Notes?</a>
 * **A:** [Here](https://github.com/uavpal/disco4g/releases/)
 ***
-* **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
-* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
-If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Disco).
+* **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
+* **A:** If the firmware upgrade was for the Disco only (and not for Skycontroller 2), you can simply run the following steps
+   - Turn on your Disco and connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
+   - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
+   - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually.
+      - `telnet 192.168.42.1`
+      - `mount -o remount,rw /`
+      - `mkdir -p /etc/ppp/peers`
+      - `ln -s /data/ftp/uavpal/conf/lte /etc/ppp/peers/lte`
+      - `ln -s /data/ftp/uavpal/conf/70-huawei-e3372.rules /lib/udev/rules.d/70-huawei-e3372.rules`
+      - `ln -s /data/ftp/uavpal/conf/ntp.conf /etc/ntp.conf`
+      - `reboot`
+
+*Note:* all configuration files on the Disco will be retained.
+
+If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full Re-installation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Please note, that the configuration files needs to be set again.
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:

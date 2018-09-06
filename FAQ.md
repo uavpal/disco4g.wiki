@@ -10,7 +10,7 @@ Jump to...
 * **A:** Search the Internet for Parrot Disco Battery Mod, [some people get up to 2 hours of flight time](https://www.rcgroups.com/forums/showpost.php?p=39586468&postcount=2428) with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
 ***
 * **Q:** <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
-* **A:** Typically for direct connections (see [this FAQ entry](#indirectconnection)), the latency is below 50 ms. 
+* **A:** Typically for direct connections (see [this FAQ entry](#ztdirect)), the latency is below 50 ms. 
 ***
 * **Q:** <a name="morehelp">My question is not covered in here, can you help me?</a>
 * **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will constantly try to add more relevant questions and answers to this FAQ
@@ -180,7 +180,7 @@ Note: A reinstallation does not require re-authentication in the ZeroTier Web in
 Do not change the config file zt_networkid, it will not be picked up by zerotier. If you need to change your network ID, do a complete removal and reinstall.\
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
-* **Q:** <a name="ztdirect">How do I know if zerotier creates a direct connection between Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
+* **Q:** <a name="ztdirect">How do I know if ZeroTier creates a direct connection between Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
 * **A:** The following scenarios are possible:\
 a) 2 SIMs same carrier - internal connections allowed - DIRECT\
 b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\
@@ -198,14 +198,12 @@ In addition to the existing [Disclaimer](https://github.com/uavpal/disco4g#discl
 
 Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
 ***
-
 # Troubleshooting
-* **Q:** <a name="indirectconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>
-* **A:** Most probably, because zerotier needs to relay the connection via public Internet. Try the following to increase your chance for a direct connection:
-   - The SIM in your E3372 and your phone should be from the same operator
-   - Ideally both SIMs should be on the same plan, i.e. both SIMs should be configured with the same APN (might not be possible if one is prepaid and the other postpaid).
-   - 100% chance for a direct connection if the SIM in the E3372 has a public IP (in most cases not required)
-   - E3372 modems in Stick mode (firmware 21.x) have a better chance of getting a direct connection than modems in Hi-Link mode (firmware 22.x), see [this FAQ entry](#e3372models)
+* **Q:** <a name="badconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>
+* **A:** Check the following possibilities:
+   - ZeroTier might be relaying the connection via public Internet, see [this FAQ entry](#ztdirect) for more information.
+   - Make sure your mobile tethering device as well as the Disco's modem have a 4G connection ([see also Huawei E3372 LEDs](#e3372leds)).
+   - Using a single device for the mobile hotspot and FreeFlight Pro can have a performance impact if the device is not powerful enough. Although it's possible, we recommend to use two separate devices, one as mobile hotspot with Glympse and the other one running FreeFlight Pro which is connected to SkyController 2 via USB cable.
 ***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.\

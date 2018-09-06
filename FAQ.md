@@ -171,6 +171,12 @@ you can also telnet into your Disco and manually run `/data/ftp/uavpal/bin/zerot
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
 Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manual.shtml#4_4) (called "moon")
 ***
+* **Q:** <a name="beta">Can I participate in beta testing? / How can I try the latest untested version of the softmod?</a>
+* **A:** Download the [beta archive](https://github.com/uavpal/disco4g/archive/master.zip) instead, the rest is according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation).
+In addition to the existing [Disclaimer](https://github.com/uavpal/disco4g#disclaimer), the beta version might not have been tested. It is strongly recommended to do some ground tests before flying.
+
+Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
+***
 
 # Troubleshooting
 * **Q:** <a name="indirectconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>

@@ -135,6 +135,9 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 ***
 
 # Software
+* **Q:** <a name="releasenotes">Where can I find the Release Notes?</a>
+* **A:** [Here](https://github.com/uavpal/disco4g/releases/)
+***
 * **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
 If you want to downgrade the Disco's firmware, have a look at the steps [here](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Disco).

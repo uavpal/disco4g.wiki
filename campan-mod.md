@@ -7,11 +7,11 @@ Running the following instructions will unlock this awesome feature and allow th
 
 # Before you start...
 ... please note
-- custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro again.
-- the campan mod has no impact on the 4G/LTE softmod and vice-versa
-- this mod can be reverted in FreeFlight Pro by clicking the Controller &rarr; Buttons Mapping &rarr; RESET
-- it has only been tested on Skycontroller 2 with firmware 1.0.7 (with the silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks)
-- The default tilt function via the left index finger's slider will not work anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
+- existing custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro again.
+- the campan mod has no impact on the 4G/LTE softmod and vice-versa.
+- it can be reverted easily in FreeFlight Pro by clicking the controller icon &rarr; BUTTONS MAPPING &rarr; RESET
+- it has only been tested on Skycontroller 2 with firmware 1.0.7 (silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks).
+- The default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
 
 # Installation
 You need a PC for the initial setup (to load the mapping file to Skycontroller 2 via Disco's Wi-Fi connection). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
@@ -20,10 +20,9 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
 - Unzip contents (the extraction process automatically creates a new folder "campan-x.y", where by x.y is the release version number)
 - Ensure Skycontroller 2 is on the latest Parrot firmware (currently 1.0.7).
 - Turn on your Disco.
-- Ensure no device is plugged into Skycontroller 2 via USB cable.
 - Turn on Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED).
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
-- Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Disco.
+- Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the mod to your Disco.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - You have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
    - Transfer the "campan-x.y" folder to the "/internal_000" folder on the Disco.
@@ -36,4 +35,8 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
    - `/data/ftp/internal_000/campan-*/adb push /data/ftp/internal_000/campan-*/mapping_disco.cfg /data/lib/mppd/`
    - `/data/ftp/internal_000/campan-*/adb shell "killall mppd"`
    - `rm -rf /data/ftp/internal_000/campan-*`
+   - That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
 
+Feel free to [join our community on Slack](https://uavpal.com/slack)!
+
+Also check out our amazing [4G/LTE softmod](https://uavpal.com/disco) if you are interested in flying your Parrot Disco without any range limitation!

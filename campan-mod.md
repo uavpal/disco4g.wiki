@@ -1,5 +1,5 @@
 # Intro
-The Parrot Disco allows the pilot to tilt (up/down) the camera view via Skycontroller 2. However, **there is also a pan (left/right) function built-in**. Unfortunately, it's not available to the user for mapping it to a button or slider in FreeFlight Pro.
+The Parrot Disco allows the pilot to tilt ("look up/down") the camera view via Skycontroller 2. However, **there is also a pan ("look left/right") function built-in**. Unfortunately, it's not available to the user for mapping it to a button or slider in FreeFlight Pro.
 
 ![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small.png)
 

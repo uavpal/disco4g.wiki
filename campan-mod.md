@@ -1,6 +1,17 @@
 # Intro
+The Parrot Disco allows the pilot to tilt (up/down) the camera view via Skycontroller 2. However, **there is also a pan (left/right) function built-in**. Unfortunately, it's not available to the user for mapping it to a button or slider in FreeFlight Pro.
 
-TODO: add bla
+![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small.png)
+
+Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture for reference).
+
+# Before you start...
+... please note
+- custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro again.
+- the campan mod has no impact on the 4G/LTE softmod and vice-versa
+- this mod can be reverted in FreeFlight Pro by clicking the Controller &rarr; Buttons Mapping &rarr; RESET
+- it has only been tested on Skycontroller 2 with firmware 1.0.7 (with the silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks)
+- The default tilt function via the left index finger's slider will not work anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
 
 # Installation
 You need a PC for the initial setup (to load the mapping file to Skycontroller 2 via Disco's Wi-Fi connection). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.

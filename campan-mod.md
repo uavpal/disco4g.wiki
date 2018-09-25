@@ -19,7 +19,7 @@ You need a PC for the initial setup (to load the mapping file to the Disco and S
 - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the campan mod.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
-   - `sc2_wifi_ip=`netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1``
+   - `sc2_wifi_ip=$(netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1)`
    - `until (/data/ftp/internal_000/campan-*/adb connect ${sc2_wifi_ip}:9050); do sleep 1; done`
    - `/data/ftp/internal_000/campan-*/adb push /data/ftp/internal_000/campan-*/mapping_disco.cfg /data/lib/mppd/`
    - `/data/ftp/internal_000/campan-*/adb shell "killall mppd"`

@@ -5,7 +5,7 @@ TODO: add bla
 # Installation
 You need a PC for the initial setup (to load the mapping file to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
-- [Download .zip archive](#) of the latest campan mod
+- [Download .zip archive](https://uavpal.com/dwl/campan-1.0.zip) of the latest campan mod
 - Unzip contents (the extraction process automatically creates a new folder "campan-x.y", where by x.y is the release version number)
 - Ensure Skycontroller 2 is on the latest Parrot firmware (currently 1.0.7).
 - Turn on your Disco.

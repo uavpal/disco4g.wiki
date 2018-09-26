@@ -3,9 +3,9 @@ The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via S
 
 [![Disco camera pan in action](https://uavpal.com/img/campan_video_400.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120)
 
-Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture below for reference).
+Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **Left Trigger L1** in combination with the **Left Joystick J1** (see picture below for reference).
 
-![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small.png)
+![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small2.png)
 
 # Before you start...
 ... please note
@@ -13,7 +13,7 @@ Running the following instructions will unlock this awesome feature and allow th
 - the campan mod has no impact on the [4G/LTE softmod](https://uavpal.com/disco) and vice-versa.
 - it can be reverted easily in FreeFlight Pro by clicking the controller icon &rarr; BUTTONS MAPPING &rarr; RESET
 - it has only been tested on Skycontroller 2 with firmware 1.0.7 (silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks).
-- the default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
+- the default tilt function via the **Left Slider** will not be available anymore after applying this mod. Tilt and pan function are only available by using the **Left Trigger L1** in combination with the **Left Joystick J1**.
 - kudos to aragon and alexiter @ [rcgroups.com](https://www.rcgroups.com/forums/showthread.php?2728773-Official-Parrot-Disco-%2A%2A%2AOwner-s-Thread%2A%2A%2A)
 
 # Instruction Video

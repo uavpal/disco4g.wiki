@@ -1,7 +1,7 @@
 # Intro
 The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video below shows the feature in action.
 
-[![Disco camera pan in action](https://uavpal.com/img/campan_video.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120)
+[![Disco camera pan in action](https://uavpal.com/img/campan_video_400.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120)
 
 Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture below for reference).
 

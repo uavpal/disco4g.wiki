@@ -1,4 +1,4 @@
-# Intro
+# Introduction
 The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video below shows the feature in action.
 
 [![Disco camera pan in action](https://uavpal.com/img/campan_video_400.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120)
@@ -16,7 +16,13 @@ Running the following instructions will unlock this awesome feature and allow th
 - the default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
 - kudos to aragon and alexiter @ [rcgroups.com](https://www.rcgroups.com/forums/showthread.php?2728773-Official-Parrot-Disco-%2A%2A%2AOwner-s-Thread%2A%2A%2A)
 
-# Installation
+# Instruction Video
+
+[![campan mod Instruction Youtube Video](https://uavpal.com/img/wt_campan_video_400.png)](https://www.youtube.com/watch?v=ercrG93h8r8)
+
+Thanks Gus for compiling the video! :relaxed:
+
+# Installation Steps
 You need a PC for the initial setup (to load the mapping file to Skycontroller 2 via Disco's Wi-Fi connection). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
 - [Download .zip archive](https://uavpal.com/dwl/campan-1.0.zip) of the latest campan mod

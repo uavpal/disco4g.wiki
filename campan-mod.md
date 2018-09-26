@@ -9,8 +9,8 @@ Running the following instructions will unlock this awesome feature and allow th
 
 # Before you start...
 ... please note
-- existing custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro again.
-- the campan mod has no impact on the 4G/LTE softmod and vice-versa.
+- existing custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro.
+- the campan mod has no impact on the [4G/LTE softmod](https://uavpal.com/disco) and vice-versa.
 - it can be reverted easily in FreeFlight Pro by clicking the controller icon &rarr; BUTTONS MAPPING &rarr; RESET
 - it has only been tested on Skycontroller 2 with firmware 1.0.7 (silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks).
 - the default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.

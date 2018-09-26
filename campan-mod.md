@@ -1,9 +1,10 @@
 # Intro
-The Parrot Disco allows the pilot to tilt ("look up/down") the camera view via Skycontroller 2. However, **there is also a pan ("look left/right") function built-in**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro.
+The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video on the left shows the feature in action.
 
+[![Disco camera pan in action](https://uavpal.com/img/campan_video.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120) &nbsp;&nbsp;&nbsp;&nbsp;
 ![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small.png)
 
-Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture for reference).
+Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture on the right for reference).
 
 # Before you start...
 ... please note
@@ -11,7 +12,8 @@ Running the following instructions will unlock this awesome feature and allow th
 - the campan mod has no impact on the 4G/LTE softmod and vice-versa.
 - it can be reverted easily in FreeFlight Pro by clicking the controller icon &rarr; BUTTONS MAPPING &rarr; RESET
 - it has only been tested on Skycontroller 2 with firmware 1.0.7 (silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks).
-- The default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
+- the default tilt function via the left index finger's slider will not be available anymore after applying this mod. Tilt and pan function are only available by using the L1 button in combination with J1.
+- kudos to aragon and alexiter @ [rcgroups.com](https://www.rcgroups.com/forums/showthread.php?2728773-Official-Parrot-Disco-%2A%2A%2AOwner-s-Thread%2A%2A%2A)
 
 # Installation
 You need a PC for the initial setup (to load the mapping file to Skycontroller 2 via Disco's Wi-Fi connection). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
@@ -35,7 +37,7 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
    - `/data/ftp/internal_000/campan-*/adb push /data/ftp/internal_000/campan-*/mapping_disco.cfg /data/lib/mppd/`
    - `/data/ftp/internal_000/campan-*/adb shell "killall mppd"`
    - `rm -rf /data/ftp/internal_000/campan-*`
-   - That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
+- That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
 
 Feel free to [join our community on Slack](https://uavpal.com/slack)!
 

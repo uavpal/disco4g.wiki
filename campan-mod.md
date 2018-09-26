@@ -1,10 +1,11 @@
 # Intro
-The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video on the left shows the feature in action.
+The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video below shows the feature in action.
 
-[![Disco camera pan in action](https://uavpal.com/img/campan_video.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120) &nbsp;&nbsp;&nbsp;&nbsp;
+[![Disco camera pan in action](https://uavpal.com/img/campan_video.png)](https://www.youtube.com/watch?v=CHgPvLMQGvA&t=120)
+
+Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture below for reference).
+
 ![Skycontroller 2 buttons](https://uavpal.com/img/sc2buttons_small.png)
-
-Running the following instructions will unlock this awesome feature and allow the pilot to freely move the camera around by using the **L1 button in combination with J1** (see picture on the right for reference).
 
 # Before you start...
 ... please note
@@ -37,6 +38,7 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
    - `/data/ftp/internal_000/campan-*/adb push /data/ftp/internal_000/campan-*/mapping_disco.cfg /data/lib/mppd/`
    - `/data/ftp/internal_000/campan-*/adb shell "killall mppd"`
    - `rm -rf /data/ftp/internal_000/campan-*`
+   - `exit`
 - That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
 
 Feel free to [join our community on Slack](https://uavpal.com/slack)!

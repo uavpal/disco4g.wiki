@@ -13,7 +13,7 @@ You need a PC for the removal. These instructions should work on the latest OS v
    - You have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
    - Transfer the "disco4g-master" or "disco4g-x.y" folder to the "/internal_000" folder on the Disco.
 - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
-- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to remove the softmod.
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually (line by line) to remove the softmod.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `mv /data/ftp/internal_000/disco4g-* /tmp/disco4g`
    - `chmod +x /tmp/disco4g/*/*_uninstall.sh`

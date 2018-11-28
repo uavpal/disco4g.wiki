@@ -4,6 +4,7 @@
 
 Firmware Version | Download Link | MD5
 --- | --- | ---
+1.0.9 | [mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.9/ALL/mpp_update.plf) | 5d210e5f3221c386867b63a2288dc970
 1.0.7 | [mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.7/ALL/mpp_update.plf) | c341021931ade857c41023b581135f46
 1.0.6 | [mpp_update.plf](https://firmware.parrot.com/Drones/090f/1.0.6/ALL/mpp_update.plf) | 9b41ba4b8dfb9b5b8b575b7298afbd45
 1.0.4 | [mpp_update.plf](https://uavpal.com/dwl/firmware/skycontroller2/1.0.4/mpp_update.plf) | 2d95d3c6f4419b852775e44b9c3e633b

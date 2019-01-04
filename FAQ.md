@@ -210,11 +210,19 @@ In addition to the existing [Disclaimer](https://github.com/uavpal/disco4g#discl
 Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
 ***
 # Troubleshooting
-* **Q:** <a name="badconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>
+* **Q:** <a name="badconnection">My 4G/LTE connection is slow or unstable: the video stream is choppy and/or delayed and I get disconnected regularily</a>
 * **A:** Check the following possibilities:
+   - Your carrier's coverage might be bad in the area where you are trying to fly, you can use [OpenSignal](https://opensignal.com) to check for 4G/LTE coverage.
+   - It is highly recommended to use both SIM cards from the same carrier for higher performance and lower latency. Also check that you are using the same APN on the Disco and your mobile tethering device (if possible).
    - ZeroTier might be relaying the connection via public Internet, see [this FAQ entry](#ztdirect) for more information.
-   - Make sure your mobile tethering device as well as the Disco's modem have a 4G connection ([see also Huawei E3372 LEDs](#e3372leds)).
+   - Make sure your mobile tethering device as well as the Disco's modem have a 4G (and not a 3G) connection, [see also Huawei E3372 LEDs](#e3372leds).
    - Using a single device for the mobile hotspot and FreeFlight Pro can have a performance impact if the device is not powerful enough. Although it's possible, we recommend to use two separate devices, one as mobile hotspot with Glympse and the other one running FreeFlight Pro which is connected to SkyController 2 via USB cable.
+   - Some carriers impose a bandwidth cap to tethering data (e.g. T-Mobile USA). Make sure your carrier unlocks the full speed.
+   - Run the following two speed tests to confirm there is [sufficent bandwidth available](#datausage):
+      1. Plug the modem into a PC and use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)
+      2. Use a PC and connect it via Wi-Fi to your mobile tethering device, use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)\
+      It's important not to use an App on your mobile tethering device to conduct the second speed test. It will not reveal any carrier imposed bandwidth cap on tethering data.
+   - If the connection is lost and does not recovered at all, confirm that you have sufficient data balance avaiable on both SIM cards.
 ***
 * **Q:** <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
 * **A:** Your modem is not connected to the Internet, you should check the following:

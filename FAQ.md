@@ -165,6 +165,15 @@ If the softmod was/is already working fine, you can skip the following steps:
 
 *Note:* Make sure you set the configuration files in the downloaded and extracted .zip archive again according to your preference.
 ***
+* **Q:** <a name="whyglympse">Why should I setup Glympse as independent location tracking software, when I can see the Disco's location in FreeFlight Pro?</a>
+* **A:** Glympse is a great fail-safe feature and gives you detailed information of the Disco's whereabouts if
+   - the FreeFlight Pro App crashes or loses connection and is unable recover
+   - the mobile hotspot crashes, runs out of battery or runs out of data
+   - the phone/tablet running FreeFlight Pro runs out of battery or crashes
+   - Skycontroller 2 runs out of battery
+
+[v1.2] Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: signal strength of the 4G modem, connection details, latency and battery voltage (important for some of the Li-Ion battery mods).
+***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:
    - try `nc 192.168.42.1 23` instead or

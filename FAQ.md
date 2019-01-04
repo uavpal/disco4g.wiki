@@ -238,6 +238,8 @@ If it still does not work and never worked before, repeat the [installation step
    - Two members need to be listed (Disco and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
    - Both need to be authorized (checkbox "Auth?" should be set).
    - Both need to have "Allow Ethernet Bridging" enabled (click the wrench icon).
+
+If you have accidentally removed a member in the ZeroTier Web UI, it will be blocked from joining. You will need to [remove](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod) and then [reinstall](https://github.com/uavpal/disco4g/wiki/Installation) the softmod again, so that the Skycontroller 2 and the Disco gets added as new members again (of the same Network ID).
 ***
 * **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
 * **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)

@@ -115,8 +115,10 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - The Disco will register itself as a new member to ZeroTier (based on the Network ID provided in `zt_networkid`)
 - Use your PC and login to https://my.zerotier.com:
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
-   - You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")
-   - Click the wrench icon and enable "Allow Ethernet Bridging".
+   - You should see a new member here, your Disco. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "disco")\
+![Authorize ZeroTier Member](https://uavpal.com/img/zt_auth.png)
+   - Click the wrench icon and enable "Allow Ethernet Bridging".\
+![Enable Ethernet Bridging for ZeroTier Member](https://uavpal.com/img/zt_eth.png)
 - Turn On Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED) - you don't need to connect a mobile device via USB to Skycontroller 2 at this time.
 - Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot"), ensure the Network Name (SSID) and Passphrase (WPA Key) match the configuration files `ssid` and `wpa` from above.
 - Double press the Settings button on Skycontroller 2 (give it a firm press and wait for about a second before pressing again).
@@ -124,8 +126,10 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - The Skycontroller 2 will register itself as a new member to ZeroTier (based on the Network ID provided in `zt_networkid`)
 - Use your PC and login to https://my.zerotier.com:
    - Under the tab "Networks", click your Network ID if it's not open yet and scroll down to Members.
-   - You should see a new member here, your Skycontroller 2. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "skycontroller2")
-   - Click the wrench icon and enable "Allow Ethernet Bridging".
+   - You should see a new member here, your Skycontroller 2. Authorize it to use your Network ID (enable the checkbox "Auth?"), feel free to assign a short name (e.g. "skycontroller2")\
+![Authorize ZeroTier Member](https://uavpal.com/img/zt_auth.png)
+   - Click the wrench icon and enable "Allow Ethernet Bridging".\
+![Enable Ethernet Bridging for ZeroTier Member](https://uavpal.com/img/zt_eth.png)
 - Power off the Disco and Skycontroller 2.
 - Proceed with [How to fly on 4G LTE (User Manual)](https://github.com/uavpal/disco4g/wiki/How-to-fly-on-4G-LTE-(User-Manual)) to test the Disco4G softmod end-to-end.
 

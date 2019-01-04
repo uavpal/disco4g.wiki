@@ -37,7 +37,7 @@ The USB cable needs to be plugged into the modem and the *right* Micro USB port 
 # Web Accounts
 
 ## Glympse
-**&rarr; Optional, if you want GPS real-time location tracking using Glympse App**
+**&rarr; Optional, if you want GPS real-time location tracking using Glympse App ([see FAQ on why you should use Glympse](https://uavpal.com/disco/faq#whyglympse))**
 
 Create a free Glympse Developer account at https://developer.glympse.com/account/create
 - Complete the form using a valid e-mail address.

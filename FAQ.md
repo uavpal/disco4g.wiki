@@ -207,6 +207,16 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
    - Make sure your mobile tethering device as well as the Disco's modem have a 4G connection ([see also Huawei E3372 LEDs](#e3372leds)).
    - Using a single device for the mobile hotspot and FreeFlight Pro can have a performance impact if the device is not powerful enough. Although it's possible, we recommend to use two separate devices, one as mobile hotspot with Glympse and the other one running FreeFlight Pro which is connected to SkyController 2 via USB cable.
 ***
+* **Q:** <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
+* **A:** Your modem is not connected to the Internet, you should check the following:
+   - Has the softmod been installed without any error? If not, [reinstall the softmod](https://uavpal.com/disco/wiki/Installation)
+   - Have you recently upgraded the Disco's firmware, see ["Do I need to reinstall the softmod after a firmware upgrade/downgrade?"](#firmwareupdate)
+   - Are you using a [supported modem](https://github.com/uavpal/disco4g#requirements)?
+   - Is the USB cable used to connect the modem to CHUCK just a power-only cable without data wires? This will not work, you need a [proper USB OTG cable](https://github.com/uavpal/disco4g#requirements).
+   - Is the SIM card inserted properly?
+   - Is the SIM PIN code disabled? This is required for the softmod to work!
+   - Does the modem work when plugged into a PC?
+***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.\
 If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation). There seems to be an issue whereby in rare cases the installation script returns "All done! :)", but not all files have been copied successfully to Skycontroller 2.

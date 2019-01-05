@@ -1,3 +1,5 @@
+<a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-logo-461px.png)</a>
+
 # Introduction
 The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video below shows the feature in action.
 
@@ -12,22 +14,16 @@ Running the following instructions will unlock this awesome feature and allow th
 - existing custom button mappings for your Disco will be lost by applying this mod. However, you can re-apply them manually afterwards in FreeFlight Pro.
 - the campan mod has no impact on the [4G/LTE softmod](https://uavpal.com/disco) and vice-versa.
 - it can be reverted easily in FreeFlight Pro by clicking the controller icon &rarr; BUTTONS MAPPING &rarr; RESET
-- it has only been tested on Skycontroller 2 with firmware 1.0.7 (silver joysticks) - it has not yet been tested on Skycontroller 2P (black joysticks).
+- it has been tested successfully on Skycontroller 2 (silver joysticks) with firmware 1.0.7 and 1.0.9
+- it has been tested successfully on Skycontroller 2P (black joysticks) with firmware 1.0.3 and 1.0.5
 - the default tilt function via the **Left Slider** will not be available anymore after applying this mod. Tilt and pan function are only available by using the **Left Trigger L1** in combination with the **Left Joystick J1**.
 - kudos to aragon and alexiter @ [rcgroups.com](https://www.rcgroups.com/forums/showthread.php?2728773-Official-Parrot-Disco-%2A%2A%2AOwner-s-Thread%2A%2A%2A)
-
-# Instruction Video
-
-[![campan mod Instruction Youtube Video](https://uavpal.com/img/wt_campan_video_400.png)](https://www.youtube.com/watch?v=ercrG93h8r8)
-
-Thanks Gus for compiling the video! :relaxed:
 
 # Installation Steps
 You need a PC for the initial setup (to load the mapping file to Skycontroller 2 via Disco's Wi-Fi connection). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
-- [Download .zip archive](https://uavpal.com/dwl/campan-1.0.zip) of the latest campan mod
+- [Download .zip archive](https://uavpal.com/dwl/campan-1.1.zip) of the latest campan mod
 - Unzip contents (the extraction process automatically creates a new folder "campan-x.y", where by x.y is the release version number)
-- Ensure Skycontroller 2 is on the latest Parrot firmware (currently 1.0.7).
 - Turn on your Disco.
 - Turn on Skycontroller 2 and wait until it's connected to the Disco via Wi-Fi (green LED).
 - Connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
@@ -38,13 +34,8 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
 - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the campan mod.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
-   - `chmod +x /data/ftp/internal_000/campan-*/adb`
-   - `sc2_wifi_ip=$(netstat -nu |grep 9988 |grep 192.168.42 | head -1 | awk '{ print $5 }' | cut -d ':' -f 1)`
-   - `until (/data/ftp/internal_000/campan-*/adb connect ${sc2_wifi_ip}:9050); do sleep 1; done`
-   - `/data/ftp/internal_000/campan-*/adb push /data/ftp/internal_000/campan-*/mapping_disco.cfg /data/lib/mppd/`
-   - `/data/ftp/internal_000/campan-*/adb shell "killall mppd"`
-   - `rm -rf /data/ftp/internal_000/campan-*`
-   - `exit`
+   - `chmod +x /data/ftp/internal_000/campan-*/campan_install.sh`
+   - `/data/ftp/internal_000/campan-*/campan_install.sh`
 - That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
 
 Feel free to [join our community on Slack](https://uavpal.com/slack)!

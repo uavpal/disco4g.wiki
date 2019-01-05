@@ -38,6 +38,11 @@ You need a PC for the initial setup (to load the mapping file to Skycontroller 2
    - `/data/ftp/internal_000/campan-*/campan_install.sh`
 - That's all! :ghost: your Skycontroller 2 should reconnect and the new mapping should be available immediately.
 
-Feel free to [join our community on Slack](https://uavpal.com/slack)!
-
 Also check out our amazing [4G/LTE softmod](https://uavpal.com/disco) if you are interested in flying your Parrot Disco without any range limitation!
+
+# Community
+[![UAVPAL Slack Workspace](https://uavpal.com/img/slack.png)](https://uavpal.com/slack)
+
+Instructions too technical? Having trouble installing the campan mod? Questions about our 4G/LTE softmod? Want to meet the developers? Interested in other mods (batteries, LEDs, etc.)? Interested to meet like-minded people? Having a great idea and want to let us know?\
+We have a great and very active community on Slack, come [join us](https://uavpal.com/slack)!
+

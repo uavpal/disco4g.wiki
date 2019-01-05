@@ -9,6 +9,11 @@ Instruction Video - Part 1 | Instruction Video - Part 2
 
 Thanks Gus for compiling the videos! :relaxed:
 
+# Need help?
+[![UAVPAL Slack Workspace](https://uavpal.com/img/slack.png)](https://uavpal.com/slack)
+
+Instructions too technical? Having trouble installing the softmod? We have a great and very active community on Slack, come [join us](https://uavpal.com/slack)!
+
 # Hardware
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))

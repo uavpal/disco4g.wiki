@@ -1,6 +1,14 @@
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes
 --- | --- | --- | --- | --- | ---
-Singapore | StarHub | E3372h-153 | shwap | Direct
+Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
+Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | ?
+Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
+Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
+Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
+Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
+Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
+UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
+USA | Verizon | E3372h-510 | vzwinternet | Direct | Verizon data only postpaid works great. Provide the modem's IMEI number when signing up on their website, otherwise you have to call them to enable the modem.
 
 Please help us to keep this table updated. Drop us a note on [Slack](https://uavpal.com/slack) and tell us what is or is not working for you.
 

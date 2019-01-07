@@ -1,4 +1,4 @@
-Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes
+Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 --- | --- | --- | --- | --- | ---
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | ?

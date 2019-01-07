@@ -1,5 +1,14 @@
 # **Known Working Mobile Carriers and Settings**
 
+Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes
+--- | --- | --- | --- | --- | ---
+Singapore | StarHub | E3372h-153 | shwap | Direct
+
+Please help us to keep this table updated. Drop us a note on [Slack](https://uavpal.com/slack) and tell us what is or is not working for you.\
+
+
+# previous content (to be merged into table above)
+
 This page will document known working, and not working, mobile carriers and their settings. A large part of having a successful, low lag and clear video connection depends on whether or not the SkyController and Disco have a direct connection. To see how you can determine if you have a direct connection or not, see the telnet command for "list peers" [HERE](https://github.com/uavpal/disco4g/wiki/FAQ#software). It is commonly agreed upon that having the SkyController and the mobile hotspot device on the same APN and have them both connect to that APN at the same time (within seconds of eath-other) will also help with a good connection.
 
 ## **China**

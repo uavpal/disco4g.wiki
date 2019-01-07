@@ -1,5 +1,3 @@
-# **Known Working Mobile Carriers and Settings**
-
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes
 --- | --- | --- | --- | --- | ---
 Singapore | StarHub | E3372h-153 | shwap | Direct

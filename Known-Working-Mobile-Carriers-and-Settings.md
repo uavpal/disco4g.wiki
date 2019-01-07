@@ -1,7 +1,7 @@
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
-Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | ?
+Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
 Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
 Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed

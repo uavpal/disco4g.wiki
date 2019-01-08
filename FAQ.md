@@ -172,7 +172,7 @@ If the softmod was/is already working fine, you can skip the following steps:
    - the phone/tablet running FreeFlight Pro runs out of battery or crashes
    - Skycontroller 2 runs out of battery
 
-[v1.2] Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: signal strength of the 4G modem, connection details, latency and battery voltage (important for some of the Li-Ion battery mods).
+Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: signal strength of the 4G modem, connection details, latency and battery voltage (important for some of the Li-Ion battery mods).
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:

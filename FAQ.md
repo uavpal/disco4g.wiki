@@ -124,7 +124,7 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 * **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco is in sight so you can take over for a controlled landing.
 ***
 * **Q:** <a name="ffprosignalbars">My video streams gets choppy in certain areas, but FreeFlight is still showing full signal bars. Why?</a>
-* **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. There is no easy way to tell the 4G/LTE signal strength of your Disco. 
+* **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. 
 ***
 * **Q:** <a name="wifidisconnect">What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?</a>
 * **A:** The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
@@ -182,7 +182,6 @@ Note: A reinstallation does not require re-authentication in the ZeroTier Web in
 ***
 * **Q:** <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
 * **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.\
-Do not change the config file zt_networkid, it will not be picked up by zerotier. If you need to change your network ID, do a complete removal and reinstall.\
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
 * **Q:** <a name="ztdirect">How do I know if ZeroTier creates a direct connection between Disco and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
@@ -230,7 +229,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
 ***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.\
-If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation). There seems to be an issue whereby in rare cases the installation script returns "All done! :)", but not all files have been copied successfully to Skycontroller 2.
+If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation).
 ***
 * **Q:** <a name="binmode">Why does the installer script return `file not found`?</a>
 * **A:** The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/disco4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.

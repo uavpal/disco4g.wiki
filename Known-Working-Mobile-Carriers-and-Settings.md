@@ -11,6 +11,8 @@ Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
+USA | AT&T | E3372h-510 | [various](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics) | Relayed (tbc) | The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.
+USA | Sprint | n/a | n/a | n/a | None of the LTE bands used by Sprint USA are supported by Huawei modems which work with the 4G/LTE softmod.
 USA | T-Mobile | E3372h-510 | fast.t-mobile.com | Direct 
 USA | Verizon | E3372h-510 | vzwinternet | Direct | Verizon data only postpaid works great. To enable the SIM card, insert it into a Verizon-approved device (e.g. old phone) and provide them the IMEI number of that device. Once the SIM is enabled, you can use it on the Huawei modem.
 
@@ -28,13 +30,7 @@ This page will document known working, and not working, mobile carriers and thei
 APN: "cmnet" Users report direction connection on both carriers.
 
 
-## **USA**
 
-### **[AT&T](https://www.att.com/wireless/)**
-
-So far no one has been able to confirm they have a direct connection through AT&T. Some people have reported they have an acceptable connection with low lag and good video quality without having a direct connection. Both an H and S modem have been tested with the same results. The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.
-
-AT&T APN settings can be found [HERE](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics)
 
 ### **[Project Fi (Google)](https://fi.google.com/about/)**
 

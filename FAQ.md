@@ -152,7 +152,7 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full re-installation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Have a look at [this FAQ entry](#update) on the steps that can be skipped during the re-installation.
 ***
 * **Q:** <a name="update">How do I update the softmod to the latest version? / How do I reinstall the softmod?</a>
-* **A:**  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release.
+* **A:**  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release. You *do not* need to uninstall/run the Removal steps.\
 If the softmod was/is already working fine, you can skip the following steps:
    - Creation of Glympse, Pushbullet and ZeroTier accounts
    - Authorization and setting of Ethernet Bridging in the ZeroTier Web UI (as long as the ZeroTier Network ID has not changed).

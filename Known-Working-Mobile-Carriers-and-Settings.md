@@ -1,3 +1,5 @@
+The following list of carriers are confirmed to be working with the 4G/LTE softmod.
+
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---
 Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap | Direct

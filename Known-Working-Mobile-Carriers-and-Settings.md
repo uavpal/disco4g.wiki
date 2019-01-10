@@ -15,7 +15,7 @@ Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
 USA | AT&T | E3372h-510 | [various](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics) | Relayed (tbc) | The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.
 USA | Sprint | n/a | n/a | n/a | None of the LTE bands used by Sprint USA are supported by Huawei modems which work with the 4G/LTE softmod.
-USA | T-Mobile | E3372h-510 | fast.t-mobile.com, epc.tmobile.com | Direct | T-Mobile One Unlimited and One Plus plan has been found to work. Seems you must be using one of these 2 top-tier plans for acceptable throughput/performance.
+USA | T-Mobile | E3372h-510 | fast.t-mobile.com, epc.tmobile.com | Direct | T-Mobile One Unlimited and One Plus plan have been found to work well. Seems you must be using one of these two top-tier plans for acceptable throughput/performance. T-Mobile  imposes a bandwidth cap to tethering data depending on your plan. Make sure the full speed is unlocked or [run a speed test](https://uavpal.com/disco/faq#badconnection) if in doubt.
 USA | Verizon | E3372h-510 | vzwinternet | Direct | Verizon data only postpaid works great. To enable the SIM card, insert it into a Verizon-approved device (e.g. old phone) and provide them the IMEI number of that device. Once the SIM is enabled, you can use it on the Huawei modem.
 
 Please help us to keep this table updated. Drop us a note on [Slack](https://uavpal.com/slack) and tell us what is or is not working for you.

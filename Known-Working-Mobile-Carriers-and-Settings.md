@@ -1,5 +1,7 @@
-Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
+Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---
+Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap | Direct
+France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
@@ -9,7 +11,8 @@ Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
-USA | Verizon | E3372h-510 | vzwinternet | Direct | Verizon data only postpaid works great. Provide a generic IMEI number (e.g. old phone) when signing up on their website, otherwise you have to call them to enable the modem.
+USA | T-Mobile | E3372h-510 | fast.t-mobile.com | Direct 
+USA | Verizon | E3372h-510 | vzwinternet | Direct | Verizon data only postpaid works great. To enable the SIM card, insert it into a Verizon-approved device (e.g. old phone) and provide them the IMEI number of that device. Once the SIM is enabled, you can use it on the Huawei modem.
 
 Please help us to keep this table updated. Drop us a note on [Slack](https://uavpal.com/slack) and tell us what is or is not working for you.
 

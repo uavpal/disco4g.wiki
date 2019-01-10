@@ -226,6 +226,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
    - Is the SIM card inserted properly?
    - Is the SIM PIN code disabled? This is required for the softmod to work!
    - Does the modem work when plugged into a PC?
+   - If you have upgraded from an earlier version of the softmod, please ensure that you set the `apn` config file correctly, it was not required with older versions (on Hi-Link modems).
 ***
 * **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
 * **A:** Give it a firm press and wait for about a second before pressing again.\

@@ -219,7 +219,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
    - Make sure your mobile tethering device as well as the Disco's modem have a 4G (and not a 3G) connection, [see also Huawei E3372 LEDs](#e3372leds).
    - Using a single device for the mobile hotspot and FreeFlight Pro can have a performance impact if the device is not powerful enough. Although it's possible, we recommend to use two separate devices, one as mobile hotspot with Glympse and the other one running FreeFlight Pro which is connected to SkyController 2 via USB cable.
    - Some carriers impose a bandwidth cap to tethering data (e.g. T-Mobile USA). Make sure your carrier unlocks the full speed.
-   - Run the following two speed tests to confirm there is [sufficent bandwidth available](#datausage):
+   - Run the following two speed tests to confirm there is [sufficient bandwidth available](#datausage):
       1. Plug the modem into a PC and use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)
       2. Use a PC and connect it via Wi-Fi to your mobile tethering device, use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)\
       It's important not to use an App on your mobile tethering device to conduct the second speed test. It will not reveal any carrier imposed bandwidth cap on tethering data.

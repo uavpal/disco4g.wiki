@@ -134,8 +134,9 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 ***
 
 # Software
-* **Q:** <a name="releasenotes">Where can I find the Release Notes?</a>
-* **A:** [Here](https://github.com/uavpal/disco4g/releases/)
+* **Q:** <a name="releasenotes">Where can I find the Release Notes (Change Log) and links to download older releases?</a>
+* **A:** Release Notes and Download Archives can be found [here](https://github.com/uavpal/disco4g/releases).\
+If you are interested in the latest Beta version, check out [this FAQ article](#beta)
 ***
 * **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
 * **A:** If the firmware upgrade was for the Disco only (and not for Skycontroller 2), you can simply run the following steps

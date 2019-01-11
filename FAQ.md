@@ -213,7 +213,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
 # Troubleshooting
 * **Q:** <a name="badconnection">My 4G/LTE connection is slow or unstable: the video stream is choppy and/or delayed and I get disconnected regularily</a>
 * **A:** Check the following possibilities:
-   - Your carrier's coverage might be bad in the area where you are trying to fly, you can use [OpenSignal](https://opensignal.com) to check for 4G/LTE coverage.
+   - Your carrier's coverage might be bad in the area where you are trying to fly, you can use [CellMapper](https://www.cellmapper.net) or [OpenSignal](https://opensignal.com) to check for 4G/LTE coverage.
    - It is highly recommended to use both SIM cards from the same carrier for higher performance and lower latency. Also check that you are using the same APN on the Disco and your mobile tethering device (if possible).
    - ZeroTier might be relaying the connection via public Internet, see [this FAQ entry](#ztdirect) for more information.
    - Make sure your mobile tethering device as well as the Disco's modem have a 4G (and not a 3G) connection, [see also Huawei E3372 LEDs](#e3372leds).

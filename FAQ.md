@@ -73,7 +73,7 @@ E3372 Model | LTE Band supported | _should_* work in
 510 | 1,2,4,5,7,28 | US (excluding Sprint)
 607 | 1,3,7,8,28,40 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania, Russia
 
-*This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
+*This is only a guideline, you should double check our list of [Known Working Mobile Carriers and Settings](https://uavpal.com/disco/wiki/Known-Working-Mobile-Carriers-and-Settings) where we recommend specific modem models per carrier. Or check out [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
 
 Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmware 22.x) and Stick mode (firmware 21.x). Both firmware versions can be found on E3372s and E3372h hardware types:
 -  E3372s is slightly older and comes mostly (but not exclusively) in Stick mode.
@@ -81,7 +81,7 @@ Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmwa
 
 A conversion between Stick and Hi-Link mode is possible in most cases, but the process is not straight-forward.
 
-Both types work fine with the 4G/LTE softmod.
+Both types should work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-Link.
 ***
 * **Q:** <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
 * **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.

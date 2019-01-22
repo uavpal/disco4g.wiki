@@ -5,6 +5,8 @@ Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](
 Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap | Direct
 France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
 France | SFR | E3372h-153, E3372h-607 | websfr | ?
+Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
+Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct

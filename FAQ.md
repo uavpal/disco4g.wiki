@@ -168,7 +168,7 @@ If the softmod was/is already working fine, you can skip the following steps:
    - the phone/tablet running FreeFlight Pro runs out of battery or crashes
    - Skycontroller 2 runs out of battery
 
-Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the name label (e.g. DISCO-12345) is followed by detailed telemetry data, e.g. `Sig:4G/70% Alt:45m Bat:86%/12.09V Ltn:28ms [D]`
+Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the name label (e.g. DISCO-123456) is followed by detailed telemetry data, e.g. `Sig:4G/70% Alt:45m Bat:86%/12.09V Ltn:28ms [D]`
    - `Sig:4G/70%` - the mobile signal of the drone's modem. 3G vs. 4G and the signal strength in percentage, derived from the RSSI dBm
    - `Alt:45m` - the current altitude in meters, relative to the take-off point
    - `Bat:86%/12.09V` - battery capacity in percentage and voltage (important for some of the Li-Ion battery mods)

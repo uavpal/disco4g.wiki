@@ -91,11 +91,11 @@ Both types should work with the 4G/LTE softmod. We recommend the E3372h modem wi
    - Green, flashing twice every 2s: The USB-Modem is powered on.
    - Green, flashing once every 0.2s: The software of the USB-Modem is being upgraded.
    - Green, flashing once every 2s: The USB-Modem is registering with a 2G network.
-   - Cyan, flashing once every 2s: The USB-Modem is registering with a 3G/3G+network.
-   - Blue, flashing once every 2s: The USB-Modem is registering with a 4G network.
+   - Blue, flashing once every 2s: The USB-Modem is registering with a 3G network.
+   - Cyan, flashing once every 2s: The USB-Modem is registering with a 4G network.
    - Green, solid: The USB-Modem is connected to a 2G network.
-   - Cyan, solid: The USB-Modem is connected to a 3G/3G+ network.
-   - Blue, solid: The USB-Modem is connected to a 4G network.
+   - Blue, solid: The USB-Modem is connected to a 3G network.
+   - Cyan, solid: The USB-Modem is connected to a 4G network.
 ***
 * **Q:** <a name="rpi">What happened to the Raspberry Pi?</a>
 * **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\

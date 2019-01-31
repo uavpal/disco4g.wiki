@@ -1,4 +1,5 @@
-- Download the Disco firmware you want to install. Please also see Parrot's [Release Notes](https://community.parrot.com/t5/Disco-Knowledge-Base/Release-Note/ta-p/152764).
+- Download the Disco firmware you want to install.
+- These firmware files are only working for the Parrot Disco and Parrot Disco-Pro AG.
 
 Firmware Version | Download Link | MD5
 --- | --- | ---

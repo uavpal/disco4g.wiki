@@ -16,7 +16,7 @@ Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
 Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
-Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
+Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ? | Prepaid's Upload speed is limited to 2 MBit/s, which is too low. Rather go for postpaid and the "Multi Device" option for a second SIM card.
 Turkey | Turkcell | E3372h-153, E3372h-607 | mgb / internet | Direct
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
 USA | AT&T | E3372h-510 | [various](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics) | Relayed (tbc) | The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.

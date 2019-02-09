@@ -8,6 +8,7 @@ France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
 France | SFR | E3372h-153, E3372h-607 | websfr | ?
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
+Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
@@ -16,6 +17,7 @@ Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | ?
+Turkey | Turkcell | E3372h-153, E3372h-607 | mgb / internet | Direct
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
 USA | AT&T | E3372h-510 | [various](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics) | Relayed (tbc) | The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.
 USA | Sprint | n/a | n/a | n/a | None of the LTE bands used by Sprint USA are supported by Huawei modems which work with the 4G/LTE softmod.

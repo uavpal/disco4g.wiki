@@ -10,6 +10,7 @@ France | SFR | E3372h-153, E3372h-607 | websfr | ?
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
+Italia | TIM | E3372h-153, E3372h-607 | ibox.tim.it | Direct
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct

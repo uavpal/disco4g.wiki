@@ -8,6 +8,7 @@ Czech Republic | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Czech Republic | Vodafone | E3372h-153, E3372h-607 | internet | Relayed
 France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
 France | SFR | E3372h-153, E3372h-607 | websfr | ?
+Germany | T-Mobile | E3372h-153, E3372h-607 | internet.t-d1.de | Direct | "internet.t-d1.de" is a non-standard APN which assigns a Public IP to the end-user device. According to T-Mobile this should only be used for testing purposes. However, this is the only way to get a direct connection with the softmod on T-Mobile Germany.
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct

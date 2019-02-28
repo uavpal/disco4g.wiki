@@ -22,7 +22,7 @@ Get the hardware needed (see [Hardware under Requirements](https://github.com/ua
 
 If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.
 
-**Please note, the antennas we tested so far did significantly improve the signal. Flying without antennas works fine for many people.**
+**Please note, the antennas we tested so far did not significantly improve the signal. Flying without antennas works fine for many people.**
 
 ![Closeup of canopy cover inside with modem, antennas, glue](https://preview.ibb.co/m6VhGx/disco4g_distance_antennas.jpg)
 

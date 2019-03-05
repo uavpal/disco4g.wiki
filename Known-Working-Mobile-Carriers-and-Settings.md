@@ -14,6 +14,7 @@ Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
 Italia | TIM | E3372h-153, E3372h-607 | ibox.tim.it | Direct
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
+Norway | Telenor | E3372h-153, E3372h-607 | internet.public | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct

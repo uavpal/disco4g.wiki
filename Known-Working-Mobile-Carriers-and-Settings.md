@@ -24,6 +24,7 @@ Spain | Yoigo | E3372h-153, E3372h-607 | internet | Direct
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | Relayed | Prepaid's Upload speed is limited to 2 MBit/s, which is too low. Rather go for postpaid and the "Multi Device" option for a second SIM card.
+Switzerland | Swisscom | E3372h-153, E3372h-607 | corporate.swisscom.ch APN User: testprofil and APN Password: temporary | Direct | For the APN corporate.swisscom.ch, one need to ask Swisscom to enable CAA (Corporate Application Access) on the subscription (cost CHF 5.-/month). This is only required for one of the two SIM cards to get a Direct connection.
 Turkey | Turkcell | E3372h-153, E3372h-607 | mgb / internet | Direct
 UK | EE | E3372h-153, E3372h-607 | everywhere | Direct
 USA | AT&T | E3372h-510 | [various](https://developer.att.com/technical-library/apns/apn-descriptions-and-characteristics) | Relayed (tbc) | The majority of users have not been able to get an acceptable connection with AT&T and have verified LTE and strong signals.

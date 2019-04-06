@@ -1,12 +1,16 @@
-The following list of carriers are confirmed to be working with the 4G/LTE softmod.
+The following list of carriers are confirmed to work with the 4G/LTE softmod (based on user feedback).
+
+**Note: If your preferred carrier is not on this list, it will most likely still work! The softmod works with all 4G/LTE carriers as long as the [LTE band is supported by the modem](https://uavpal.com/disco/faq#e3372models).**
 
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---
 Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap | Direct
+Austria | bob (A1 Telekom Austria) | E3372h-153, E3372h-607 |bob.at | ?
 Bulgaria | Vivacom | E3372h-153, E3372h-607 | internet.vivacom.bg | Direct
 Czech Republic | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Czech Republic | Vodafone | E3372h-153, E3372h-607 | internet | Relayed
 France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
+France | Orange | E3372h-153, E3372h-607 | orange.fr / orange | Direct
 France | SFR | E3372h-153, E3372h-607 | websfr | ?
 Germany | T-Mobile | E3372h-153, E3372h-607 | internet.t-d1.de | Direct | "internet.t-d1.de" is a non-standard APN which assigns a Public IP to the end-user device. According to T-Mobile this should only be used for testing purposes. However, this is the only way to get a direct connection with the softmod on T-Mobile Germany.
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed

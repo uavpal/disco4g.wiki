@@ -1,4 +1,4 @@
-<a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-logo-461px.png)</a>
+<a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-logo-cut-461px.png)</a>
 
 # Introduction
 The Parrot Disco allows the pilot to tilt the camera view ("look up/down") via Skycontroller 2. However, **there is also a built-in pan function ("look left/right")**. Unfortunately, it's not available to the user for easy mapping in FreeFlight Pro. The video below shows the feature in action.

@@ -17,7 +17,9 @@ Germany | T-Mobile | E3372h-153, E3372h-607 | internet.t-d1.de | Direct | "inter
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
+Italy | Iliad | E3372h-153, E3372h-607 | iliad | Direct
 Italy | TIM | E3372h-153, E3372h-607 | ibox.tim.it | Direct
+Italy | Vodafone | E3372h-153, E3372h-607 | web.omnitel.it | Direct | this APN should give you a Public IP which helps in getting a direct connection. Other APNs like mobile.vodafone.it might not.
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
 Norway | Telenor | E3372h-153, E3372h-607 | internet.public | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed

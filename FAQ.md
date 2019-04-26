@@ -225,6 +225,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
       2. Use a PC and connect it via Wi-Fi to your mobile tethering device, use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)\
       It's important not to use an App on your mobile tethering device to conduct the second speed test. It will not reveal any carrier imposed bandwidth cap on tethering data.
    - If the connection is lost and does not recovered at all, confirm that you have sufficient data balance available on both SIM cards.
+   - If your recording quality is set to 720p in FreeFlight Pro, the video stream will require more bandwidth as it's 720p as well. We recommend to record at 1080p, so the video stream quality will implicitly be set to 480p, which is slightly lower quality but also requires less data and bandwidth.
 ***
 * **Q:** <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
 * **A:** Your modem is not connected to the Internet, you should check the following:

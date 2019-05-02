@@ -225,7 +225,7 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
       2. Use a PC and connect it via Wi-Fi to your mobile tethering device, use a browser to run a speed test, e.g. [http://speedof.me](http://speedof.me) (ensure the PC has all other LAN/Wi-Fi interfaces disabled)\
       It's important not to use an App on your mobile tethering device to conduct the second speed test. It will not reveal any carrier imposed bandwidth cap on tethering data.
    - If the connection is lost and does not recovered at all, confirm that you have sufficient data balance available on both SIM cards.
-   - If your recording quality is set to 720p in FreeFlight Pro, the video stream will require more bandwidth as it's 720p as well. We recommend to record at 1080p, so the video stream quality will implicitly be set to 480p, which is slightly lower quality but also requires less data and bandwidth.
+   - If your recording quality is set to 720p in FreeFlight Pro, the video stream will require more bandwidth as it's 720p as well. We recommend to record at 1080p, so the video stream quality will implicitly be set to 480p, which is slightly lower quality but also requires less data and bandwidth. More info [here](#datausage).
 ***
 * **Q:** <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
 * **A:** Your modem is not connected to the Internet, you should check the following:
@@ -270,7 +270,7 @@ If you have accidentally removed a member in the ZeroTier Web UI, it will be blo
    - For iOS: the curly apostrophe (single quote sign) in the Hotspot's name can be an issue, e.g. "Name’s iPhone". Quick fix: remove any special characters (e.g. "My iPhone"). This can be done in Settings &rarr; General &rarr; About &rarr; Name. If you want to use the straight apostrophe sign (e.g. "Name's iPhone") instead, you need to rename it in iTunes as the iOS keyboard does not offer straight apostrophes.
    - For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
 ***
-* **Q:** <a name="discodebug">How can I debug issues on the Disco?</a>
+* **Q:** <a name="debug">How can I debug issues on the Disco?</a>
 * **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1\
 On Disco firmware 1.7.0 and newer: Double press the Disco's power button first to enable the telnet server.\
 By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.

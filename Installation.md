@@ -63,8 +63,8 @@ Create a free Glympse Developer account at https://developer.glympse.com/account
 [Get the Glympse App](http://www.glympse.com/get-glympse-app/) for your mobile phone.
 
 ## Pushbullet
-**&rarr; Optional, if you decide not to use Glympse, you won't need this.**\
-When using Glympse, the Disco will send you a Glympse link once it's connected to a 4G/LTE network. This link can either be sent from your Disco via SMS (charges might apply) and/or a Push Notification (this is where Pushbullet comes into play).
+**&rarr; Optional, if you decide not to use Push Notifications, you won't need this.**\
+When using Glympse, the Disco will send you a Glympse link once it's connected to a 4G/LTE network. This link can either be sent from your Disco via SMS (charges might apply) and/or a Push Notification (this is where Pushbullet comes into play). Pushbullet is also used to send notifications whenever a microSD card is inserted or removed.
 
 Create a free Pushbullet account at https://www.pushbullet.com
 - Sign in using an existing Google or Facebook account.

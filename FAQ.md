@@ -277,6 +277,8 @@ If you have accidentally removed a member in the ZeroTier Web UI, it will be blo
 * **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1\
 On Disco firmware 1.7.0 and newer: Double press the Disco's power button first to enable the telnet server.\
 By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.
+
+All logs on the Disco are only stored in memory and are therefore lost after the Disco is shutdown. To persist the kernel and user logs on the internal storage: create an empty file `/data/ftp/uavpal/conf/debug`, the softmod will then write all logs into `/data/ftp/internal_000/Debug/ulog_debug_{date/time}.log`, these log files can easily be retrieved via ftp (in `/Debug`) as well.
 ***
 * **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
 * **A:** a) Make sure your Skycontroller 2 is connected to the Disco via Wi-Fi (green Power LED on the controller). You can first connect to the Disco (see above) using telnet and run `/data/ftp/uavpal/bin/uavpal_sc2adb.sh` to hop on to Skycontroller 2.\

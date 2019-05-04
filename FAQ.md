@@ -47,7 +47,7 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 * **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
 ***
 * **Q:** <a name="othercharges">Are there any other charges than the mobile data?</a>
-* **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
+* **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking and/or microSD card insertion/removal events.
 ***
 * **Q:** <a name="sdcard">How can I record videos and photos to a microSD card instead of the internal storage (which is limited to 32 GB)?</a>
 * **A:** You need a microSD card (formatted as FAT32). Once you insert it into the Huawei modem (most models come with an integrated microSD card reader, such as the E3372), the Disco will automatically record videos and photos to it. The Huawei modem itself needs to be plugged into CHUCK via the USB OTG cable.

@@ -1,4 +1,4 @@
-**Note: this will not work for Skycontroller 2P (black joysticks!)**
+:warning: **Note**: this will not work for Skycontroller 2P (black joysticks!)
 
 - Download the Skycontroller 2 firmware you want to install:
 
@@ -35,8 +35,8 @@ Firmware Version | Download Link | MD5
    - `rm /data/ftp/internal_000/adb /data/ftp/internal_000/mpp_update.plf`
 - You can restart the Disco now. Skycontroller 2 should automatically re-connect to your Disco once the firmware installation is completed.
 
-*Note:* If you downgraded the firmware, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
+:warning: **Note**: if you downgraded the firmware, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
 The only way to get rid of this message is by clearing the App's data container.
 
-Android: Settings -> Apps -> FreeFlight Pro -> Storage -> Clear Data\
+Android: Settings &rarr; Apps &rarr; FreeFlight Pro &rarr; Storage &rarr; Clear Data\
 iOS: removing and reinstalling the App seems to be the easiest way...

@@ -6,17 +6,21 @@ Jump to...
 - [Troubleshooting](#troubleshooting)
 ***
 # General Questions
-* **Q:** <a name="flighttime">Awesome! Now with virtually no range limit how can I further increase my flight time?</a>
-* **A:** Search the Internet for Parrot Disco Battery Mod, [some people get up to 2 hours of flight time](https://www.rcgroups.com/forums/showpost.php?p=39586468&postcount=2428) with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
+:question: <a name="flighttime">Awesome! Now with virtually no range limit how can I further increase my flight time?</a>
+
+:a: Search the Internet for Parrot Disco Battery Mod, [some people get up to 2 hours of flight time](https://www.rcgroups.com/forums/showpost.php?p=39586468&postcount=2428) with bigger batteries. Sounds like the perfect combination for the 4G/LTE mod. :smile:
 ***
-* **Q:** <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
-* **A:** Typically for direct connections (see [this FAQ entry](#ztdirect)), the latency is below 50 ms. 
+:question: <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
+
+:a: Typically for direct connections (see [this FAQ entry](#ztdirect)), the latency is below 50 ms. 
 ***
-* **Q:** <a name="morehelp">My question is not covered in here, can you help me?</a>
-* **A:** Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will constantly try to add more relevant questions and answers to this FAQ
+:question: <a name="morehelp">My question is not covered in here, can you help me?</a>
+
+:a: Feel free to [contact us](https://github.com/uavpal/disco4g/blob/master/README.md#contactcontribute)! We will constantly try to add more relevant questions and answers to this FAQ
 ***
-* **Q:** <a name="datausage">How much data per hour is required? / What bandwidth is required?</a>
-* **A:**
+:question: <a name="datausage">How much data per hour is required? / What bandwidth is required?</a>
+
+:a:
 
 Video stream resolution | Data usage | Bandwidth required
 --- | --- | ---
@@ -30,8 +34,9 @@ The data rate can be further reduced, but requires some [manual scripting]( http
 
 :warning: **Note**: the data usage will arise on both SIM cards. Hence, you might get charged twice for the data usage mentioned above (depends on your operator).
 ***
-* **Q:** <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
-* **A:** Absolutely! All you need is to open the Glympse link received via SMS/Push Notification once the Disco is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\
+:question: <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
+
+:a: Absolutely! All you need is to open the Glympse link received via SMS/Push Notification once the Disco is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\
 If you never want to use the option for 4G/LTE video/controls/telemetry, you can *ignore* the following [installation steps](https://github.com/uavpal/disco4g/wiki/Installation) entirely:
    - A mobile tethering device is not required.
    - ZeroTier account does not need to be created.
@@ -43,36 +48,44 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
    - `/tmp/disco4g/skycontroller2/skycontroller2_install.sh` does not need to be run (double pressing the Settings button will have no effect)
    - All steps after `reboot` can be ignored
 ***
-* **Q:** <a name="3gswitchover">Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?</a>
-* **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
+:question: <a name="3gswitchover">Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?</a>
+
+:a: Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
 ***
-* **Q:** <a name="othercharges">Are there any other charges than the mobile data?</a>
-* **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking and/or microSD card insertion/removal notifications.
+:question: <a name="othercharges">Are there any other charges than the mobile data?</a>
+
+:a: Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking and/or microSD card insertion/removal notifications.
 ***
-* **Q:** <a name="sdcard">How can I record videos and photos to a microSD card instead of the internal storage (which is limited to 32 GB)?</a>
-* **A:** You need a microSD card (formatted as FAT32). Once you insert it into the Huawei modem (most models come with an integrated microSD card reader, such as the E3372), the Disco will automatically record videos and photos to it. The Huawei modem itself needs to be plugged into CHUCK via the USB OTG cable.
+:question: <a name="sdcard">How can I record videos and photos to a microSD card instead of the internal storage (which is limited to 32 GB)?</a>
+
+:a: You need a microSD card (formatted as FAT32). Once you insert it into the Huawei modem (most models come with an integrated microSD card reader, such as the E3372), the Disco will automatically record videos and photos to it. The Huawei modem itself needs to be plugged into CHUCK via the USB OTG cable.
    - Whenever a microSD card is inserted into the modem, the Disco's power button LED will change its color from orange &rarr; green &rarr; cyan &rarr; blue &rarr; magenta quickly to indicate that videos and photos will now be **recorded to the microSD card**.
    - Whenever a microSD card is removed from the modem (or the Disco could not detect/mount the file system), the Disco's power button LED will flash red three times. This indicates that all videos and photos will be **recorded to the internal storage**.
 
 In addition, the Disco will send a Push Notification/SMS for the events above to your mobile device (if configured).
 ***
-* **Q:** <a name="bebop2">Does this softmod work on the Parrot Bebop 2 as well?</a>
-* **A:** Yes, it does! Head over to [#BebopTwo4G](https://uavpal.com/bebop2)
+:question: <a name="bebop2">Does this softmod work on the Parrot Bebop 2 as well?</a>
+
+:a: Yes, it does! Head over to [#BebopTwo4G](https://uavpal.com/bebop2)
 ***
-* **Q:** <a name="bebop2disco">Can I use the softmod on my Disco and Bebop 2 with the same Skycontroller 2?</a>
-* **A:** Yes. If the softmod is already installed on your Skycontroller 2, you can safely ignore the installation steps for the controller (i.e. `skycontroller2_install.sh`). Make sure you use the same ZeroTier network ID (`conf/zt_networkid`) for all three devices!
+:question: <a name="bebop2disco">Can I use the softmod on my Disco and Bebop 2 with the same Skycontroller 2?</a>
+
+:a: Yes. If the softmod is already installed on your Skycontroller 2, you can safely ignore the installation steps for the controller (i.e. `skycontroller2_install.sh`). Make sure you use the same ZeroTier network ID (`conf/zt_networkid`) for all three devices!
 
 ***
-* **Q:** <a name="blueled">Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?</a>
-* **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+:question: <a name="blueled">Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?</a>
+
+:a: Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
 ***
-* **Q:** <a name="affiliation">Is uavpal in any way affiliated to Parrot Drones SAS?</a>
-* **A:** Nope.
+:question: <a name="affiliation">Is UAVPAL in any way affiliated to Parrot Drones SAS?</a>
+
+:a: Nope.
 ***
 
 # Hardware
-* **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
-* **A:** There are different models of Huawei E3372 modems: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
+:question: <a name="e3372models">Which Huawei E3372 model is right for me?</a>
+
+:a: There are different models of Huawei E3372 modems: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
 
 E3372 Model | LTE Band supported | _should_* work in
 --- | --- | ---
@@ -89,15 +102,17 @@ A conversion between Stick and Hi-Link mode is possible in most cases, but the p
 
 Both types work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-Link.
 ***
-* **Q:** <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
-* **A:** The following Huawei modems have been reported to work well with the 4G/LTE softmod:
+:question: <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
+
+:a: The following Huawei modems have been reported to work well with the 4G/LTE softmod:
    - E3372h, E3372s
    - MS2372h
    - E8372h
    - E3276s
 ***
-* **Q:** <a name="e3372leds">What does the Huawei E3372 modem's LED indicate?</a>
-* **A:**
+:question: <a name="e3372leds">What does the Huawei E3372 modem's LED indicate?</a>
+
+:a:
    - Green, flashing twice every 2s: The USB-Modem is powered on.
    - Green, flashing once every 0.2s: The software of the USB-Modem is being upgraded.
    - Green, flashing once every 2s: The USB-Modem is registering with a 2G network.
@@ -107,50 +122,61 @@ Both types work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-L
    - Blue, solid: The USB-Modem is connected to a 3G network.
    - Cyan, solid: The USB-Modem is connected to a 4G network.
 ***
-* **Q:** <a name="rpi">What happened to the Raspberry Pi?</a>
-* **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
+:question: <a name="rpi">What happened to the Raspberry Pi?</a>
+
+:a: Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
 RIP RPi! :disappointed_relieved: 
 ***
-* **Q:** <a name="powerconsumption">How much extra power does the 4G/LTE modem consume?</a>
-* **A:** The Huawei E3372 modem draws 0.10A - 0.15A under full load, whereby the Disco consumes
+:question: <a name="powerconsumption">How much extra power does the 4G/LTE modem consume?</a>
+
+:a: The Huawei E3372 modem draws 0.10A - 0.15A under full load, whereby the Disco consumes
    - maximum (e.g takeoff): 15.5A
    - average: 3.6A (based on Parrot's "45 minutes" specification)
    - C.H.U.C.K. without motor running: 0.7A
 
 Therefore, the power consumed by the 4G/LTE modems is not significant (less than 5%). Additionally, not fully utilizing the Wi-Fi antennas during a 4G/LTE flight, saves a fair bit of power as well.
 ***
-* **Q:** <a name="buywhere">Where can I purchase the hardware?</a>
-* **A:** Try aliexpress.com, ebay.com or amazon.com (not affiliated)
+:question: <a name="buywhere">Where can I purchase the hardware?</a>
+
+:a: Try aliexpress.com, ebay.com or amazon.com (not affiliated)
 ***
 
 # Operating Disco over 4G/LTE
-* **Q:** <a name="weight">Isn't the extra hardware too heavy for the Disco?</a>
-* **A:** No, the modem with cable and antennas only weighs 43g. The Disco can handle it without a problem.
+:question: <a name="weight">Isn't the extra hardware too heavy for the Disco?</a>
+
+:a: No, the modem with cable and antennas only weighs 43g. The Disco can handle it without a problem.
 ***
-* **Q:** <a name="homewifi">Is it possible to connect the Skycontroller 2 to a home Wi-Fi network instead of a mobile tethering device (so you only have to use one data plan)?</a>
-* **A:** Absolutely! For lowest latency, we still recommend to go with a mobile tethering device. But we have received feedback from users who are very happy with the home Wi-Fi option. If possible, the home broadband connection should be the same ISP/carrier as the SIM card in the Disco's USB modem.\
+:question: <a name="homewifi">Is it possible to connect the Skycontroller 2 to a home Wi-Fi network instead of a mobile tethering device (so you only have to use one data plan)?</a>
+
+:a: Absolutely! For lowest latency, we still recommend to go with a mobile tethering device. But we have received feedback from users who are very happy with the home Wi-Fi option. If possible, the home broadband connection should be the same ISP/carrier as the SIM card in the Disco's USB modem.\
 If Glympse indicates your [connection being relayed [R]](#ztdirect), you can try to add a port forwarding rule on your home Wi-Fi Router/Access Point for incoming connections on UDP port 9993 to the LAN IP address of your Skycontroller 2. This should give you a [D] direct (low latency, full throughput) connection.
 ***
-* **Q:** <a name="connectionloss">What if the 4G/LTE connection gets interrupted during a flight?</a>
-* **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco is in sight so you can take over for a controlled landing.
+:question: <a name="connectionloss">What if the 4G/LTE connection gets interrupted during a flight?</a>
+
+:a: Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Disco will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Disco will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Disco is in sight so you can take over for a controlled landing.
 ***
-* **Q:** <a name="ffprosignalbars">My video streams gets choppy in certain areas, but FreeFlight is still showing full signal bars. Why?</a>
-* **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. 
+:question: <a name="ffprosignalbars">My video streams gets choppy in certain areas, but FreeFlight is still showing full signal bars. Why?</a>
+
+:a: The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. 
 ***
-* **Q:** <a name="wifidisconnect">What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?</a>
-* **A:** The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
+:question: <a name="wifidisconnect">What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?</a>
+
+:a: The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
 ***
-* **Q:** <a name="geofence">I can't seem to fly past the 2 km mark without my Disco turning around. Why?</a>
-* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note, this will also disable the minimum altitude!
+:question: <a name="geofence">I can't seem to fly past the 2 km mark without my Disco turning around. Why?</a>
+
+:a: You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note, this will also disable the minimum altitude!
 ***
 
 # Software
-* **Q:** <a name="releasenotes">Where can I find the Release Notes (Change Log) and links to download older releases?</a>
-* **A:** Release Notes and Download Archives can be found [here](https://github.com/uavpal/disco4g/releases).\
+:question: <a name="releasenotes">Where can I find the Release Notes (Change Log) and links to download older releases?</a>
+
+:a: Release Notes and Download Archives can be found [here](https://github.com/uavpal/disco4g/releases).\
 If you are interested in the latest Beta version, check out [this FAQ article](#beta).
 ***
-* **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
-* **A:** If the firmware upgrade was for the Disco only (and not for Skycontroller 2), you can simply run the following steps
+:question: <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
+
+:a: If the firmware upgrade was for the Disco only (and not for Skycontroller 2), you can simply run the following steps
    - Turn on your Disco and connect your PC's Wi-Fi to the Disco (e.g. DISCO-123456).
    - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
    - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually.
@@ -163,16 +189,18 @@ If you are interested in the latest Beta version, check out [this FAQ article](#
 
 If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full reinstallation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Have a look at [this FAQ entry](#update) on the steps that can be skipped during the reinstallation.
 ***
-* **Q:** <a name="update">How do I update the softmod to the latest version? / How do I reinstall the softmod?</a>
-* **A:**  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release. You *do not* need to uninstall/run the Removal steps.\
+:question: <a name="update">How do I update the softmod to the latest version? / How do I reinstall the softmod?</a>
+
+:a:  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release. You *do not* need to uninstall/run the Removal steps.\
 If the softmod was/is already working fine, you can skip the following steps:
    - Creation of Glympse, Pushbullet and ZeroTier accounts
    - Authorization and setting of Ethernet Bridging in the ZeroTier Web UI (as long as the ZeroTier Network ID has not changed).
 
 :warning: **Note**: make sure you set the configuration files in the downloaded and extracted .zip archive again according to your preference.
 ***
-* **Q:** <a name="whyglympse">Why should I setup Glympse as independent location tracking software, when I can see the Disco's location in FreeFlight Pro?</a>
-* **A:** Glympse is a great fail-safe feature and gives you detailed information of the Disco's whereabouts if
+:question: <a name="whyglympse">Why should I setup Glympse as independent location tracking software, when I can see the Disco's location in FreeFlight Pro?</a>
+
+:a: Glympse is a great fail-safe feature and gives you detailed information of the Disco's whereabouts if
    - the FreeFlight Pro App crashes or loses connection and is unable recover
    - the mobile hotspot crashes, runs out of battery or runs out of data
    - the phone/tablet running FreeFlight Pro runs out of battery or crashes
@@ -185,25 +213,30 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
    - `Ltn:28ms` - latency between the controller and the drone (shown in Wi-Fi and 4G mode)
    - `[D] / [R]` - indication whether the [ZeroTier connection](#ztdirect) is [D] direct (low latency, full throughput) or [R] relayed via ZeroTier's cloud infrastructure (higher latency, limited throughput)
 ***
-* **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
-* **A:** Two options:
+:question: <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
+
+:a: Two options:
    - try `nc 192.168.42.1 23` instead or
    - install telnet via Homebrew ([Instructions](http://osxdaily.com/2018/07/18/get-telnet-macos/))
 ***
-* **Q:** <a name="removal">Is it possible to uninstall/remove the softmod?</a>
-* **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)
+:question: <a name="removal">Is it possible to uninstall/remove the softmod?</a>
+
+:a: Please see Wiki article [Removing the softmod](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod)
 ***
-* **Q:** <a name="reinstall">Can I just reinstall Disco4G? Will anything be overriden?</a>
-* **A:** You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
+:question: <a name="reinstall">Can I just reinstall Disco4G? Will anything be overriden?</a>
+
+:a: You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
 
 :warning: **Note**: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
 ***
-* **Q:** <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
-* **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.\
+:question: <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
+
+:a: No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.\
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
-* **Q:** <a name="ztdirect">Under what circumstances does ZeroTier create a direct connection (low latency, full throughput) between the Disco and Skycontroller 2, and when does it use an Internet relay (higher latency, limited throughput)?</a>
-* **A:** The following scenarios are possible:
+:question: <a name="ztdirect">Under what circumstances does ZeroTier create a direct connection (low latency, full throughput) between the Disco and Skycontroller 2, and when does it use an Internet relay (higher latency, limited throughput)?</a>
+
+:a: The following scenarios are possible:
    - 2 SIMs same carrier - internal connections allowed - **direct**
    - 2 SIMs same carrier - internal connections blocked, NAT traversal might be possible - mostly **direct**, some **relayed**
    - 2 SIMs same or different carrier, at least one SIM with public IP - **direct**
@@ -212,19 +245,22 @@ However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi
 Check out our list of [Known Working Mobile Carriers and Settings](https://uavpal.com/disco/wiki/Known-Working-Mobile-Carriers-and-Settings), to see if ZeroTier is able to get a Direct or Relayed connection per carrier.\
 [Glympse indicates](#whyglympse) whether the current connection is direct or relayed ([D] or [R]).
 ***
-* **Q:** <a name="nozt">Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?</a>
-* **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
+:question: <a name="nozt">Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?</a>
+
+:a: You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
 Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manual.shtml#4_4) (called "moon")
 ***
-* **Q:** <a name="beta">Can I participate in beta testing? / How can I try the latest untested version of the softmod?</a>
-* **A:** Download the [beta archive](https://github.com/uavpal/disco4g/archive/master.zip) instead, the rest is according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation).
+:question: <a name="beta">Can I participate in beta testing? / How can I try the latest untested version of the softmod?</a>
+
+:a: Download the [beta archive](https://github.com/uavpal/disco4g/archive/master.zip) instead, the rest is according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation).
 In addition to the existing [Disclaimer](https://github.com/uavpal/disco4g#disclaimer), the beta version might not have been tested. It is strongly recommended to do some ground tests before flying.
 
 Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
 ***
 # Troubleshooting
-* **Q:** <a name="badconnection">My 4G/LTE connection is slow or unstable: the video stream is choppy and/or delayed and I get disconnected regularily</a>
-* **A:** Check the following possibilities:
+:question: <a name="badconnection">My 4G/LTE connection is slow or unstable: the video stream is choppy and/or delayed and I get disconnected regularily</a>
+
+:a: Check the following possibilities:
    - Your carrier's coverage might be bad in the area where you are trying to fly, you can use [CellMapper](https://www.cellmapper.net) or [OpenSignal](https://opensignal.com) to check for 4G/LTE coverage.
    - It is highly recommended to use both SIM cards from the same carrier for higher performance and lower latency. Also check that you are using the same APN on the Disco and your mobile tethering device (if possible).
    - ZeroTier might be relaying the connection via public Internet, see [this FAQ entry](#ztdirect) for more information.
@@ -238,8 +274,9 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
    - If the connection is lost and does not recovered at all, confirm that you have sufficient data balance available on both SIM cards.
    - If your recording quality is set to 720p in FreeFlight Pro, the video stream will require more bandwidth as it's 720p as well. We recommend to record at 1080p, so the video stream quality will implicitly be set to 480p, which is slightly lower quality but also requires less data and bandwidth. More info [here](#datausage).
 ***
-* **Q:** <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
-* **A:** Your modem is not connected to the Internet, you should check the following:
+:question: <a name="modemledflashing">Why does my modem's LED keeps flashing when connected to the Disco?</a>
+
+:a: Your modem is not connected to the Internet, you should check the following:
    - Has the softmod been installed without any error? If not, [reinstall the softmod](https://uavpal.com/disco/wiki/Installation)
    - Have you recently upgraded the Disco's firmware, see ["Do I need to reinstall the softmod after a firmware upgrade/downgrade?"](#firmwareupdate)
    - Are you using a [supported modem](https://github.com/uavpal/disco4g#requirements)?
@@ -249,47 +286,55 @@ Feedback via our [Slack Workspace](https://uavpal.com/slack) (#dev channel)
    - Does the modem work when plugged into a PC?
    - If you have upgraded from an earlier version of the softmod, please ensure that you set the `apn` config file correctly, it was not required with older versions (on Hi-Link modems).
 ***
-* **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
-* **A:** Give it a firm press and wait for about a second before pressing again.\
+:question: <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
+
+:a: Give it a firm press and wait for about a second before pressing again.\
 If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/disco4g/wiki/Installation).
 ***
-* **Q:** <a name="binmode">Why does the installer script return `file not found`?</a>
-* **A:** The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/disco4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.
+:question: <a name="binmode">Why does the installer script return `file not found`?</a>
+
+:a: The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/disco4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.
 ***
-* **Q:** <a name="blueflashing">Why does Skycontroller 2's LED keeps flashing blue for minutes until it switches back into Wi-Fi mode (green LED)?</a>
-* **A:** This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Disco. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
+:question: <a name="blueflashing">Why does Skycontroller 2's LED keeps flashing blue for minutes until it switches back into Wi-Fi mode (green LED)?</a>
+
+:a: This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Disco. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
    - Two members need to be listed (Disco and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
    - Both need to be authorized (checkbox "Auth?" should be set).
    - Both need to have "Allow Ethernet Bridging" enabled (click the wrench icon).
 
 If you have accidentally removed a member in the ZeroTier Web UI, it will be blocked from joining. You will need to [remove](https://github.com/uavpal/disco4g/wiki/Removing-the-softmod) and then [reinstall](https://github.com/uavpal/disco4g/wiki/Installation) the softmod again, so that the Skycontroller 2 and the Disco gets added as new members again (of the same Network ID).
 ***
-* **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
-* **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)
+:question: <a name="nosms">I did not receive the SMS with the Glympse link to track my Disco's location, anything I can do?</a>
+
+:a: Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)
    - Some SIMs are "data-only" and don't allow you to send SMS. This is a restriction imposed by your mobile network operator.
    - Some users have reported it worked when omitting the international prefix or just the "+" in front of the number in the `conf/phonenumber` file.
    - The phone number in `conf/phonenumber` should be the device where you want to receive the SMS with the link (and not the Disco's SIM phone number itself).\
 \
 :point_right: As alternative to SMS, you can also use Push Notifications to receive the Glympse link. Have a look at the [Installation Guide](https://github.com/uavpal/disco4g/wiki/Installation#pushbullet).
 ***
-* **Q:** <a name="settingsdialog">Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?</a>
-* **A:** The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
+:question: <a name="settingsdialog">Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?</a>
+
+:a: The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
 ***
-* **Q:** <a name="wififail">Skycontroller 2 is trying to connect to a tethering device such as an iPhone, it keeps flashing magenta for some time and is then falling back to green (Wi-Fi mode).</a>
-* **A:**
+:question: <a name="wififail">Skycontroller 2 is trying to connect to a tethering device such as an iPhone, it keeps flashing magenta for some time and is then falling back to green (Wi-Fi mode).</a>
+
+:a:
    - Make sure you set the config files `ssid` and `wpa` correctly.
    - For iOS: the curly apostrophe (single quote sign) in the Hotspot's name can be an issue, e.g. "Name’s iPhone". Quick fix: remove any special characters (e.g. "My iPhone"). This can be done in Settings &rarr; General &rarr; About &rarr; Name. If you want to use the straight apostrophe sign (e.g. "Name's iPhone") instead, you need to rename it in iTunes as the iOS keyboard does not offer straight apostrophes.
    - For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
 ***
-* **Q:** <a name="debug">How can I debug issues on the Disco?</a>
-* **A:** You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1\
+:question: <a name="debug">How can I debug issues on the Disco?</a>
+
+:a: You can connect your PC via Wi-Fi to the Disco and telnet into 192.168.42.1\
 On Disco firmware 1.7.0 and newer: Double press the Disco's power button first to enable the telnet server.\
 By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.
 
 All logs on the Disco are only stored in memory and are therefore lost after the Disco is shutdown. To persist the kernel and user logs on the internal storage: create an empty file `/data/ftp/uavpal/conf/debug`, the softmod will then write all logs into `/data/ftp/internal_000/Debug/ulog_debug_{date/time}.log`, these log files can easily be retrieved via ftp (in `/Debug`) as well.
 ***
-* **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
-* **A:** a) Make sure your Skycontroller 2 is connected to the Disco via Wi-Fi (green Power LED on the controller). You can first connect to the Disco (see above) using telnet and run `/data/ftp/uavpal/bin/uavpal_sc2adb.sh` to hop on to Skycontroller 2.\
+:question: <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
+
+:a: a) Make sure your Skycontroller 2 is connected to the Disco via Wi-Fi (green Power LED on the controller). You can first connect to the Disco (see above) using telnet and run `/data/ftp/uavpal/bin/uavpal_sc2adb.sh` to hop on to Skycontroller 2.\
 *or*\
 b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need the tool `adb` which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.\
 By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.

@@ -1,5 +1,5 @@
 - Download the Disco firmware you want to install.
-- These firmware files are only working for the Parrot Disco and Parrot Disco-Pro AG.
+- These firmware files only work for the Parrot Disco and Parrot Disco-Pro AG.
 
 Firmware Version | Download Link | MD5
 --- | --- | ---
@@ -28,8 +28,8 @@ Firmware Version | Download Link | MD5
 - Wait for about 3 minutes while the Disco firmware gets installed (the Disco will reboot 3 times).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the installation process is completed.
 
-*Note:* If you downgraded the firmware, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
+:warning: **Note**: if you downgraded the firmware, FreeFlight Pro might be bothering you with "UPDATE REQUIRED - Your device needs to be updated". This is because the Firmware update has been downloaded to the iOS device earlier using the App itself.
 The only way to get rid of this message is by clearing the App's data container.
 
-Android: Settings -> Apps -> FreeFlight Pro -> Storage -> Clear Data\
+Android: Settings &rarr; Apps &rarr; FreeFlight Pro &rarr; Storage &rarr; Clear Data\
 iOS: removing and reinstalling the App seems to be the easiest way...

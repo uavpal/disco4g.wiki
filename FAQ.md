@@ -12,7 +12,7 @@ Jump to...
 ***
 :question: <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
 
-:a: Typically for direct connections (see [this FAQ entry](#ztdirect)), the latency is below 50 ms. 
+:a: Typically for direct connections (see [this FAQ entry](#ztdirect)), the latency is around 50 ms. The pre- and post-processing of the live video stream is more than that, which you will also experience when flying in the original set-up (over Wi-Fi).
 ***
 :question: <a name="morehelp">My question is not covered in here, can you help me?</a>
 

@@ -5,6 +5,9 @@
 * :point_right: Find a big open space for the take-off! Keep in mind that the Disco will automatically Return-To-Home (RTH) upon disconnection. If the Skycontroller 2 is not able to reconnect (via 4G or Wi-Fi), the Disco will land automatically in a circular pattern (80 meters diameter) at the take-off location. Therefore, it is always recommended to take-off in an area with no trees around you within 40 meters.
 
 **Ready, 4G, go!**
+
+:warning: **Note**: the pre-flight set-up on 4G takes longer than when using stock Wi-Fi, i.e. for the end-to-end connection to be up and running, Glympse to be loaded, etc. We strongly recommend not to place the Disco on a surface where the fuselage's hole below gets fully blocked once turned on (e.g. grass). This will prevent the fan from carrying away the hot air and can potentially cause overheating of CHUCK. It's a good practice to only close the canopy cover when ready for take-off for the same reasons.
+
 1. Turn on the Disco with the 4G/LTE USB modem plugged in and wait for the Glympse SMS/Push Notifications to arrive.
 2. Open the Glympse link and start tracking the Disco's position.
 3. Enable tethering on your mobile device (iOS: "Personal Hotspot" or Android: "Portable WLAN hotspot")

@@ -1,6 +1,6 @@
 The following list of carriers are confirmed to work with the 4G/LTE softmod (based on user feedback).
 
-**Note: If your preferred carrier is not on this list, it will most likely still work! The softmod works with all 4G/LTE carriers as long as the [LTE band is supported by the modem](https://uavpal.com/disco/faq#e3372models).**
+:warning: **Note**: If your preferred carrier is not on this list, it will most likely still work! The softmod works with all 4G/LTE carriers as long as the [LTE band is supported by the modem](https://uavpal.com/disco/faq#e3372models).
 
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---

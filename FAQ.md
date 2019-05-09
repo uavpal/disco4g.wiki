@@ -23,12 +23,12 @@ Video stream resolution | Data usage | Bandwidth required
 480p | ~1.1 GB/hour | ~2.4 Mbit/s
 720p | ~2.2 GB/hour | ~4.8 Mbit/s
 
-*Tip*: to switch resolution, change the recording resolution in FreeFlight Pro.\
+:point_right: to switch resolution, change the recording resolution in FreeFlight Pro.\
 If recording is set to 1080p, the live video stream will be 480p (default in FeeFlight Pro)\
 If recording is set to 720, the live video stream will be 720p\
 The data rate can be further reduced, but requires some [manual scripting]( https://github.com/mainframe/disco4g/tree/master/Disco#optional-limiting-disco-video-streaming-bandwidth).
 
-*Note*: the data usage will arise on both SIM cards. Hence, you might get charged twice for the data usage mentioned above (depends on your operator).
+:warning: **Note**: the data usage will arise on both SIM cards. Hence, you might get charged twice for the data usage mentioned above (depends on your operator).
 ***
 * **Q:** <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
 * **A:** Absolutely! All you need is to open the Glympse link received via SMS/Push Notification once the Disco is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\
@@ -141,7 +141,7 @@ If Glympse indicates your [connection being relayed [R]](#ztdirect), you can try
 * **A:** The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
 ***
 * **Q:** <a name="geofence">I can't seem to fly past the 2 km mark without my Disco turning around. Why?</a>
-* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the minimum altitude!
+* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note, this will also disable the minimum altitude!
 ***
 
 # Software
@@ -159,9 +159,9 @@ If you are interested in the latest Beta version, check out [this FAQ article](#
       - `ln -s /data/ftp/uavpal/conf/70-huawei-e3372.rules /lib/udev/rules.d/70-huawei-e3372.rules`
       - `reboot`
 
-*Note:* all configuration files on the Disco will be retained.
+:warning: **Note**: all configuration files on the Disco will be retained.
 
-If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full re-installation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Have a look at [this FAQ entry](#update) on the steps that can be skipped during the re-installation.
+If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full reinstallation according to the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation). Have a look at [this FAQ entry](#update) on the steps that can be skipped during the reinstallation.
 ***
 * **Q:** <a name="update">How do I update the softmod to the latest version? / How do I reinstall the softmod?</a>
 * **A:**  Basically, you need follow the [Installation Instructions](https://github.com/uavpal/disco4g/wiki/Installation) again. The download link in the instructions is always the latest stable release. You *do not* need to uninstall/run the Removal steps.\
@@ -169,7 +169,7 @@ If the softmod was/is already working fine, you can skip the following steps:
    - Creation of Glympse, Pushbullet and ZeroTier accounts
    - Authorization and setting of Ethernet Bridging in the ZeroTier Web UI (as long as the ZeroTier Network ID has not changed).
 
-*Note:* Make sure you set the configuration files in the downloaded and extracted .zip archive again according to your preference.
+:warning: **Note**: make sure you set the configuration files in the downloaded and extracted .zip archive again according to your preference.
 ***
 * **Q:** <a name="whyglympse">Why should I setup Glympse as independent location tracking software, when I can see the Disco's location in FreeFlight Pro?</a>
 * **A:** Glympse is a great fail-safe feature and gives you detailed information of the Disco's whereabouts if
@@ -195,7 +195,8 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
 ***
 * **Q:** <a name="reinstall">Can I just reinstall Disco4G? Will anything be overriden?</a>
 * **A:** You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
-Note: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
+
+:warning: **Note**: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
 ***
 * **Q:** <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
 * **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Disco.\
@@ -269,7 +270,7 @@ If you have accidentally removed a member in the ZeroTier Web UI, it will be blo
    - Some users have reported it worked when omitting the international prefix or just the "+" in front of the number in the `conf/phonenumber` file.
    - The phone number in `conf/phonenumber` should be the device where you want to receive the SMS with the link (and not the Disco's SIM phone number itself).\
 \
-*Note:* As alternative to SMS, you can also use Push Notifications to receive the Glympse link. Have a look at the [Installation Guide](https://github.com/uavpal/disco4g/wiki/Installation#pushbullet).
+:point_right: As alternative to SMS, you can also use Push Notifications to receive the Glympse link. Have a look at the [Installation Guide](https://github.com/uavpal/disco4g/wiki/Installation#pushbullet).
 ***
 * **Q:** <a name="settingsdialog">Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?</a>
 * **A:** The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.

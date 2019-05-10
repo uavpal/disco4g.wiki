@@ -142,4 +142,4 @@ You need a PC for the initial setup (to load the softmod to the Disco and Skycon
 - Power off the Disco and Skycontroller 2.
 - Proceed with [How to fly on 4G LTE (User Manual)](https://github.com/uavpal/disco4g/wiki/How-to-fly-on-4G-LTE-(User-Manual)) to test the Disco4G softmod end-to-end.
 
-*Note*: these steps only need to be executed once, unless you want to change a setting or apply the latest softmod version to Skycontroller 2/Disco.
+:warning: **Note**: these steps only need to be executed once, unless you want to change a setting or upgrade to the latest softmod version to Skycontroller 2/Disco.

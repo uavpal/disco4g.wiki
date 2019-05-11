@@ -63,6 +63,16 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
    - Whenever a microSD card is removed from the modem (or the Disco could not detect/mount the file system), the Disco's power button LED will flash red three times. This indicates that all videos and photos will be **recorded to the internal storage**.
 
 In addition, the Disco will send a Push Notification/SMS for the events above to your mobile device (if configured).
+
+:warning: **Note**: there are [different speed classes of (micro)SD cards](https://www.sdcard.org/consumers/choices/speed_class/img/video_speed%20class_01.jpg):
+
+For 720p video recording, you will require at least an
+- SDHC Class 10 (Symbol: "10", minimum sequential write speed: 10 MB/s)
+
+For 1080p video recording, you will require at least an
+- SDXC I UHS Speed Class 3 (Symbol: "U3", minimum sequential write speed:30 MB/s)\
+or
+- SDXC II Video Speed Class 30 (Symbol: "V30", minimum sequential write speed: 30 MB/s)
 ***
 :question: <a name="bebop2">Does this softmod work on the Parrot Bebop 2 as well?</a>
 

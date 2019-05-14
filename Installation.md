@@ -20,22 +20,10 @@ Get the hardware needed (see [Hardware under Requirements](https://github.com/ua
 
 ![Modem, Antennas and USB cable](https://preview.ibb.co/j4pbbx/disco4g_hardware.jpg)
 
-Identify the Huawei E3372 4G/LTE USB modem's firmware by plugging it into a PC first:
+The modem itself should not be placed on the front top of CHUCK as it might block the GPS sensor underneath. Ideally, it should go further behind or attached to the canopy cover (e.g. using velcro picture hanging strips).
 
-- If a web browser automatically starts and opens http://192.168.8.1 or http://192.168.0.1, you have a Hi-Link (firmware 22.x) modem.
-- If nothing happens or the "Mobile Partner" application starts, you have a "Stick-Mode" (firmware 21.x) modem and can safely ignore the following section.
-
-**For Hi-Link modems (firmware 22.x) only**:
-
-- Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
-- Leave all other settings to default
-- If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
-
-If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.
-
-**Please note, the antennas we tested so far did not significantly improve the signal. Flying without antennas works fine for many people.**
-
-![Closeup of canopy cover inside with modem, antennas, glue](https://preview.ibb.co/m6VhGx/disco4g_distance_antennas.jpg)
+If you want to use the antennas, you need to drill holes through the canopy cover.\
+**Please note, the antennas we tested so far did not significantly improve the signal. Flying without antennas works fine for many pilots.**
 
 The USB cable needs to be plugged into the modem and the *right* Micro USB port of C.H.U.C.K, as shown in the photo below. As the USB ports are a bit wonky, you might want to prevent the cable from falling out during a flight. We recommend to either
 - put a drop of glue on the plugged-in cable (make sure you can still insert and remove the battery), or
@@ -90,6 +78,12 @@ Create a free ZeroTier account at: https://my.zerotier.com
 # Software
 You need a PC for the initial setup (to load the softmod to the Disco and Skycontroller 2). These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
+- Identify the Huawei E3372 4G/LTE USB modem's firmware by plugging it into a PC first:
+   - If a web browser automatically starts and opens http://192.168.8.1 or http://192.168.0.1, you have a Hi-Link (firmware 22.x) modem and need to do the following first
+      - Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
+      - Leave all other settings to default
+      - If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
+   - If nothing happens or the "Mobile Partner" application starts, you have a "Stick-Mode" (firmware 21.x) modem and can continue with the steps below.
 - [Download .zip archive](https://uavpal.com/download-latest-disco) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "disco4g-master" or "disco4g-x.y", where by x.y is the release version number)
 - Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the files, read the description inside the file and replace the first line's example with your own setting. 

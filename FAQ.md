@@ -8,7 +8,7 @@ Jump to...
 # General Questions
 :question: <a name="flighttime">Awesome! Now with virtually no range limit how can I further increase my flight time?</a>
 
-:a: Search the Internet for Parrot Disco Battery Mod, some people managed to get more than 3 hours of flight time with bigger batteries. We also have a dedicated channel #batteries in our [Slack community](https://uavpal.com/slack). Sounds like the perfect combination for the 4G/LTE mod. :smile:
+:a: There are a lot of [battery mods](https://github.com/uavpal/disco-docs/wiki/batteries) available for the Parrot Disco. Some people managed to get more than 3 hours of flight time with bigger batteries. We also have a dedicated channel #batteries in our [Slack community](https://uavpal.com/slack). Sounds like the perfect combination for the 4G/LTE mod. :smile:
 ***
 :question: <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
 

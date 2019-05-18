@@ -3,6 +3,7 @@
 * Ensure the device connected to Skycontroller 2 via USB is *not* Wi-Fi connected to the Disco. Disable auto-join for Disco's SSID (e.g. DISCO-123456) or disable Wi-Fi entirely.
 * Disable Geofence in FreeFlight Pro if you want to overcome the 2 km max. limit
 * :point_right: Find a big open space for the take-off! Keep in mind that the Disco will automatically Return-To-Home (RTH) upon disconnection. If the Skycontroller 2 is not able to reconnect (via 4G or Wi-Fi), the Disco will land automatically in a circular pattern (80 meters diameter) at the take-off location. Therefore, it is always recommended to take-off in an area with no trees around you within 40 meters.
+* :point_right: Make sure CHUCK's battery connectors are fine, otherwise apply the [Ballpen Trick](https://github.com/uavpal/disco-docs/wiki/batteries#ballpentrick).
 
 **Ready, 4G, go!**
 

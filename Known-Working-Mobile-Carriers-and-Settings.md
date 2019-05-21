@@ -20,7 +20,7 @@ Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
 Italy | Iliad | E3372h-153, E3372h-607 | iliad | Direct
 Italy | TIM | E3372h-153, E3372h-607 | ibox.tim.it | Direct
 Italy | Vodafone | E3372h-153, E3372h-607 | web.omnitel.it | Direct | this APN should give you a Public IP which helps in getting a direct connection. Other APNs like mobile.vodafone.it might not.
-Latvia | Tele2 | E3372h-153, E3372h-607 | internet.tele2.lv | Direct                    
+Latvia | Tele2 | E3372h-153, E3372h-607 | mobileinternet.tele2.lv | Direct | the tethering device will most likely use internet.tele2.lv as APN, which is different from the modem - however that is fine. It seems only when using the two different APNs for the USB modem and the tethering device, you will get a direct connection.
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
 Norway | Telenor | E3372h-153, E3372h-607 | internet.public | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed

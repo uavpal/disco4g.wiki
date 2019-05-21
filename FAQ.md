@@ -152,6 +152,10 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 
 :a: Try aliexpress.com, ebay.com or amazon.com (not affiliated)
 ***
+:question: <a name="brokenport">The Micro USB port on CHUCK chipped off. Is there a way to fix it?</a>
+
+:a: Yes, please refer to the Wiki article: [How to fix a broken Micro USB port on CHUCK](https://uavpal.com/disco/wiki/How-to-fix-a-broken-Micro-USB-port-on-CHUCK)
+***
 
 # Operating Disco over 4G/LTE
 :question: <a name="weight">Isn't the extra hardware too heavy for the Disco?</a>

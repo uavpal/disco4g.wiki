@@ -9,7 +9,7 @@ This option requires micro soldering and a very still hand! Please note, we do n
 
 If the cable is taken out on top of CHUCK, as per the photo below, the soldering points are well protected from the impact of a crash. This requires to drill a small hole through the plastic cover.
 
-![USB OTG cable soldered to CHUCK's PCB](https://uavpal.com/img/solderedcable1.jpg)
+![USB OTG cable soldered to CHUCK's PCB](https://uavpal.com/img/solderedcable.jpg)
 
 First, you need to open CHUCK (remove the sticker on top to reach the screws). There are bigger soldering points behind, onto which you can solder the cable directly. Follow the schematics below. Don't forget to bridge pin 4 and 5 where the Micro USB port chipped off.
 

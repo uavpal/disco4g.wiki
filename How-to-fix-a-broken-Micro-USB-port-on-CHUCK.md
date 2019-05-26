@@ -16,12 +16,11 @@ First, you need to open CHUCK (remove the sticker on top to reach the screws). T
 ![USB OTG cable soldering schematics](https://uavpal.com/img/solderingschematics.jpg)
 
 ## Option 2: Using the other Micro USB port with 5V power taken from the SBUS connector
-This option makes use of the left Micro USB port and can be done without opening CHUCK and without any soldering. However, it cannot prevent the other port to chip off as well.
+This option makes use of the left Micro USB port and can be done without opening CHUCK and without any soldering. However, it cannot prevent the other USB port to chip off as well.
 
-[photo]
+![USB OTG cable hack](https://uavpal.com/img/cablehack1.jpg)
 
-Use a servo cable with a 3 pin female connector (JR or Futaba connector with 0.1" pin spacing) to get power from CHUCK's SBUS connector.
-The left pin is negative (brown or black) and the middle pin is positive, the signal cable for the right pin is not required.
+You need a servo cable with a 3 pin female connector (JR or Futaba connector with 0.1" pin spacing) to get the 5V VCC power from CHUCK's SBUS connector. Only the middle pin (positive, red) is required.
 
-Strip the USB OTG cable in the middle and cut the existing power supply (VCC - red and GND - black) coming from the Micro USB connector!
-Now connect the servo cable's wires to the USB VCC/GND wires (the ones connecting towards the female USB plug and **not** towards the Micro USB connector!) accordingly.
+Strip the USB OTG cable in the middle and cut the existing power supply (VCC, red) coming from the Micro USB connector!
+Now connect the servo cable's red wire to the USB VCC red wire (the one connecting towards the female USB plug and **not** towards the Micro USB connector!).

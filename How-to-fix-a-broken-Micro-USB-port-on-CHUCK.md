@@ -4,7 +4,7 @@ The Micro USB ports on CHUCK can chip off due to the impact of a crash or even d
 
 The good news: there are two solutions/fixes to it.
 
-## Option 1: Soldering an USB OTG cable directly on the PCB
+## Option 1: Soldering an USB OTG cable directly onto the PCB
 This option requires micro soldering and a very still hand! Please note, we do not recommended to solder the original port back onto the PCB, the soldering points are simply too tiny.
 
 If the cable is taken out on top of CHUCK, as per the photo below, the soldering points are well protected from the impact of a crash. This requires to drill a small hole through the plastic cover.

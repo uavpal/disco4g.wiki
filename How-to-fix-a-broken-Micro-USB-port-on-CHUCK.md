@@ -20,7 +20,7 @@ This option makes use of the left Micro USB port and can be done without opening
 
 ![USB OTG cable hack](https://uavpal.com/img/cablehack1.jpg)
 
-You need a servo cable with a 3 pin female connector (JR or Futaba connector with 0.1" pin spacing) to get the 5V VCC power from CHUCK's SBUS connector. Only the middle pin (positive, red) is required.
+You need a servo cable with a 3 pin female connector (JR or Futaba connector with 0.1" pin spacing) to get the 5V VCC power from CHUCK's SBUS connector. Only the middle pin/wire (red) is required.
 
 Strip the USB OTG cable in the middle and cut the existing power supply (VCC, red) coming from the Micro USB connector!
 Now connect the servo cable's red wire to the USB VCC red wire (the one connecting towards the female USB plug and **not** towards the Micro USB connector!).

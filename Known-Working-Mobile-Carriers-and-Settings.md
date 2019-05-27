@@ -12,16 +12,18 @@ Czech Republic | Vodafone | E3372h-153, E3372h-607 | internet | Relayed
 France | Bouygues | E3372h-153, E3372h-607 | mmsbouygtel.com | Direct/Relayed
 France | Orange | E3372h-153, E3372h-607 | orange.fr / orange | Direct
 France | SFR | E3372h-153, E3372h-607 | websfr | ?
-Greece | WIND Hellas | E3372h-153, E3372h-607 | gint.b-online.gr | ?
 Germany | T-Mobile | E3372h-153, E3372h-607 | internet.t-d1.de | Direct | "internet.t-d1.de" is a non-standard APN which assigns a Public IP to the end-user device. According to T-Mobile this should only be used for testing purposes. However, this is the only way to get a direct connection with the softmod on T-Mobile Germany.
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
+Greece | Cosmote | E3372h-153, E3372h-607 | internet | Relayed
+Greece | WIND Hellas | E3372h-153, E3372h-607 | gint.b-online.gr | ?
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
 Italy | Iliad | E3372h-153, E3372h-607 | iliad | Direct
 Italy | TIM | E3372h-153, E3372h-607 | ibox.tim.it | Direct
 Italy | Vodafone | E3372h-153, E3372h-607 | web.omnitel.it | Direct | this APN should give you a Public IP which helps in getting a direct connection. Other APNs like mobile.vodafone.it might not.
 Latvia | Tele2 | E3372h-153, E3372h-607 | mobileinternet.tele2.lv | Direct | the tethering device will most likely use internet.tele2.lv as APN, which is different from the modem - however that is fine. It seems only when using the two different APNs for the USB modem and the tethering device, you will get a direct connection.
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
+Netherlands | T-Mobile | E3372h-153, E3372h-607 | internet | Direct
 Norway | Telenor | E3372h-153, E3372h-607 | internet.public | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct

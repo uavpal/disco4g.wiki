@@ -13,7 +13,7 @@ If the cable is taken out on top of CHUCK, as per the photo below, the soldering
 
 First, you need to open CHUCK (remove the sticker on top to reach the screws). There are bigger soldering points behind, onto which you can solder the cable directly. Follow the schematics below. Don't forget to bridge pin 4 and 5 where the Micro USB port chipped off.
 
-![USB OTG cable soldering schematics](https://uavpal.com/img/solderingschematics.jpg)
+![USB OTG cable soldering schematics](https://uavpal.com/img/solderingschematics.png)
 
 ## Option 2: Using the other Micro USB port with 5V power taken from the SBUS connector
 This option makes use of the left Micro USB port and can be done without opening CHUCK and without any soldering. However, it cannot prevent the other USB port to chip off as well.

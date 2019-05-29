@@ -22,7 +22,7 @@ This option makes use of the left Micro USB port and can be done without opening
 
 You need a servo cable with a 3 pin female connector (JR or Futaba connector with 0.1" pin spacing) to get the 5V VCC power from CHUCK's SBUS connector. Only the middle pin/wire (red) is required.
 
-Strip the USB OTG cable in the middle and cut the existing power supply (VCC, red). Now connect the servo cable's red wire to the USB's VCC power (red wire) - the one connecting towards the female USB plug and **not** towards the Micro USB connector!.
+Strip the USB OTG cable in the middle and cut the existing power supply (VCC, red). Now connect the servo cable's red wire to the USB's VCC power (red wire) - the one connecting towards the female USB plug and **not** towards the Micro USB connector!
 
 Connect the cable as shown below - Good to go!
 

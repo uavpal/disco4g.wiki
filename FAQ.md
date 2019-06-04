@@ -231,7 +231,8 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
 ***
 :question: <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 
-:a: Two options:
+:a: Three options:
+   - [download the binary](https://uavpal.com/dwl/telnet), run `chmod +x telnet` and run it with `./telnet`
    - try `nc 192.168.42.1 23` instead or
    - install telnet via Homebrew ([Instructions](http://osxdaily.com/2018/07/18/get-telnet-macos/))
 ***

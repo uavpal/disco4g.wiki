@@ -229,11 +229,13 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
    - `Ltn:28ms` - latency between the controller and the drone (shown in Wi-Fi and 4G mode)
    - `[D] / [R]` - indication whether the [ZeroTier connection](#ztdirect) is [D] direct (low latency, full throughput) or [R] relayed via ZeroTier's cloud infrastructure (higher latency, limited throughput)
 ***
-:question: <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
+:question: <a name="telnet">How do I install telnet on my PC as it seems not to be available?</a>
 
-:a: Three options:
-   - [download the binary](https://uavpal.com/dwl/telnet), run `chmod +x telnet` and run it with `./telnet`
-   - try `nc 192.168.42.1 23` instead or
+:a: Please find the instructions depending on the Operating System you are using below.
+- Windows: follow these [simple steps](https://www.technipages.com/windows-10-enable-telnet).
+- macOS: telnet is no longer available on newer version of Apple's macOS. You have the following three options:
+   - [download the binary](https://uavpal.com/dwl/telnet), run `chmod +x telnet` and start it with `./telnet 192.168.42.1`
+   - try `nc 192.168.42.1 23` instead of telnet
    - install telnet via Homebrew ([Instructions](http://osxdaily.com/2018/07/18/get-telnet-macos/))
 ***
 :question: <a name="removal">Is it possible to uninstall/remove the softmod?</a>

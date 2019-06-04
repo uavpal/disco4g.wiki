@@ -22,7 +22,7 @@ Firmware Version | Download Link | MD5
    - Transfer disco_update.plf to the "/" folder on the Disco.
 - On Disco firmware 1.7.0 and newer: Double press the Disco's power button to enable the telnet server.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually (line by line) to install a firmware file.
-   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
+   - `telnet 192.168.42.1` (If you are getting "command not found" or "... is not recognized as an internal or external command", please check [this FAQ article](https://uavpal.com/disco/faq#telnet) first)
    - `/usr/bin/pinst_trigger 1`
    - `/bin/reboot.sh`
 - Wait for about 3 minutes while the Disco firmware gets installed (the Disco will reboot 3 times).

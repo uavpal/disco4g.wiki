@@ -15,7 +15,7 @@ France | SFR | E3372h-153, E3372h-607 | websfr | ?
 Germany | T-Mobile | E3372h-153, E3372h-607 | internet.t-d1.de | Direct | "internet.t-d1.de" is a non-standard APN which assigns a Public IP to the end-user device. According to T-Mobile this should only be used for testing purposes. However, this is the only way to get a direct connection with the softmod on T-Mobile Germany.
 Germany | O2 | E3372h-153, E3372h-607 | internet | Relayed
 Germany | Vodafone | E3372h-153, E3372h-607 | web.vodafone.de | Relayed
-Greece | Cosmote | E3372h-153, E3372h-607 | internet | Relayed
+Greece | Cosmote | E3372h-153, E3372h-607 | internet | Direct/Relayed
 Greece | WIND Hellas | E3372h-153, E3372h-607 | gint.b-online.gr | ?
 Hungary | Magyar Telekom | E3372h-153, E3372h-607 | internet.telekom | Direct
 Italy | Iliad | E3372h-153, E3372h-607 | iliad | Direct

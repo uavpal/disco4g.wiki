@@ -18,9 +18,6 @@ Instructions too technical? Having trouble installing the softmod? We have a gre
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
 
-![Huawei E3372h Modem](https://uavpal.com/img/e3372-modem.jpg)
-![USB OTG Cable for Parrot Disco](https://uavpal.com/img/usbotg_cable_disco.jpg)
-
 The modem itself should not be placed on the front top of CHUCK as it might block the GPS sensor underneath. Ideally, it should go further behind or attached to the canopy cover (e.g. using velcro picture hanging strips).
 
 If you want to use the antennas, you need to drill holes through the canopy cover.\

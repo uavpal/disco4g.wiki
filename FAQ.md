@@ -150,7 +150,7 @@ Therefore, the power consumed by the 4G/LTE modems is not significant (less than
 ***
 :question: <a name="buywhere">Where can I purchase the hardware?</a>
 
-:a: Try aliexpress.com, ebay.com or amazon.com (not affiliated)
+:a: We provided links to order the required hardware from Amazon and AliExpress under the [Requirements Section](https://uavpal.com/disco/sub#requirements). Look out for the "Buy now!" links.
 ***
 :question: <a name="brokenport">The Micro USB port on CHUCK chipped off. Is there a way to fix it?</a>
 

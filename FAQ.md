@@ -123,6 +123,8 @@ Both types work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-L
    - MS2372h
    - E8372h
    - E3276s
+
+:point_right: for the MS2372h, you need to swap the values (0 and 1) of the variables `serial_ctrl_dev` and `serial_ppp_dev` in `/data/ftp/uavpal/bin/uavpal_disco.sh`.
 ***
 :question: <a name="e3372leds">What does the Huawei E3372 modem's LED indicate?</a>
 

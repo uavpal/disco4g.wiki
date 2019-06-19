@@ -31,6 +31,7 @@ Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
 Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
 Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Spain | Yoigo | E3372h-153, E3372h-607 | internet | Direct
+Sweden | Tele2 | E3372h-153, E3372h-607 | 4G.tele2.se | ?
 Sweden | Telia | E3372h-153, E3372h-607 | online.telia.se | ?
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed

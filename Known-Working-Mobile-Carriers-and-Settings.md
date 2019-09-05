@@ -31,8 +31,9 @@ Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
 Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
 Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Spain | Yoigo | E3372h-153, E3372h-607 | internet | Direct
+Sweden | Halebop | E3372h-153, E3372h-607 | halebop.telia.se | Direct | VMNO using Telia's network
 Sweden | Tele2 | E3372h-153, E3372h-607 | 4G.tele2.se | Direct
-Sweden | Telia | E3372h-153, E3372h-607 | online.telia.se | ?
+Sweden | Telia | E3372h-153, E3372h-607 | online.telia.se | Direct
 Switzerland | Salt | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Sunrise | E3372h-153, E3372h-607 | internet | Relayed
 Switzerland | Swisscom | E3372h-153, E3372h-607 | gprs.swisscom.ch | Relayed | Prepaid's Upload speed is limited to 2 MBit/s, which is too low. Rather go for postpaid and the "Multi Device" option for a second SIM card.

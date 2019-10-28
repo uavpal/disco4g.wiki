@@ -24,7 +24,7 @@ Italy | Vodafone | E3372h-153, E3372h-607 | web.omnitel.it | Direct | this APN s
 Latvia | Tele2 | E3372h-153, E3372h-607 | mobileinternet.tele2.lv | Direct | the tethering device will most likely use internet.tele2.lv as APN, which is different from the modem - however that is fine. It seems only when using the two different APNs for the USB modem and the tethering device, you will get a direct connection.
 Malaysia | DiGi | E3372h-153, E3372h-607 | diginet | Direct
 Netherlands | T-Mobile | E3372h-153, E3372h-607 | internet | Direct
-Norway | Telenor | E3372h-153, E3372h-607 | internet.public | Direct
+Norway | Telenor | E3372h-153, E3372h-607 | internet.public / internet | Direct
 Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct

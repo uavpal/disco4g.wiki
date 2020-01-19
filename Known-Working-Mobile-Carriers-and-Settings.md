@@ -4,7 +4,7 @@ The following list of carriers are confirmed to work with the 4G/LTE softmod (ba
 
 Country | Carrier | Recommended Modem | Recommended APN | [ZeroTier Connection](https://uavpal.com/disco/faq#ztdirect) | Notes                       
 --- | --- | --- | --- | --- | ---
-Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap | Direct
+Australia | Telstra | E3372h-153, E3372h-607 | telstra.wap / telstra.internet | Direct
 Austria | bob (A1 Telekom Austria) | E3372h-153, E3372h-607 |bob.at | ?
 Bulgaria | Vivacom | E3372h-153, E3372h-607 | internet.vivacom.bg | Direct
 Czech Republic | O2 | E3372h-153, E3372h-607 | internet | Relayed

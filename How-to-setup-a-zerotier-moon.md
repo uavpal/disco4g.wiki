@@ -1,0 +1,1 @@
+Available as [gist](https://gist.github.com/s0ftice/491ad5cc99a69cba15bb884384670d43).

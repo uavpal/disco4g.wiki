@@ -61,6 +61,8 @@ Create a free Pushbullet account at https://www.pushbullet.com
 
 [Get the Pushbullet App](https://www.pushbullet.com/apps) for your mobile phone and sign in with the same account.
 
+:warning: **Note**: the [developer has removed](https://www.reddit.com/r/PushBullet/comments/eirc1m/not_available_on_ios/) the App of PushBullet from Apple's App Store. You can use the the [browser version of PushBullet](https://www.pushbullet.com/signin) on your iPhone/iPad as an alternative.
+
 ## ZeroTier
 **&rarr; Required to establish a bi-directional connection between Skycontroller 2 and Disco, regardless of network topology**
 

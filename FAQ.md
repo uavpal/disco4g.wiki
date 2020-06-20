@@ -248,7 +248,7 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
 ***
 :question: <a name="reinstall">Can I just reinstall Disco4G? Will anything be overriden?</a>
 
-:a: You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
+:a: You can simply follow then [instructions](https://github.com/uavpal/disco4g/wiki/Installation) to reinstall the softmod. There are good reasons for reinstalling, we are constantly improving Disco4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Disco and Skycontroller 2 will get overriden with the example files.
 
 :warning: **Note**: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
 ***

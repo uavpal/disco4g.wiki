@@ -29,6 +29,7 @@ Poland | Orange | E3372h-153, E3372h-607 | internet | Relayed
 Portugal | Vodafone | E3372h-153, E3372h-607 | internet.vodafone.pt | Direct
 Singapore | Singtel | E3372h-153, E3372h-607 | e-ideas | Direct
 Singapore | StarHub | E3372h-153, E3372h-607 | shwap | Direct
+Slovakia | 4ka | E3372h-153, E3372h-607 | internet | Relayed
 Spain | Movistar | E3372h-153, E3372h-607 | movistar.es | Direct
 Spain | Yoigo | E3372h-153, E3372h-607 | internet | Direct
 Sweden | Halebop | E3372h-153, E3372h-607 | halebop.telia.se | Direct | VMNO using Telia's network

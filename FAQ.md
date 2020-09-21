@@ -118,6 +118,8 @@ Both types work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-L
 ***
 :question: <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
 
+:warning: **Note**: the newer E3372h-**320** model does not work with the softmod currently. Some sellers on Amazon advertise the E3372h-320 as E3372h-153! 
+
 :a: The following Huawei modems have been reported to work well with the 4G/LTE softmod:
    - E3372h, E3372s
    - MS2372h

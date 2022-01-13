@@ -76,7 +76,7 @@ For 1080p video recording, you will require at least an
 or
 - SDXC II Video Speed Class 30 (Symbol: "V30", minimum sequential write speed: 30 MB/s)
 
-:point_right: Windows users need the tool [guiformat.exe](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) to format drives bigger than 32 GB in FAT32.
+:point_right: Windows users need the tool [guiformat.exe](http://ridgecrop.co.uk/index.htm?guiformat.htm) to format drives bigger than 32 GB in FAT32.
 ***
 :question: <a name="bebop2">Does this softmod work on the Parrot Bebop 2 as well?</a>
 
